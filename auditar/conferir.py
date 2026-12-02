@@ -33,7 +33,10 @@ def write(name, obj):
 
 def read_item(path):
     raw = path.read_text(encoding="utf8")
-    head, text = raw.split("\n---\n",1)
+    metadata=re.match(r"\A\ufeff?---[ \t]*\n(.*?)^---[ \t]*(?:\n|\Z)",raw,re.M|re.S)
+    if not metadata:raise ValueError("Cabeçalho documental ausente ou sem delimitador final")
+    head=metadata[1]
+    text=raw[metadata.end():]
     def field(k):
         m = re.search(r"(?m)^"+k+r": (.*)$", head)
         if not m: return ""
@@ -115,11 +118,17 @@ def verify(item):
     return row
 
 def main():
-    local={}
+    local={}; invalid=[]
     for path in Path("acervo").glob("*/*/*.md"):
-        r=read_item(path)
-        if r["fonte"] in local: raise ValueError("Fonte duplicada: "+r["fonte"])
+        try:
+            r=read_item(path)
+            if not r["fonte"]:raise ValueError("Ficha sem URL de origem")
+            if r["fonte"] in local:raise ValueError("Fonte duplicada: "+r["fonte"])
+        except (UnicodeError,ValueError) as exc:
+            invalid.append({"arquivo":path.as_posix(),"erro":str(exc)})
+            continue
         local[r["fonte"]]=r
+    write("arquivos-para-reparo.json",invalid)
     if not local: raise ValueError("Acervo vazio")
     indexed={}; diagnostics={}
     for series in conversor.CATEGORIAS:
@@ -139,7 +148,7 @@ def main():
         with ThreadPoolExecutor(3) as pool: rows=list(pool.map(verify,((k,local.get(k,{})) for k in keys)))
     with (OUT/"conferencia-individual.jsonl").open("w",encoding="utf8") as f:
         for row in rows:f.write(json.dumps(row,ensure_ascii=False)+"\n")
-    report=dict(consulta=TODAY,arquivos=len(local),fichas_indexadas=len(indexed),faltantes=len(indexed.keys()-local.keys()),
+    report=dict(consulta=TODAY,arquivos=len(local)+len(invalid),arquivos_para_reparo=len(invalid),fichas_indexadas=len(indexed),faltantes=len(indexed.keys()-local.keys()),
                 por_redacao=dict(Counter(r["redacao"] for r in rows)),por_vigencia=dict(Counter(r["vigencia"] for r in rows)),categorias=diagnostics)
     write("resultado.json",report)
     print(json.dumps(report,ensure_ascii=False))
