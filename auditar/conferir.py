@@ -75,7 +75,20 @@ def verify(item):
         row["vigencia"]="revogacao_indicada_na_ficha" if explicit else "sem_revogacao_expressa_identificada_na_ficha"
         if local: row["divergencia_marcador_revogacao"]=local["revogada_acervo"]!=explicit
         if not detail["arquivos"]: raise ValueError("Ficha sem arquivo textual reconhecido")
-        selected=detail["arquivos"][0]
+        candidates=detail["arquivos"]
+        selected=candidates[0]
+        if re.search(r"justificativa|dispensa de an.lise|relat.rio de audi.ncia",selected["rotulo"],re.I):
+            number=re.fullmatch(r"Resolução CVM (\d+)",detail["titulo"])
+            if not number:raise ValueError("Documento auxiliar exige identificação do ato")
+            anchors=BeautifulSoup(page,"html.parser").select("a[href]")
+            urls=[url.urljoin(address,a["href"]) for a in anchors]
+            primary=next((x for ext in ["htm","pdf","docx"] for x in urls if re.search(r"/resol0*"+number[1]+r"\."+ext+r"$",x,re.I)),None)
+            if not primary:raise ValueError("Texto da resolução não identificado na ficha")
+            selected={"url":primary,"rotulo":"Texto do ato publicado pela CVM"}
+            row["arquivos_oficiais"]=[selected]+candidates
+        if detail["titulo"]=="Resolução CVM 175":
+            versions=[a for a in candidates if re.search(r"consolid_Atualizacao\d+\.pdf$",a["url"],re.I)]
+            if versions:selected=max(versions,key=lambda a:int(re.search(r"Atualizacao(\d+)",a["url"],re.I)[1]))
         file=download(selected["url"])
         digest=hashlib.sha256(file).hexdigest()
         row.update(arquivo_conferido=selected["url"],rotulo=selected["rotulo"],sha256_oficial=digest,
