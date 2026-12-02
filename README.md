@@ -19,3 +19,11 @@ A atualização diária no Codex consulta a fonte oficial e o DOU, confere alter
 Consulte as [vigências documentadas por dispositivo](auditoria/vigencia-documentada.md), os [PDFs oficiais das portarias históricas](auditoria/consolidacao/) e o [relatório de redações](auditoria/resultado.json). A publicação no DOU, o início da vigência e os efeitos de cada dispositivo podem ter datas distintas.
 
 Os [atos institucionais complementares](auditoria/portarias-institucionais/LEIA-ME.md) incluem 23 portarias de gestão ausentes da compilação inicial, com texto pesquisável e PDF oficial. Para a evolução histórica, a [tabela da CVM](auditoria/consolidacao/datas-de-entrada-em-vigor.json) identifica datas de entrada em vigor das resoluções examinadas no projeto de revisão e consolidação.
+
+## Conferência de 2 de dezembro de 2026
+
+O confronto cobriu as 2.611 fichas em nove séries do catálogo da CVM. A coluna de revogação registrou 1.162 fichas com indicação expressa e 1.449 sem essa indicação. A vigência em determinada data depende também do ato modificador e das cláusulas de produção de efeitos. Veja os [casos com vigência documentada](auditoria/vigencia-documentada.md).
+
+As [portarias institucionais](auditoria/portarias-institucionais/) e as [portarias históricas de consolidação](auditoria/consolidacao/) acrescentam 25 atos que estavam fora dessas nove listagens. O [cruzamento com o Estoque Regulatório oficial](auditoria/estoque-regulatorio/conferencia.md) cobre as 155 referências da edição de 8 de setembro de 2026.
+
+A [conferência individual](auditoria/conferencia-individual.jsonl) registra a fonte por ficha. Para as diferenças de extração e seleção de documentos, consulte a [reconciliação](auditoria/reconciliacao/), inclusive as 14 resoluções cuja ficha oferece uma justificativa regulatória separada. Os [23 originais digitalizados](auditoria/ocr/originais.json) permitem verificar as transcrições por OCR. A [Resolução 175 e seus anexos](anexos/resolucao-175/) incluem o PDF consolidado com a atualização 247 e os documentos avulsos.
