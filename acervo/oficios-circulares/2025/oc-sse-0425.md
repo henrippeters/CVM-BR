@@ -16,13 +16,15 @@ baixado_em: 2026-11-10
 ---
 # Ofício Circular CVM/SSE 04/25
 
+[PDF oficial e observações da conferência visual](../../../auditoria/ocr/oficio-sse-4-2025.md). A transcrição OCR serve à busca.
+
 02/07/2025, 17:30 SEI/CVM - 2355170 - Ofício-Circular
 
 COMISSÃO DE VALORES MOBILIÁRIOS
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP — CEP: 01333-010 — Brasil - Tel.: (11) 2146-2000
 SCN Q.02 — Bl. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
-www.cym.gov.br
+www.cvm.gov.br
 
 Ofício-Circular nº 4/2025/CVM/SSE
 
@@ -39,7 +41,7 @@ Prezados(as),
 1. Este Ofício-Circular tem como propósito divulgar as orientações e os entendimentos desta
 Superintendência de Securitização e Agronegócio - SSE sobre:
 
-(1) O novo sistema de cadastro das plataformas junto à CVM;
+(i) O novo sistema de cadastro das plataformas junto à CVM;
 (ii) Os documentos exigidos para instrução do pedido de registro, nos termos da Seção III,
 Capítulo VI, da RCVM 88, incluindo:
 
@@ -267,11 +269,11 @@ eletrônica de 2015.
 Q CVM Documento assinado eletronicamente por Marcelo Firmino dos Santos, Chefe de Divisão, em
 ironia 02/07/2025, às 17:27, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-+ À autenticidade do documento pode ser conferida no site https://sci.cvm.gov.br/conferir autenticidade,
-Pá * informando o código verificador 2355170 e o código CRC 44071CDO.
++ À autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade,
+Pá * informando o código verificador 2355170 e o código CRC 44071CD0.
 
-Fte E ar This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir autenticidade, and typing the
-eira "Código Verificador" 2355170 and the "Código CRC" 44071CDO.
+Fte E ar This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the
+eira "Código Verificador" 2355170 and the "Código CRC" 44071CD0.
 
 Referência: Processo nº 19957.009383/2021-43 Documento SEI nº 2355170
 
