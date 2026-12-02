@@ -4,9 +4,9 @@ Mercado de capitais brasileiro, companhias abertas, fundos, ofertas públicas, i
 
 ## Onde pesquisar
 
-O [acervo em Markdown](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16) organiza um arquivo por ato, espécie e ano. O [relatório de cobertura da edição inicial](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16/COBERTURA.md) descreve as séries. A edição de partida informa **2.611 registros**. A contagem é do compilador.
+O [acervo em Markdown deste repositório](acervo/) organiza um arquivo por ato, espécie e ano. O [relatório de cobertura da edição inicial](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16/COBERTURA.md) descreve as séries. A edição de partida informa **2.611 registros**. A contagem é do compilador.
 
-Consulte os textos em `acervo/`. A carga em lote usa a revisão em `fontes.json`. Para pesquisar no computador, execute `git grep -in pagamento -- acervo/` após clonar este repositório. A versão integral da edição inicial também está disponível no link acima.
+Consulte os textos em `acervo/`. A carga em lote usa a revisão em `fontes.json`. Para pesquisar no computador, execute `git grep -in pagamento -- acervo/ complementos/` após clonar este repositório. A edição inicial está identificada em [fontes.json](fontes.json).
 
 ## Vigência e atualização
 
@@ -27,3 +27,5 @@ O confronto cobriu as 2.611 fichas em nove séries do catálogo da CVM. A coluna
 As [portarias institucionais](auditoria/portarias-institucionais/) e as [portarias históricas de consolidação](auditoria/consolidacao/) acrescentam 25 atos que estavam fora dessas nove listagens. O [cruzamento com o Estoque Regulatório oficial](auditoria/estoque-regulatorio/conferencia.md) cobre as 155 referências da edição de 8 de setembro de 2026.
 
 A [conferência individual](auditoria/conferencia-individual.jsonl) registra a fonte por ficha. Para as diferenças de extração e seleção de documentos, consulte a [reconciliação](auditoria/reconciliacao/), inclusive as 14 resoluções cuja ficha oferece uma justificativa regulatória separada. Os [23 originais digitalizados](auditoria/ocr/originais.json) permitem verificar as transcrições por OCR. A [Resolução 175 e seus anexos](anexos/resolucao-175/) incluem o PDF consolidado com a atualização 247 e os documentos avulsos.
+
+Os [nove ofícios conferidos com os documentos principais](auditoria/reconciliacao/oficios-e-anexos.json) também têm os PDFs oficiais arquivados.
