@@ -1,0 +1,42 @@
+[
+  {
+    "titulo": "Portaria CVM/PTE 109/20: Atos Normativos Vigentes",
+    "fonte": "https://www.gov.br/cvm/pt-br/assuntos/normas/revisao-e-consolidacao-de-normas/portaria-cvm-pte-109-20-atos-normativos-vigentes-atos-normativos-vigentes.pdf/@@display-file/file",
+    "sha256": "657d03c324ee720ff43d109709e5f112d71279c0872f760b108549b30379156c",
+    "arquivo": "portaria-pte-109-2020.pdf",
+    "arquivo_compilacao": [],
+    "nota_oficial": "Portaria CVM/PTE 109/20: Atos Normativos Vigentes (revogada pela Portaria CVM/PTE 73/22)",
+    "consulta": "2026-12-02"
+  },
+  {
+    "titulo": "Portaria CVM/PTE 108/20: Revisão e Consolidação dos Atos Normativos da CVM",
+    "fonte": "https://www.gov.br/cvm/pt-br/assuntos/normas/revisao-e-consolidacao-de-normas/PortariaPTE108consolidada.pdf/@@display-file/file",
+    "sha256": "45e49f080b99f7f0e3cb7132cd02ed543c2b3e6882c56b7df8fb0de075230490",
+    "arquivo": "portaria-pte-108-2020.pdf",
+    "arquivo_compilacao": [
+      "normas-cvm-0d3002402351d3abef6f8c3c6ac3ad16fbc41e16/portarias/2020/portaria2020_108.md"
+    ],
+    "nota_oficial": "Portaria CVM/PTE 108/20: Revisão e Consolidação dos Atos Normativos da CVM",
+    "consulta": "2026-12-02"
+  },
+  {
+    "titulo": "Portaria CVM/PTE 73/22: Atos Normativos Vigentes",
+    "fonte": "https://www.gov.br/cvm/pt-br/assuntos/normas/revisao-e-consolidacao-de-normas/PortariaCVM_PTE_73_2022.pdf/@@display-file/file",
+    "sha256": "fc45bfbdf161124abda07274861250f45efc8d7e1f430b32ac654abd2744cf5e",
+    "arquivo": "portaria-pte-73-2022.pdf",
+    "arquivo_compilacao": [],
+    "nota_oficial": "Portaria CVM/PTE 73/22: Atos Normativos Vigentes (revogada pela Portaria CVM/PTE 123/22)",
+    "consulta": "2026-12-02"
+  },
+  {
+    "titulo": "Portaria CVM/PTE 123/22: Atos Normativos Vigentes",
+    "fonte": "https://www.gov.br/cvm/pt-br/assuntos/normas/revisao-e-consolidacao-de-normas/PortariaCVM1232022.pdf/@@display-file/file",
+    "sha256": "c4ad02c336a2e66c6da1be4036feee8f7597652fa5cc7aff366b5eefd00139b0",
+    "arquivo": "portaria-pte-123-2022.pdf",
+    "arquivo_compilacao": [
+      "normas-cvm-0d3002402351d3abef6f8c3c6ac3ad16fbc41e16/portarias/2022/portaria2022_123.md"
+    ],
+    "nota_oficial": "Portaria CVM/PTE 123/22: Atos Normativos Vigentes",
+    "consulta": "2026-12-02"
+  }
+]

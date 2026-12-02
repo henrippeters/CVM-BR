@@ -1,0 +1,998 @@
+[
+  {
+    "linha": 7,
+    "ato_abrangido": "Instrução CVM 260, de 9 de abril de 1997",
+    "resolucao_editada": "Resolução CVM 6, de 14 de setembro de 2020",
+    "entrada_em_vigor_informada": "2020-09-15"
+  },
+  {
+    "linha": 8,
+    "ato_abrangido": "Instrução CVM 569, de 14 de outubro de 2015",
+    "resolucao_editada": "Resolução CVM 8, de 14 de outubro de 2020",
+    "entrada_em_vigor_informada": "2021-02-01"
+  },
+  {
+    "linha": 9,
+    "ato_abrangido": "Instrução CVM 521, de 25 de abril de 2012",
+    "resolucao_editada": "Resolução CVM 9, de 27 de outubro de 2020",
+    "entrada_em_vigor_informada": "2020-12-01"
+  },
+  {
+    "linha": 10,
+    "ato_abrangido": "Instrução CVM 265, de 18 de julho de 1997",
+    "resolucao_editada": "Resolução CVM 10, de 3 de novembro de 2020",
+    "entrada_em_vigor_informada": "2020-12-01"
+  },
+  {
+    "linha": 11,
+    "ato_abrangido": "Instrução CVM 427, de 27 de janeiro de 2006",
+    "resolucao_editada": "Resolução CVM 10, de 3 de novembro de 2020",
+    "entrada_em_vigor_informada": "2020-12-01"
+  },
+  {
+    "linha": 12,
+    "ato_abrangido": "Instrução CVM 494, de 20 de abril de 2011",
+    "resolucao_editada": "Resolução CVM 11, de 18 de novembro de 2020",
+    "entrada_em_vigor_informada": "2020-12-01"
+  },
+  {
+    "linha": 13,
+    "ato_abrangido": "Instrução CVM 495, de 20 de abril de 2011",
+    "resolucao_editada": "Resolução CVM 12, de 18 de novembro de 2020",
+    "entrada_em_vigor_informada": "2020-12-01"
+  },
+  {
+    "linha": 14,
+    "ato_abrangido": "Instrução CVM 560, de 27 de março de 2015",
+    "resolucao_editada": "Resolução CVM 13, de 18 de novembro de 2020",
+    "entrada_em_vigor_informada": "2020-12-01"
+  },
+  {
+    "linha": 19,
+    "ato_abrangido": "Instrução CVM 497, de 3 de junho de 2011",
+    "resolucao_editada": "Resolução CVM 16, de 9 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-03-01"
+  },
+  {
+    "linha": 20,
+    "ato_abrangido": "Instrução CVM 583, de 20 de dezembro de 2016",
+    "resolucao_editada": "Resolução CVM 17, de 9 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-03-01"
+  },
+  {
+    "linha": 21,
+    "ato_abrangido": "Instrução CVM 592, de 17 de novembro de 2017",
+    "resolucao_editada": "Resolução CVM 19, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-04-01"
+  },
+  {
+    "linha": 22,
+    "ato_abrangido": "Deliberação CVM 783, de 17 de novembro de 2017",
+    "resolucao_editada": "Resolução CVM 19, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-04-01"
+  },
+  {
+    "linha": 23,
+    "ato_abrangido": "Instrução CVM 598, de 3 de maio de 2018",
+    "resolucao_editada": "Resolução CVM 20, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-04-01"
+  },
+  {
+    "linha": 24,
+    "ato_abrangido": "Deliberação CVM 633, de 6 de julho de 2010",
+    "resolucao_editada": "Resolução CVM 20, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-04-01"
+  },
+  {
+    "linha": 25,
+    "ato_abrangido": "Instrução CVM 426, de 28 de dezembro de 2005",
+    "resolucao_editada": "Resolução CVM 21, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 26,
+    "ato_abrangido": "Instrução CVM 558, de 26 de março de 2015",
+    "resolucao_editada": "Resolução CVM 21, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 27,
+    "ato_abrangido": "Deliberação CVM 51, de 25 de junho de 1987",
+    "resolucao_editada": "Resolução CVM 21, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 28,
+    "ato_abrangido": "Deliberação CVM 740, de 25 de junho de 1987",
+    "resolucao_editada": "Resolução CVM 21, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 29,
+    "ato_abrangido": "Deliberação CVM 764, de 4 de abril de 2017",
+    "resolucao_editada": "Resolução CVM 21, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 30,
+    "ato_abrangido": "Instrução CVM 61, de 17 de fevereiro de 1987",
+    "resolucao_editada": "Resolução CVM 22, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-04-01"
+  },
+  {
+    "linha": 31,
+    "ato_abrangido": "Instrução CVM 87, de 3 de novembro de 1988",
+    "resolucao_editada": "Resolução CVM 22, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-04-01"
+  },
+  {
+    "linha": 32,
+    "ato_abrangido": "Instrução CVM 308, de 14 de maio de 1999",
+    "resolucao_editada": "Resolução CVM 23, de 25 de fevereiro de 2021",
+    "entrada_em_vigor_informada": "2021-04-01"
+  },
+  {
+    "linha": 33,
+    "ato_abrangido": "Instrução CVM 626, de 15 de maio de 2020",
+    "resolucao_editada": "Resolução CVM 29, de 11 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-06-01"
+  },
+  {
+    "linha": 34,
+    "ato_abrangido": "Instrução CVM 539, de 13 de novembro de 2013",
+    "resolucao_editada": "Resolução CVM 30, de 11 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-06-01"
+  },
+  {
+    "linha": 35,
+    "ato_abrangido": "Instrução CVM 541, de 20 de dezembro de 2013",
+    "resolucao_editada": "Resolução CVM 31, de 19 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-06-01"
+  },
+  {
+    "linha": 36,
+    "ato_abrangido": "Instrução CVM 542, de 20 de dezembro de 2013",
+    "resolucao_editada": "Resolução CVM 32, de 19 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-06-01"
+  },
+  {
+    "linha": 37,
+    "ato_abrangido": "Instrução CVM 543, de 20 de dezembro de 2013",
+    "resolucao_editada": "Resolução CVM 33, de 19 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-06-01"
+  },
+  {
+    "linha": 38,
+    "ato_abrangido": "Instrução CVM 441, de 10 de novembro de 2006",
+    "resolucao_editada": "Resolução CVM 34, de 19 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-06-01"
+  },
+  {
+    "linha": 39,
+    "ato_abrangido": "Deliberação CVM 105, de 22 de janeiro de 1991",
+    "resolucao_editada": "Resolução CVM 35, de 26 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 40,
+    "ato_abrangido": "Instrução CVM 51, 9 de junho de 1986",
+    "resolucao_editada": "Resolução CVM 35, de 26 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 41,
+    "ato_abrangido": "Instrução CVM 333, 6 de abril de 2000",
+    "resolucao_editada": "Resolução CVM 35, de 26 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 42,
+    "ato_abrangido": "Instrução CVM nº 505, 27 de setembro de 2011",
+    "resolucao_editada": "Resolução CVM 35, de 26 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 43,
+    "ato_abrangido": "Instrução CVM 402, de 27 de janeiro de 2004",
+    "resolucao_editada": "Resolução CVM 36, de 26 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 44,
+    "ato_abrangido": "Instrução CVM 454, de 30 de abril de 2007",
+    "resolucao_editada": "Resolução CVM 37, de 26 de maio de 2021",
+    "entrada_em_vigor_informada": "2021-07-01"
+  },
+  {
+    "linha": 48,
+    "ato_abrangido": "Instrução CVM 529, de 1º de novembro de 2012",
+    "resolucao_editada": "Resolução CVM 43, de 17 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-09-01"
+  },
+  {
+    "linha": 49,
+    "ato_abrangido": "Instrução CVM nº 358, de 3 de janeiro de 2002",
+    "resolucao_editada": "Resolução CVM 44, de 23 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-09-01"
+  },
+  {
+    "linha": 50,
+    "ato_abrangido": "Instrução CVM 607, de 17 de junho de 2019",
+    "resolucao_editada": "Resolução CVM 45, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 51,
+    "ato_abrangido": "Deliberação CVM 501, de 3 de março de 2006",
+    "resolucao_editada": "Resolução CVM 45, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 52,
+    "ato_abrangido": "Deliberação CVM 855, de 30 de abril de 2020",
+    "resolucao_editada": "Resolução CVM 45, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 53,
+    "ato_abrangido": "Deliberação CVM  861, de 23 de julho de 2020",
+    "resolucao_editada": "Resolução CVM 45, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 54,
+    "ato_abrangido": "Deliberação CVM 463, de de 25 de julho de 2003",
+    "resolucao_editada": "Resolução CVM 46, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 55,
+    "ato_abrangido": "Deliberação CVM 468, de  7 de julho de 2004",
+    "resolucao_editada": "Resolução CVM 46, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 56,
+    "ato_abrangido": "Deliberação CVM 558, de 12 de novembro de 2008",
+    "resolucao_editada": "Resolução CVM 46, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 57,
+    "ato_abrangido": "Instrução CVM 608, de 25 de junho de 2019",
+    "resolucao_editada": "Resolução CVM 47, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 58,
+    "ato_abrangido": "Deliberação CVM 481, de 29 de abril de 2005",
+    "resolucao_editada": "Resolução CVM 48, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 59,
+    "ato_abrangido": "Deliberação CVM 710,  de  28 de maio de 2013",
+    "resolucao_editada": "Resolução CVM 48, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 60,
+    "ato_abrangido": "Deliberação CVM 749, de 15 de janeiro de 2016",
+    "resolucao_editada": "Resolução CVM 49, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 61,
+    "ato_abrangido": "Instrução CVM nº 617, de 5 de dezembro de 2019",
+    "resolucao_editada": "Resolução CVM 50, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 62,
+    "ato_abrangido": "Instrução CVM nº 510, de 5 de dezembro de 2011",
+    "resolucao_editada": "Resolução CVM 51, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 63,
+    "ato_abrangido": "-",
+    "resolucao_editada": "Resolução CVM 52, de 31 de agosto de 2021",
+    "entrada_em_vigor_informada": "2021-10-01"
+  },
+  {
+    "linha": 85,
+    "ato_abrangido": "-",
+    "resolucao_editada": "Resolução CVM 53, de 15 de outubro de 2021",
+    "entrada_em_vigor_informada": "2021-11-01"
+  },
+  {
+    "linha": 86,
+    "ato_abrangido": "Instrução CVM nº 110, de 28 de dezembro de 1989",
+    "resolucao_editada": "Resolução CVM 54, de 20 de outubro de 2021",
+    "entrada_em_vigor_informada": "2021-11-01"
+  },
+  {
+    "linha": 87,
+    "ato_abrangido": "Deliberação CVM nº 323, de 23 de novembro de 1999",
+    "resolucao_editada": "Resolução CVM 55, de 20 de outubro de 2021",
+    "entrada_em_vigor_informada": "2021-11-01"
+  },
+  {
+    "linha": 88,
+    "ato_abrangido": "Deliberação CVM nº 447, de 24 de setembro de 2002",
+    "resolucao_editada": "Resolução CVM 55, de 20 de outubro de 2021",
+    "entrada_em_vigor_informada": "2021-11-01"
+  },
+  {
+    "linha": 89,
+    "ato_abrangido": "Deliberação CVM nº 458, de 29 de abril de 2003",
+    "resolucao_editada": "Resolução CVM 55, de 20 de outubro de 2021",
+    "entrada_em_vigor_informada": "2021-11-01"
+  },
+  {
+    "linha": 90,
+    "ato_abrangido": "Deliberação CVM nº 536, de 29 de fevereiro de 2008",
+    "resolucao_editada": "Resolução CVM 55, de 20 de outubro de 2021",
+    "entrada_em_vigor_informada": "2021-11-01"
+  },
+  {
+    "linha": 91,
+    "ato_abrangido": "Deliberação CVM nº 776, de 20 de julho de 2017",
+    "resolucao_editada": "Resolução CVM 55, de 20 de outubro de 2021",
+    "entrada_em_vigor_informada": "2021-11-01"
+  },
+  {
+    "linha": 92,
+    "ato_abrangido": "-",
+    "resolucao_editada": "Resolução CVM 56, de 20 de outubro de 2021",
+    "entrada_em_vigor_informada": "2021-11-01"
+  },
+  {
+    "linha": 93,
+    "ato_abrangido": "-",
+    "resolucao_editada": "Resolução CVM 57, de 20 de outubro de 2021",
+    "entrada_em_vigor_informada": "2021-11-01"
+  },
+  {
+    "linha": 94,
+    "ato_abrangido": "Instrução CVM nº 414, de 30 de dezembro de 2004",
+    "resolucao_editada": "Resolução CVM 60, de 23 de dezembro de 2021",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 95,
+    "ato_abrangido": "Instrução CVM nº 600, de 1º de agosto de 2018",
+    "resolucao_editada": "Resolução CVM 60, de 23 de dezembro de 2021",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 99,
+    "ato_abrangido": "Instrução CVM nº 8, de 8 de outubro de 1979",
+    "resolucao_editada": "Resolução CVM 62, de 19 de janeiro de 2022",
+    "entrada_em_vigor_informada": "2022-02-01"
+  },
+  {
+    "linha": 100,
+    "ato_abrangido": "Deliberação CVM nº 14, de de 23 de dezembro de 1983",
+    "resolucao_editada": "Resolução CVM 62, de 19 de janeiro de 2022",
+    "entrada_em_vigor_informada": "2022-02-01"
+  },
+  {
+    "linha": 101,
+    "ato_abrangido": "Instrução CVM nº 7, de 21 de setembro de 1979",
+    "resolucao_editada": "Resolução CVM 63, de 19 de janeiro de 2022",
+    "entrada_em_vigor_informada": "2022-02-01"
+  },
+  {
+    "linha": 102,
+    "ato_abrangido": "Instrução CVM nº 14, de 17 de outubro de 1980",
+    "resolucao_editada": "Resolução CVM 63, de 19 de janeiro de 2022",
+    "entrada_em_vigor_informada": "2022-02-01"
+  },
+  {
+    "linha": 103,
+    "ato_abrangido": "Deliberação CVM nº 9, de 24 de outubro de 1980",
+    "resolucao_editada": "Resolução CVM 63, de 19 de janeiro de 2022",
+    "entrada_em_vigor_informada": "2022-02-01"
+  },
+  {
+    "linha": 104,
+    "ato_abrangido": "Deliberação CVM nº 443, de 16 de julho de 2002",
+    "resolucao_editada": "Resolução CVM 63, de 19 de janeiro de 2022",
+    "entrada_em_vigor_informada": "2022-02-01"
+  },
+  {
+    "linha": 105,
+    "ato_abrangido": "Nota Explicativa CVM nº 14, de 8 de outubro de 1979",
+    "resolucao_editada": "Resolução CVM 63, de 19 de janeiro de 2022",
+    "entrada_em_vigor_informada": "2022-02-01"
+  },
+  {
+    "linha": 106,
+    "ato_abrangido": "Nota Explicativa CVM nº 20, de 17 de outubro de 1980",
+    "resolucao_editada": "Resolução CVM 63, de 19 de janeiro de 2022",
+    "entrada_em_vigor_informada": "2022-02-01"
+  },
+  {
+    "linha": 107,
+    "ato_abrangido": "Portaria CVM/PTE/ Nº 190/2019, de 6 de novembro de 2019",
+    "resolucao_editada": "Resolução CVM 68, de 10 de março de 2022",
+    "entrada_em_vigor_informada": "2022-04-01"
+  },
+  {
+    "linha": 108,
+    "ato_abrangido": "Deliberação CVM nº 659, de 24 de fevereiro de 2011",
+    "resolucao_editada": "Resolução CVM 68, de 22 de março de 2022",
+    "entrada_em_vigor_informada": "2022-04-01"
+  },
+  {
+    "linha": 109,
+    "ato_abrangido": "Instrução CVM nº 165, de 11 de dezembro de 1991",
+    "resolucao_editada": "Resolução CVM 70, de 22 de março de 2022",
+    "entrada_em_vigor_informada": "2022-04-01"
+  },
+  {
+    "linha": 110,
+    "ato_abrangido": "Instrução nº 324, de 19 de janeiro de 2000",
+    "resolucao_editada": "Resolução CVM 70, de 22 de março de 2022",
+    "entrada_em_vigor_informada": "2022-04-01"
+  },
+  {
+    "linha": 111,
+    "ato_abrangido": "Instrução nº 627, de 22 de junho de 2020",
+    "resolucao_editada": "Resolução CVM 70, de 22 de março de 2022",
+    "entrada_em_vigor_informada": "2022-04-01"
+  },
+  {
+    "linha": 112,
+    "ato_abrangido": "Instrução CVM nº 567, de 17 de setembro de 2015",
+    "resolucao_editada": "Resolução CVM 77, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 113,
+    "ato_abrangido": "Instrução CVM nº 620, de 17 de março de 2020",
+    "resolucao_editada": "Resolução CVM 77, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 114,
+    "ato_abrangido": "Instrução CVM nº 319, de 3 de dezembro de 1999",
+    "resolucao_editada": "Resolução CVM 78, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 115,
+    "ato_abrangido": "Instrução CVM nº 565, de 15 de junho de 2015",
+    "resolucao_editada": "Resolução CVM 78, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 116,
+    "ato_abrangido": "Instrução CVM nº 367, de 29 de maio de 2002",
+    "resolucao_editada": "Resolução CVM 80, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 117,
+    "ato_abrangido": "Instrução CVM nº 480, de 7 de dezembro de 2009",
+    "resolucao_editada": "Resolução CVM 80, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 118,
+    "ato_abrangido": "Instrução CVM nº 372, de 28 de junho de 2002",
+    "resolucao_editada": "Resolução CVM 81, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 119,
+    "ato_abrangido": "Instrução CVM nº 481, de 17 de dezembro de 2009",
+    "resolucao_editada": "Resolução CVM 81, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 120,
+    "ato_abrangido": "Instrução CVM nº 625, de 14 de maio de 2020",
+    "resolucao_editada": "Resolução CVM 81, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 121,
+    "ato_abrangido": "Instrução CVM nº 462, de 26 de novembro de 2007",
+    "resolucao_editada": "Resolução CVM 82, de 29 de março de 2022",
+    "entrada_em_vigor_informada": "2022-07-01"
+  },
+  {
+    "linha": 122,
+    "ato_abrangido": "Instrução CVM nº 401, de 29 de dezembro de 2003",
+    "resolucao_editada": "Resolução CVM 84, de 31 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 123,
+    "ato_abrangido": "Instrução CVM nº 361, de 5 de março de 2002",
+    "resolucao_editada": "Resolução CVM 85, de 31 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 124,
+    "ato_abrangido": "Instrução CVM nº 602, de 27 de agosto de 2018",
+    "resolucao_editada": "Resolução CVM 86, de 31 de março de 2022",
+    "entrada_em_vigor_informada": "2022-05-02"
+  },
+  {
+    "linha": 125,
+    "ato_abrangido": "Instrução CVM nº 588, de 13 de julho de 2017",
+    "resolucao_editada": "Resolução CVM 88, de 27 de abril de 2022",
+    "entrada_em_vigor_informada": "2022-07-01"
+  },
+  {
+    "linha": 126,
+    "ato_abrangido": "Instrução CVM nº 384, de 17 de março de 2003",
+    "resolucao_editada": "Resolução CVM 133, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-07-01"
+  },
+  {
+    "linha": 127,
+    "ato_abrangido": "Instrução CVM nº 168, 23 de dezembro de 1991",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 128,
+    "ato_abrangido": "Instrução CVM nº 283, de 10 de julho de 1998 ",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 129,
+    "ato_abrangido": "Instrução CVM nº 312, de 13 de agosto de 1999 ",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 130,
+    "ato_abrangido": "Instrução CVM nº 330, de 17 de março de 2000 ",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 131,
+    "ato_abrangido": "Instrução CVM nº 461, de 23 de outubro de 2007",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 132,
+    "ato_abrangido": "Instrução CVM nº 467, de 10 de abril de 2008 ",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 133,
+    "ato_abrangido": "Instrução CVM nº 468, de 18 de abril de 2008 ",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 134,
+    "ato_abrangido": "Instrução CVM nº 499, de 13 de julho de 2011",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 135,
+    "ato_abrangido": "Instrução CVM nº 508, de 19 de outubro de 2011 ",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 136,
+    "ato_abrangido": "Instrução CVM nº 544, de 20 de dezembro de 2013",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 137,
+    "ato_abrangido": "Nota Explicativa CVM nº 24, de 27 de novembro de 1981",
+    "resolucao_editada": "Resolução CVM 135, de 10 de junho de 2022",
+    "entrada_em_vigor_informada": "2022-09-01"
+  },
+  {
+    "linha": 141,
+    "ato_abrangido": "Instrução CVM nº 400, de 29 de dezembro de 2003",
+    "resolucao_editada": "Resolução CVM 160, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 142,
+    "ato_abrangido": "Instrução CVM nº 471, de 8 de agosto de 2008",
+    "resolucao_editada": "Resolução CVM 160, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 143,
+    "ato_abrangido": "Instrução CVM nº 476, de 16 de janeiro de 2009",
+    "resolucao_editada": "Resolução CVM 160, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 144,
+    "ato_abrangido": "Instrução CVM nº 530, de 22 de novembro de 2012",
+    "resolucao_editada": "Resolução CVM 160, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 145,
+    "ato_abrangido": "Deliberação CVM nº 476, de 25 de janeiro de 2005",
+    "resolucao_editada": "Resolução CVM 160, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 146,
+    "ato_abrangido": "Deliberação CVM nº 533, de 29 de janeiro de 2008",
+    "resolucao_editada": "Resolução CVM 160, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 147,
+    "ato_abrangido": "Deliberação CVM nº 809, 19 de fevereiro de 2019",
+    "resolucao_editada": "Resolução CVM 160, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 148,
+    "ato_abrangido": "Deliberação CVM nº 818, de 30 de abril de 2019",
+    "resolucao_editada": "Resolução CVM 160, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 149,
+    "ato_abrangido": "Deliberação CVM nº 850, de 7 de abril de 2020",
+    "resolucao_editada": "Resolução CVM 160, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 150,
+    "ato_abrangido": "Instrução CVM nº 566, de 31 de julho de 2015",
+    "resolucao_editada": "Resolução CVM 163, de 13 de julho de 2022",
+    "entrada_em_vigor_informada": "2023-01-02"
+  },
+  {
+    "linha": 151,
+    "ato_abrangido": "Instrução CVM nº 153, de 24 de julho de 1991",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 152,
+    "ato_abrangido": "Instrução CVM nº 186, de 17 de março de 1992",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 153,
+    "ato_abrangido": "Instrução CVM nº 279, de 14 de maio de 1998",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 154,
+    "ato_abrangido": "Instrução CVM nº 356, de 17 de dezembro de 2001",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 155,
+    "ato_abrangido": "Instrução CVM nº 359, de 22 de janeiro de 2002",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 156,
+    "ato_abrangido": "Instrução CVM nº 398, de 28 de outubro de 2003",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 157,
+    "ato_abrangido": "Instrução CVM nº 399, de 21 de novembro de 2003",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 158,
+    "ato_abrangido": "Instrução CVM nº 423, de 28 de setembro de 2005",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 159,
+    "ato_abrangido": "Instrução CVM nº 432, de 1º de junho de 2006",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 160,
+    "ato_abrangido": "Instrução CVM nº 444, de 8 de dezembro de 2006",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 161,
+    "ato_abrangido": "Instrução CVM nº 459, de 17 de setembro de 2007",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 162,
+    "ato_abrangido": "Instrução CVM nº 472, de 31 de outubro de 2008",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 163,
+    "ato_abrangido": "Instrução CVM nº 484, de 21 de julho de 2010",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 164,
+    "ato_abrangido": "Instrução CVM nº 504, de 21 de setembro de 2011",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 165,
+    "ato_abrangido": "Instrução CVM nº 554, de 17 de dezembro de 2014",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 166,
+    "ato_abrangido": "Instrução CVM nº 555, de 17 de dezembro de 2014",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 167,
+    "ato_abrangido": "Instrução CVM nº 578, de 30 de agosto de 2016",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 168,
+    "ato_abrangido": "Deliberação CVM nº 546, de 4 de agosto de 2008",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 169,
+    "ato_abrangido": "Deliberação CVM nº 571, de 31 de março de 2008",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 170,
+    "ato_abrangido": "Deliberação CVM nº 782, de 25 de outubro de 2017",
+    "resolucao_editada": "Resolução CVM 175, de 23 de dezembro de 2022",
+    "entrada_em_vigor_informada": "2023-04-03"
+  },
+  {
+    "linha": 174,
+    "ato_abrangido": "Instrução CVM nº 332, de 4 de abril de 2000",
+    "resolucao_editada": "Resolução CVM 182, de 11 de maio de 2023",
+    "entrada_em_vigor_informada": "2023-06-01"
+  },
+  {
+    "linha": 178,
+    "ato_abrangido": "Instrução CVM nº 158, de 21 de agosto de 1991",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 179,
+    "ato_abrangido": "Instrução CVM nº 295, de 2 de dezembro de 1998",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 180,
+    "ato_abrangido": "Instrução CVM nº 337, de 15 de maio de 2000",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 181,
+    "ato_abrangido": "Instrução CVM nº 339, de 21 de junho de 2000",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 182,
+    "ato_abrangido": "Instrução CVM nº 347, de 29 de setembro de 2000 ",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 183,
+    "ato_abrangido": "Instrução CVM nº 354, de 24 de julho de 2001 ",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 184,
+    "ato_abrangido": "Instrução CVM nº 360, de 29 de janeiro de 2002 ",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 185,
+    "ato_abrangido": "Instrução CVM nº 397, de 16 de outubro de 2003",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 186,
+    "ato_abrangido": "Instrução CVM nº 431, de 29 de maio de 2006 ",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 187,
+    "ato_abrangido": "Instrução CVM nº 451, de 3 de abril de 2007",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 188,
+    "ato_abrangido": "Instrução CVM nº 456, de 22 de junho de 2007",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 189,
+    "ato_abrangido": "Instrução CVM nº 478, de 11 de setembro de 2009",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 190,
+    "ato_abrangido": "Instrução CVM nº 482, de 5 de abril de 2010",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 191,
+    "ato_abrangido": "Instrução CVM nº 486, de 17 de novembro de 2010",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 192,
+    "ato_abrangido": "Instrução CVM nº 488, de 16 de dezembro de 2010",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 193,
+    "ato_abrangido": "Instrução CVM nº 493, de 24 de março de 2011",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 194,
+    "ato_abrangido": "Instrução CVM nº 500, de 15 de julho de 2011",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 195,
+    "ato_abrangido": "Instrução CVM nº 507, de 29 de setembro de 2011",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 196,
+    "ato_abrangido": "Instrução CVM nº 517, de 29 de dezembro de 2011 ",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 197,
+    "ato_abrangido": "Instrução CVM nº 518, de 23 de janeiro de 2012",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 198,
+    "ato_abrangido": "Instrução CVM nº 525, de 10 de setembro de 2012",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 199,
+    "ato_abrangido": "Instrução CVM nº 528, de 23 de outubro de 2012",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 200,
+    "ato_abrangido": "Instrução CVM nº 532, de 27 de março de 2013",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 201,
+    "ato_abrangido": "Instrução CVM nº 533, de 24 de abril de 2013",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 202,
+    "ato_abrangido": "Instrução CVM nº 537 de 16 de setembro de 2013",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 203,
+    "ato_abrangido": "Instrução CVM nº 546, de 3 de fevereiro de 2014",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 204,
+    "ato_abrangido": "Instrução CVM nº 548, de 6 de maio de 2014",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 205,
+    "ato_abrangido": "Instrução CVM nº 551, de 25 de setembro de 2014",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 206,
+    "ato_abrangido": "Instrução CVM nº 571, de 25 de novembro de 2015",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 207,
+    "ato_abrangido": "Instrução CVM nº 573, de 9 de dezembro de 2015",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 208,
+    "ato_abrangido": "Instrução CVM nº 575, de 17 de maio de 2016",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 209,
+    "ato_abrangido": "Instrução CVM nº 580, de 15 de setembro de 2016",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 210,
+    "ato_abrangido": "Instrução CVM nº 584, de 22 de março de 2017 ",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 211,
+    "ato_abrangido": "Instrução CVM nº 585, de 5 de abril de 2017",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  },
+  {
+    "linha": 212,
+    "ato_abrangido": "Instrução CVM nº 589, de 18 de agosto de 2017",
+    "resolucao_editada": "Resolução CVM 192, de 18 de outubro de 2023",
+    "entrada_em_vigor_informada": "2023-11-01"
+  }
+]
