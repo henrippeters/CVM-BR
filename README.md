@@ -4,7 +4,7 @@ Mercado de capitais brasileiro, companhias abertas, fundos, ofertas públicas, i
 
 ## Onde pesquisar
 
-O [acervo em Markdown](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16) organiza um arquivo por ato, espécie e ano. O [relatório de cobertura da edição inicial](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16/COBERTURA.md) descreve as séries. A edição de partida informa **2.611 registros**. A contagem é do compilador. A comparação independente de cada registro com o índice oficial está pendente.
+O [acervo em Markdown](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16) organiza um arquivo por ato, espécie e ano. O [relatório de cobertura da edição inicial](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16/COBERTURA.md) descreve as séries. A edição de partida informa **2.611 registros**. A contagem é do compilador.
 
 Consulte os textos em `acervo/`. A carga em lote usa a revisão em `fontes.json`. Para pesquisar no computador, execute `git grep -in pagamento -- acervo/` após clonar este repositório. A versão integral da edição inicial também está disponível no link acima.
 
@@ -13,3 +13,7 @@ Consulte os textos em `acervo/`. A carga em lote usa a revisão em `fontes.json`
 Confira o texto original ou consolidado, os anexos, o dispositivo alterador ou revogador e sua data de efeitos na [consulta oficial](https://conteudo.cvm.gov.br/legislacao/). O marcador de revogação e o texto convertido do acervo auxiliar exigem conferência para a data do fato pesquisado. O histórico Git permite recuperar a edição consultada.
 
 A atualização diária no Codex consulta a fonte oficial e o DOU, confere alterações na compilação de [Bruno Moniz](https://github.com/BrunooMoniz/normas-cvm) e registra atos novos, correções e lacunas. Para pesquisa histórica, guarde o identificador do commit junto da referência oficial.
+
+## Conferência com o órgão emissor
+
+Consulte as [vigências documentadas por dispositivo](auditoria/vigencia-documentada.md), os [PDFs oficiais das portarias históricas](auditoria/consolidacao/) e o [relatório de redações](auditoria/resultado.json). A publicação no DOU, o início da vigência e os efeitos de cada dispositivo podem ter datas distintas.
