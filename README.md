@@ -6,7 +6,7 @@ Mercado de capitais brasileiro, companhias abertas, fundos, ofertas públicas, i
 
 O [acervo em Markdown](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16) organiza um arquivo por ato, espécie e ano. O [relatório de cobertura da edição inicial](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16/COBERTURA.md) descreve as séries. A edição de partida informa **2.611 registros**. A contagem é do compilador. A comparação independente de cada registro com o índice oficial está pendente.
 
-Para pesquisar o acervo completo no computador, use `git clone --recurse-submodules https://github.com/henrippeters/CVM-BR.git`. Na pasta clonada, pesquise com `git grep --recurse-submodules -in -e "oferta pública"`.
+Consulte os textos em `acervo/`. A carga em lote usa a revisão em `fontes.json`. Para pesquisar no computador, execute `git grep -in pagamento -- acervo/` após clonar este repositório. A versão integral da edição inicial também está disponível no link acima.
 
 ## Vigência e atualização
 
