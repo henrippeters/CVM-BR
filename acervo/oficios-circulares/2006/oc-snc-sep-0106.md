@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0106.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0106.pdf"
-sha256_arquivo: 64382bea97b5df2e1b7861eb0dd390dd453d0a9642cd40666f102712c6747c7b
+sha256_arquivo: "64382bea97b5df2e1b7861eb0dd390dd453d0a9642cd40666f102712c6747c7b"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SNC/SEP/N° 01/06"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SNC/SEP 01/06
 
@@ -115,7 +117,8 @@ l) item 29 que modifica algumas orientações sobre a atividade dos auditores in
 Para facilitar o entendimento da evolução ocorrida em relação ao ofício circular anterior, além da versão final, está sendo também
 divulgada a versão contendo as principais alterações (adições e exclusões) efetuadas. A leitura completa de cada tópico é
 imprescindível tendo em vista a necessidade de compreensão ampla do assunto.
-Este Ofício­Circular orienta e comenta sobre as normas e a divulgação de informações contábeis e substitui o OFÍCIOCIRCULAR/CVM/SNC/SEP Nº 01/2005.
+Este Ofício­Circular orienta e comenta sobre as normas e a divulgação de informações contábeis e substitui o OFÍCIO­
+CIRCULAR/CVM/SNC/SEP Nº 01/2005.
 O conteúdo deste Ofício­Circular foi distribuído nos seguintes itens:
 1. Apresentação das Demonstrações Contábeis
 1.1 Apresentação adequada das demonstrações contábeis
@@ -629,7 +632,8 @@ As implicações legais estão previstas no artigo 157 da Lei 6.404/76, que trat
 normas da CVM, particularmente nas Instruções CVM de números 248/1996, 331/2000 e 358/2002, que tratam da divulgação
 das demonstrações contábeis requeridas em situação de registro em múltiplos mercados e da divulgação de fatos relevantes,
 inclusive daqueles relativos a mudanças de critérios contábeis. Por força dessas normas, as companhias abertas que divulgarem,
-no exterior, demonstrações ou informações adicionais às requeridas pela legislação societária deverão, simultaneamente, divulgálas também no País. A infração a estas normas, ou seja, a distribuição e uso de informação divulgada de forma desigual ou
+no exterior, demonstrações ou informações adicionais às requeridas pela legislação societária deverão, simultaneamente, divulgá­
+las também no País. A infração a estas normas, ou seja, a distribuição e uso de informação divulgada de forma desigual ou
 privilegiada, configura responsabilidade legal dos administradores e deve ser objeto de processo administrativo nesta CVM.
 Observe­se, ainda, que o registro nos órgãos reguladores de mercados mobiliários configura que, legalmente, a informação foi
 posta para o acesso de todos.
@@ -1101,7 +1105,8 @@ demonstrações contábeis divulgadas e, para isso, o administrador deve divulga
 escolhida.
 1.9.8 A norma americana sobre a divulgação das "non­GAAP financial measures"
 As questões associadas com a apresentação de medições contábeis non­GAAP foram historicamente comentadas no Acccounting
-Series Release nº 142, Reporting Cash Flow and Other Related Data (1973) e, posteriormente, no item C. Disclosure of NonGAAP Measures Such as "EBITDA" no documento Frequently Requested Accounting and Financial Reporting Interpretations and
+Series Release nº 142, Reporting Cash Flow and Other Related Data (1973) e, posteriormente, no item C. Disclosure of Non­
+GAAP Measures Such as "EBITDA" no documento Frequently Requested Accounting and Financial Reporting Interpretations and
 Guidance1 da Division of Corporation Finance em 31 de março de 2001 que, mais recentemente, foram reformuladas e ampliadas
 pela Regulação G estabelecido no Release 33­8176 "Conditions for use of Non­GAAP Financial Measures" 2, em 22 de janeiro de
 2003, por força do art 401 (b) da Lei Sarbanes­Oxley de 2002, e pelo documento emitido pela Division of Corporate Finance:
@@ -1590,7 +1595,8 @@ caixa
 Exige a divulgação dos critérios
 que a empresa utiliza na
 consideração dos investimentos
-classificados como equivalentescaixa.
+classificados como equivalentes­
+caixa.
 
 Exige a divulgação dos
 componentes que a empresa está
@@ -1957,7 +1963,8 @@ desses ativos, aumentando, consequentemente, o risco da Administração da compa
 Patrimonial, risco esse para o qual os Auditores Independentes devem ter atenção redobrada e que não encontra respaldo na
 imprescritibilidade do crédito tributário.
 8.3.3 Responsabilidade
-Tendo em vista a relevância que a questão impõe, objetiva o estabelecimento de uma cultura de envolvimento, participação próativa e responsabilidade interdependente entre os órgãos da administração, conselho fiscal e auditores independentes. Assim o
+Tendo em vista a relevância que a questão impõe, objetiva o estabelecimento de uma cultura de envolvimento, participação pró­
+ativa e responsabilidade interdependente entre os órgãos da administração, conselho fiscal e auditores independentes. Assim o
 faz quando requer o exame pelo conselho fiscal e a aprovação pelos órgãos da administração (art.4º) do estudo técnico de
 viabilidade. Aos auditores independentes é requerida a avaliação quanto à adequação dos procedimentos para a constituição e a
 manutenção do ativo e do passivo fiscal diferido, inclusive no que se refere às premissas utilizadas para a elaboração e atualização
@@ -2875,7 +2882,8 @@ sobre o tratamento dado aos efeitos da reavaliação sobre os dividendos, com a 
 efetuada, bem como as datas previstas das reavaliações subsequentes e/ou complementares.
 11.2 Periodicidade da Reavaliação de Ativos
 Quando uma empresa opta por realizar e contabilizar uma reavaliação de ativos, o critério ou base para avaliação do seu
-imobilizado muda radicalmente: deixa de ser o valor de custo e passa a ser valor de mercado ou de reposição. Mais do que valerse de uma permissão legal, a administração está enviando ao mercado a mensagem de que irá impactar os lucros futuros
+imobilizado muda radicalmente: deixa de ser o valor de custo e passa a ser valor de mercado ou de reposição. Mais do que valer­
+se de uma permissão legal, a administração está enviando ao mercado a mensagem de que irá impactar os lucros futuros
 buscando, nas operações, resgatar o valor de mercado ou o de reposição de seus ativos, e não mais apenas o de custo, o que tem
 vital diferença de interpretação econômica. Isso significa que as receitas de vendas serão comparadas com um novo nível de
 despesas, o que afeta o resultado e as conseqüentes destinações nos cálculos de dividendos e retenções do lucro. Portanto, as
@@ -4223,7 +4231,8 @@ VI – avais, fianças, hipotecas ou outras garantias concedidas em favor da EPE
 VII – a identificação do beneficiário principal ou grupo de beneficiários principais das atividades da EPE, na hipótese a que se
 refere o art. 4o.
 20.2.3 Consolidado na Redução ou Isenção de Tributos em Área Incentivada
-Ao adotar a forma de contabilização preconizada no item 8.1 (A Evidenciação da Provisão do Imposto de Renda), deste OfícioCircular, para sociedades controladas, o resultado de equivalência patrimonial registrado pela controladora, é composto por uma
+Ao adotar a forma de contabilização preconizada no item 8.1 (A Evidenciação da Provisão do Imposto de Renda), deste Ofício­
+Circular, para sociedades controladas, o resultado de equivalência patrimonial registrado pela controladora, é composto por uma
 parcela proporcional decorrente da contabilização daquele incentivo fiscal, registrado nas controladas a título de Reserva de
 Capital.
 Nessa circunstância, quando da elaboração das Demonstrações Contábeis Consolidadas, a conta de resultados acumulados,
@@ -4249,7 +4258,8 @@ DRE
 
 31/12/X0
 
-CONSO LIDADO
+CONSO ­
+LIDADO
 
 CONTROLADORA
 
@@ -4321,6 +4331,7 @@ Res. Cap.
 M2
 (b)
 
+­
 400
 
 Ajuste
@@ -4346,6 +4357,7 @@ Caixa
 Permanente;
 Investimento
 
+­
 1.200
 
 ­
@@ -6046,7 +6058,8 @@ dos pronunciamentos americanos que, no SFAS nº 2 – Accounting for Research an
 gastos com pesquisa e desenvolvimento – P& D – sejam apropriados ao resultado como despesa, o que obriga as empresas
 brasileiras listadas nas bolsas americanas a evidenciar essa divergência.
 No caso de uma empresa em fase pré­operacional, não existiriam dúvidas em afirmar que, na ausência de indicação de perda de
-substância econômica do respectivo projeto e mantidas as premissas do plano de negócios que levou a companhia aberta a iniciálo, tais despesas poderiam, ou melhor, deveriam ser ativadas. Tal afirmação está fundamentada na premissa de que referido
+substância econômica do respectivo projeto e mantidas as premissas do plano de negócios que levou a companhia aberta a iniciá­
+lo, tais despesas poderiam, ou melhor, deveriam ser ativadas. Tal afirmação está fundamentada na premissa de que referido
 plano de negócios já contemplou que as receitas a serem obtidas, durante um certo período de tempo, estarão inequivocamente
 vinculadas àquele esforço (sacrifício) inicial materializado pelos dispêndios ocorridos. Além disso, também podemos afirmar que
 estas, quando realizadas, serão incrementais, ou seja, capazes de aumentar a capacidade de geração de receitas, além de serem
@@ -6689,13 +6702,15 @@ No âmbito do mercado de valores mobiliários – MVM, dentro das medidas adotad
 estímulo e financiamento ao crescimento e desenvolvimento da atividade econômica e produtiva do país, esta Comissão de
 Valores Mobiliários, nos últimos anos, vem cumprindo sua competência legal através do aperfeiçoamento do arcabouço regulatório
 e do efetivo acompanhamento da atuação dos participantes do referido mercado.
-Neste contexto, o desenvolvimento do MVM necessita de um adequado sistema de divulgação das informações econômicofinanceiras das companhias abertas, com o intuito de propiciar a liquidez e eficiência daquele mercado, considerando os preceitos
+Neste contexto, o desenvolvimento do MVM necessita de um adequado sistema de divulgação das informações econômico­
+financeiras das companhias abertas, com o intuito de propiciar a liquidez e eficiência daquele mercado, considerando os preceitos
 da transparência e da evidenciação/divulgação completa (full disclosure) das informações que tenham ou que possam vir a ter
 influência sobre as decisões de investimentos dos investidores.
 Dessa forma, referidas informações divulgadas pelas companhias abertas devem por força de lei ser auditadas por profissionais
 qualificados que, embora contratados pelas mesmas, devem adotar uma postura independente e imparcial na prestação de seus
 serviços, na medida que o produto final de seu trabalho tem repercussão não só perante a entidade auditada, mas principalmente
-junto ao público externo (acionistas minoritários, potenciais investidores, credores, órgãos reguladores, entidades de autoregulação ­ bolsas de valores, analistas de investimento, agências de classificação de risco).
+junto ao público externo (acionistas minoritários, potenciais investidores, credores, órgãos reguladores, entidades de auto­
+regulação ­ bolsas de valores, analistas de investimento, agências de classificação de risco).
 Reconhecendo que tais profissionais, denominados auditores independentes, exercem um papel fundamental em todo esse
 processo, a regulação da atividade de auditoria independente no MVM está alicerçada nas seguintes premissas:
 a importância de um sistema de auditoria independente como suporte indispensável às atividades desenvolvidas pelo órgão
@@ -7006,7 +7021,8 @@ programa de educação profissional continuada de todo seu quadro funcional, seg
 Federal de Contabilidade – CFC e pelo Instituto dos Auditores Independentes do Brasil – IBRACON, com vistas a garantir a
 qualidade e o pleno atendimento das normas que regem o exercício da atividade de auditoria de demonstrações contábeis.
 A Resolução CFC n° 1060/05 (que revogou as Resoluções CFC n° 995/04 e 1014/04) versa sobre a implantação e
-implementação do programa de educação profissional continuada, que deve ser observado pelos Auditores Independentes Pessoa Física e por todos os contadores integrantes do quadro técnico dos Auditores Independentes – Pessoa Jurídica,
+implementação do programa de educação profissional continuada, que deve ser observado pelos Auditores Independentes ­
+Pessoa Física e por todos os contadores integrantes do quadro técnico dos Auditores Independentes – Pessoa Jurídica,
 devidamente registrados nesta CVM e inscritos no recém criado Cadastro Nacional de Auditores Independentes (CNAI). As
 atividades válidas para fins de cumprimento do programa de educação profissional continuada estão descritas no Anexo I da
 citada Resolução. O Anexo II refere­se às diretrizes para registro das entidades capacitadoras (responsáveis pelos eventos
@@ -7198,7 +7214,8 @@ empresa
 utiliza
 na
 consideração dos investimentos
-classificados como equivalentescaixa.
+classificados como equivalentes­
+caixa.
 
 Exige
 a

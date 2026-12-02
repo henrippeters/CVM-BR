@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0107.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0107.pdf"
-sha256_arquivo: cefe78a1c1c80ea72ad95bbd31e27a62d5a69a4e3deb66581e97ee5f7da52636
+sha256_arquivo: "cefe78a1c1c80ea72ad95bbd31e27a62d5a69a4e3deb66581e97ee5f7da52636"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SEP/N° 01/07"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SEP 01/07
 
@@ -239,7 +241,8 @@ observar
 as
 disposições
 do
-OFÍCIOCIRCULAR/CVM/SNC/SEP/Nº001/2007, de 14.02.07 (disponível na página da CVM), que contém
+OFÍCIO­
+CIRCULAR/CVM/SNC/SEP/Nº001/2007, de 14.02.07 (disponível na página da CVM), que contém
 orientação sobre a elaboração de informações contábeis pelas companhias abertas.
 O prazo final para entrega das demonstrações financeiras é de até 3 (três) meses após o encerramento
 do exercício social ou no mesmo dia de sua publicação pela imprensa ou de sua colocação à disposição
@@ -907,7 +910,8 @@ aberta, devendo obter o respectivo registro e, se for o caso, promover a admiss�
 novas ações no mercado secundário, no prazo máximo de 120 (cento e vinte) dias, contados da data da
 assembléia que aprovou a operação, observando as normas pertinentes editadas pela Comissão de
 Valores Mobiliários.
-Na forma do §4º, o descumprimento do disposto no artigo 223, §3º, dá ao acionista direito de retirarse da companhia, mediante o reembolso do valor das suas ações (artigo 45), nos 30 (trinta) dias
+Na forma do §4º, o descumprimento do disposto no artigo 223, §3º, dá ao acionista direito de retirar­
+se da companhia, mediante o reembolso do valor das suas ações (artigo 45), nos 30 (trinta) dias
 seguintes ao término do prazo nele referido, observando o disposto nos §§ 1º e 4º do artigo 137.
 
 10. ARTIGO 203 DA LSA
@@ -1145,7 +1149,8 @@ no
 item
 28.1
 do
-OFÍCIOCIRCULAR/CVM/SNC/SEP/nº001/07.
+OFÍCIO­
+CIRCULAR/CVM/SNC/SEP/nº001/07.
 Por fim, cabe destacar que a apresentação de consulta por parte da companhia não a exime do
 cumprimento, nos devidos prazos, das obrigações legais e regulamentares, ainda que objeto da
 consulta formulada.

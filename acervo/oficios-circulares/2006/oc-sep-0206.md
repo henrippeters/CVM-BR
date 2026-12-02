@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0206.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0206.pdf"
-sha256_arquivo: e88c07cc48a4bc0f9f45e45613a2519e509d01dcd379490541b044d54d322821
+sha256_arquivo: "e88c07cc48a4bc0f9f45e45613a2519e509d01dcd379490541b044d54d322821"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SEP/N° 02/06"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SEP 02/06
 
@@ -28,7 +30,8 @@ eventuais desvios e, conseqüentemente, reduzir a necessidade de formulação de
 penalidades.
 O presente instrumento, através das recomendações contidas nos itens a seguir relacionados, efetua a
 consolidação dos Ofícios­Circulares anteriormente emitidos pela Superintendência de Relações com Empresas,
-resume o disposto no OFÍCIO­CIRCULAR/CVM/SGE/Nº01/2003, reforça a orientação feita no OFÍCIOCIRCULAR/CVM/SEP/Nº01/2006, bem como acrescenta novas orientações.
+resume o disposto no OFÍCIO­CIRCULAR/CVM/SGE/Nº01/2003, reforça a orientação feita no OFÍCIO­
+CIRCULAR/CVM/SEP/Nº01/2006, bem como acrescenta novas orientações.
 Este Ofício­Circular não dispensa a leitura das normas aplicáveis, devendo ser observada a atualização da
 legislação societária e da regulamentação da CVM, em especial ocorridas após a presente data.
 Sugere­se, ainda, a leitura do OFÍCIO­CIRCULAR/CVM/SNC/SEP/Nº01/2006, de 22.02.06, disponível na
@@ -165,7 +168,8 @@ Quanto ao particular da vacância de cargos de membros do conselho fiscal e assu
 respectivo suplente, a SEP tem recebido constantes consultas sobre a forma adequada de
 atualização do formulário, cuja formatação não aceita o desequilíbrio entre o número de
 conselheiros titulares e suplentes, por força do art.161, §1º, da Lei nº6.404/76.
-Nesse caso, orienta­se que a companhia reapresente o IAN, fazendo incluir, no Quadro 14.02 "Outras Informações Consideradas Importantes para um Melhor Entendimento da Companhia",
+Nesse caso, orienta­se que a companhia reapresente o IAN, fazendo incluir, no Quadro 14.02 ­
+"Outras Informações Consideradas Importantes para um Melhor Entendimento da Companhia",
 observações quanto aos eventos que alteraram a situação da composição do Conselho Fiscal.
 Quando o equilíbrio vier a ser restabelecido, a companhia deverá voltar a reapresentar o IAN, no
 prazo de 10 (dez) dias úteis a contar da eleição do novo suplente, com as devidas atualizações,
@@ -1089,7 +1093,8 @@ genérica e as consultas em tese, orientando­se no sentido de que sejam apresen
 todos os elementos e argumentos julgados importantes para a manifestação conclusiva da
 CVM.
 Consultas em matéria contábil devem ser acompanhadas de manifestação do auditor
-independente sobre o assunto, de acordo com o disposto no item 28.1 do OfícioCircular/CVM/SNC/SEP/nº001/06.
+independente sobre o assunto, de acordo com o disposto no item 28.1 do Ofício­
+Circular/CVM/SNC/SEP/nº001/06.
 16. COMUNICAÇÕES COM A SUPERINTENDÊNCIA DE RELAÇÕES COM EMPRESAS
 (SEP)
 

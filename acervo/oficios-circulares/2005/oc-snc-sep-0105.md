@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0105.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0105.pdf"
-sha256_arquivo: d1497f0756c087a60c0a695b584e8b15bbf19412bb35dd0ca66916022ecff6b8
+sha256_arquivo: "d1497f0756c087a60c0a695b584e8b15bbf19412bb35dd0ca66916022ecff6b8"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SNC/SEP/N° 01/05"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SNC/SEP 01/05
 
@@ -1685,7 +1687,8 @@ Aspectos de classificação e divulgação
 a) A entidade deve destacar as principais classes de recebimento e pagamentos decorrentes das
 atividades de investimento e financiamento pelo valor bruto;
 b) Os fluxos de caixa de transações em moeda estrangeira devem ser registrados na moeda em
-que estão expressas as demonstrações contábeis (reporting currency) da entidade, convertendose o montante em moeda estrangeira à taxa cambial na data do fluxo de caixa;
+que estão expressas as demonstrações contábeis (reporting currency) da entidade, convertendo­
+se o montante em moeda estrangeira à taxa cambial na data do fluxo de caixa;
 c) Quando um contrato é contabilizado como proteção (hedge) de uma posição identificável, os
 fluxos de caixa do contrato são classificados do mesmo modo como os fluxos de caixa da posição
 que está sendo protegida.
@@ -3331,7 +3334,8 @@ remanescente dos empregados se estes forem menores, ou alternativamente até 31 
 de 2001, diretamente no patrimônio líquido com o título de "ajuste de exercícios anteriores". Caso
 a patrocinadora adote período inferior a 5 anos, tal decisão deverá ser divulgada na nota
 explicativa e será irreversível. Assim, se a decisão for por amortizar, por exemplo, em quatro
-anos, cada exercício, a partir de 2002, receberá uma carga de 25% do ajuste apurado com database de 31 de dezembro de 2001. Em qualquer hipótese, a apropriação deverá obedecer ao
+anos, cada exercício, a partir de 2002, receberá uma carga de 25% do ajuste apurado com data­
+base de 31 de dezembro de 2001. Em qualquer hipótese, a apropriação deverá obedecer ao
 critério linear.
 
 Questão 5
@@ -4371,7 +4375,8 @@ Neste tópico estão previstos os procedimentos que devem ser adotados para a el
 demonstrações consolidadas, que englobam as sociedades controladas em conjunto (art. 32 a 34),
 aqui definidas como aquelas em que nenhum acionista exerce, individualmente, os poderes
 previstos no artigo 3º da Instrução.
-Essas disposições alcançam, principalmente, mas não exclusivamente, as denominadas jointventures em que, mediante existência de acordo contratual e de parcelas proporcionais de
+Essas disposições alcançam, principalmente, mas não exclusivamente, as denominadas joint­
+ventures em que, mediante existência de acordo contratual e de parcelas proporcionais de
 participação, duas ou mais entidades empreendem uma atividade econômica subordinada a um
 controle conjunto.
 O artigo 32 determina que os componentes do ativo e passivo, as receitas e as despesas das
@@ -4505,7 +4510,8 @@ DRE
 
 31/12/X0
 
-CONSO LIDADO
+CONSO ­
+LIDADO
 
 CONTROLADORA
 
@@ -5679,7 +5685,8 @@ negócio, estabelecendo uma base para segregar essas informações das operaçõ
 continuar. Deve ser observado que o IASB colocou à discussão pública no ano de 2003 uma minuta
 de pronunciamento sob o título ED 4 Disposal of Non­current Assets and Presentation of
 Discontinued Operations, tratando de matérias associadas à redução das diferenças entre a norma
-internacional e a norma americana SFAS 144 Accounting for the Impairment or Disposal of LongLived Assets, nos aspectos de identificação das operações a serem descontinuadas, avaliação e de
+internacional e a norma americana SFAS 144 Accounting for the Impairment or Disposal of Long­
+Lived Assets, nos aspectos de identificação das operações a serem descontinuadas, avaliação e de
 divulgação.
 Com o objetivo de avançar na divulgação de informações desse tipo, essas informações
 requeridas para as operações em descontinuidade podem ser apresentadas em nota explicativa,
@@ -5859,7 +5866,8 @@ artigo 41 do ADCT. Logo, estando em pleno vigor a legislação que instituiu o e
 Ainda, para esses, mesmo que se admita que o crédito­prêmio caracteriza­se como um incentivo
 fiscal, a regra em comento também não é aplicável, visto que não tem natureza setorial.
 Outros, ainda, incluindo o Governo, entendem que com a declaração de inconstitucionalidade da
-delegação de poderes dos Decretos­Lei nºs 1.724/79 e 1.894/81, dever­se­ia aplicar os DecretosLei nºs 1.658/79 e 1.722/79, que fixaram o termo final em 30 de junho de 1983. Destarte, ainda
+delegação de poderes dos Decretos­Lei nºs 1.724/79 e 1.894/81, dever­se­ia aplicar os Decretos­
+Lei nºs 1.658/79 e 1.722/79, que fixaram o termo final em 30 de junho de 1983. Destarte, ainda
 há um caminho judicial a ser percorrido, restando não resolvida a questão nessa esfera.
 23.3 Contingências Passivas
 A CVM tem observado que determinadas informações divulgadas em prospectos de emissão não
@@ -6043,7 +6051,8 @@ plano de negócios já contemplou que as receitas a serem obtidas, durante um ce
 tempo, estarão inequivocamente vinculadas àquele esforço (sacrifício) inicial materializado pelos
 dispêndios ocorridos. Além disso, também podemos afirmar que estas, quando realizadas, serão
 incrementais, ou seja, capazes de aumentar a capacidade de geração de receitas, além de serem
-específicas à condição do ativo, como nos casos de gastos com a "partida" (start­up) e préoperacionais, que não podem ser capitalizados, a menos que sejam necessários para trazer o
+específicas à condição do ativo, como nos casos de gastos com a "partida" (start­up) e pré­
+operacionais, que não podem ser capitalizados, a menos que sejam necessários para trazer o
 ativo para as condições de trabalho.
 Os mesmo fundamentos aplicam­se à empresa em marcha, ou seja, para que uma despesa reúna
 as condições necessárias para ser diferida, deve estar inequivocamente vinculada com a obtenção
@@ -6670,7 +6679,8 @@ non para obtenção do registro nesta CVM.
 Cabe ressaltar que as exigências contidas nas normas da CVM, provocaram a elaboração de um
 conjunto de normas profissionais junto aos órgãos representativos da classe contábil e dos
 auditores independentes, que, dentro de um espírito de cooperação, auxiliaram a promover e a
-implantar uma nova cultura, auxiliando ao órgão regulador e as entidades do sistema de autoregulação. Dessa forma, os programas são conduzidos diretamente por comitês permanentes
+implantar uma nova cultura, auxiliando ao órgão regulador e as entidades do sistema de auto­
+regulação. Dessa forma, os programas são conduzidos diretamente por comitês permanentes
 integrados por representantes do Conselho Federal de Contabilidade – CFC e do Instituto de
 Auditores Independentes do Brasil – IBRACON, tendo suas atividades acompanhadas pela área
 técnica desta CVM.

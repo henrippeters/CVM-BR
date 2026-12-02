@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0206.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0206.pdf"
-sha256_arquivo: 9d19898bed788aa054ad913ff12820880c4ecc6c4ffcbcc98a881200fe2eaf92
+sha256_arquivo: "9d19898bed788aa054ad913ff12820880c4ecc6c4ffcbcc98a881200fe2eaf92"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SNC/SEP/N° 02/06"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SNC/SEP 02/06
 
@@ -69,7 +71,8 @@ OFÍCIO­CIRCULAR/CVM/SNC/SEP/N° 002/2006, de 28/12/2006 – pág. 03/06.
 Verificou­se que parte das companhias abertas apresentaram suas demonstrações contábeis,
 sem contudo procederem à divulgação correta das informações sobre seus relacionamentos com
 os auditores independentes contratados.
-Em decorrência de tal fato, a área técnica desta Autarquia expediu o OfícioCircular/CVM/SEP/SNC/N° 02/2003, de 20/03/2003, enfatizando a necessidade e obrigatoriedade
+Em decorrência de tal fato, a área técnica desta Autarquia expediu o Ofício­
+Circular/CVM/SEP/SNC/N° 02/2003, de 20/03/2003, enfatizando a necessidade e obrigatoriedade
 da divulgação e do detalhamento das informações relativas aos demais serviços prestados pelos
 auditores independentes às companhias abertas auditadas, bem como alertando quanto às
 penalidades previstas na legislação vigente.

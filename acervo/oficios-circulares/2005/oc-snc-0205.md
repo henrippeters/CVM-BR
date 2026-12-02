@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-0205.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-0205.pdf"
-sha256_arquivo: 1fa2b5f0ee166128e9d77591414b02ddf624cb0a464ce49ad36e8029b94bff56
+sha256_arquivo: "1fa2b5f0ee166128e9d77591414b02ddf624cb0a464ce49ad36e8029b94bff56"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SNC/N° 02/05"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SNC 02/05
 
@@ -218,7 +220,8 @@ Itag/IVBx­2/IBRx
 
 50,4
 
-Ibovespa/IGC/IVBx2/IBrX/IBRx 50
+Ibovespa/IGC/IVBx­
+2/IBrX/IBRx 50
 
 as informações requeridas pela Inst.
 CVM 381/03
@@ -230,7 +233,8 @@ não divulgou
 as informações requeridas pela Inst.
 CVM 381/03
 
-Banco do Est do Para BANPARA
+Banco do Est do Para ­
+BANPARA
 
 Nas DFP´s 2003 e 2004 a companhia
 não divulgou
@@ -281,7 +285,8 @@ não divulgou
 
 44,78
 
-Ibovespa/ITAG/IGC/IVBx2/IBrX/IBRx 50/IEE
+Ibovespa/ITAG/IGC/IVBx­
+2/IBrX/IBRx 50/IEE
 
 21,63
 
@@ -477,7 +482,8 @@ Esgoto CE
 as informações requeridas pela Inst.
 CVM 381/03
 
-Cia de Gás de São Paulo COMGAS
+Cia de Gás de São Paulo ­
+COMGAS
 
 Nas DFP´s 2003 e 2004 a companhia
 não divulgou
