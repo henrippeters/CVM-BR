@@ -10,8 +10,10 @@ versao_texto: "texto consolidado"
 publicacao: "Publicada no DOU de 27.08.2024"
 fonte: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol209.html"
 arquivo: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol209consolid.htm"
-sha256_arquivo: 0257d3baac20b82ffeae6146941725afbb79a6ba8babe21b149f849f2444a980
+sha256_arquivo: "0257d3baac20b82ffeae6146941725afbb79a6ba8babe21b149f849f2444a980"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "[HTML]"
+conferido_em: "2026-12-02"
 ---
 # Resolução CVM 209
 
@@ -122,7 +124,7 @@ sobre a portabilidade de valores mobiliários.” (NR)~~
 Art.
 5º - REVOGADO
 
-if !supportLists?· endif?***Art. 5º revogado*** ***pela Resolução CVM nº 235, de 21 de novembro de
+· ***Art. 5º revogado*** ***pela Resolução CVM nº 235, de 21 de novembro de
 2025.***
 
 Art. 6º    A Resolução CVM nº 175, de 23 de dezembro
@@ -148,8 +150,8 @@ Resolução entra em vigor em 1º de julho de 2025.~~
 Art. 7º   Esta Resolução
 entra em vigor em 2 de janeiro de 2026.
 
-if !supportLists?·
-endif?***Art.
+·
+***Art.
 7º*** ***com
 redação dada pela Resolução CVM nº 229, de 22 de maio de 2025.***
 
