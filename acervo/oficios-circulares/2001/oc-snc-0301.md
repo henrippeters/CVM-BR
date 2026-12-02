@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-0301.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-0301.pdf"
-sha256_arquivo: 615c22027b038195b215c24feb325574ca23409bdf7fe5f95c854ef40e3d121e
+sha256_arquivo: "615c22027b038195b215c24feb325574ca23409bdf7fe5f95c854ef40e3d121e"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SNC/N° 03/01"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SNC 03/01
 
@@ -62,7 +64,8 @@ ANTÔNIO CARLOS DE SANTANA
 Superintendente de Normas Contábeis e de Auditoria
 Auditores Independentes cuja primeira Revisão Externa de Qualidade deverá
 ocorrer até 31 de Outubro de 2002:
-TODOS OS DEMAIS AUDITORES INDEPENDENTES, REGISTRADOS NA CVM PESSOA FÍSICA OU PESSOA JURÍDICA ­ CUJO NOME OU DENOMINAÇÃO NÃO
+TODOS OS DEMAIS AUDITORES INDEPENDENTES, REGISTRADOS NA CVM ­
+PESSOA FÍSICA OU PESSOA JURÍDICA ­ CUJO NOME OU DENOMINAÇÃO NÃO
 CONSTE DAS RELACÕES ANEXAS AOS OFÍCIOS CIRCULARES/CVM/01/01 E
 02/01, DEVERÃO SE SUBMETER À PRIMEIRA REVISÃO EXTERNA DE QUALIDADE
 ATÉ 31/10/2002.

@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-0104.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-0104.pdf"
-sha256_arquivo: f4b523261b82b58483536a0b54b7692eda87a7394a9a81a295644d7a224efb85
+sha256_arquivo: "f4b523261b82b58483536a0b54b7692eda87a7394a9a81a295644d7a224efb85"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SNC/N° 01/04"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SNC 01/04
 
@@ -51,7 +53,8 @@ na hipótese de auditores independentes que possuam clientes no MVM, cuja cartei
 de clientes não tenha se modificado).
 3. Cabe observar que as informações solicitadas têm caráter complementar às informações
 anuais dos auditores independentes (artigo 16 da Instrução CVM 308/99) e deverão ser enviadas
-no prazo máximo de vinte (20) dias úteis, contados da data do recebimento deste ofíciocircular, sob pena de aplicação de multa cominatória diária, nos termos do § 11 do artigo 11 da
+no prazo máximo de vinte (20) dias úteis, contados da data do recebimento deste ofício­
+circular, sob pena de aplicação de multa cominatória diária, nos termos do § 11 do artigo 11 da
 Lei N° 6.385/76, conforme o disposto no § 1°, inciso I e § 3°, do artigo 1° da Instrução CVM N°
 273, de 12/03/1998.
 4. As informações solicitadas deverão ser encaminhadas para o endereço eletrônico da Gerência

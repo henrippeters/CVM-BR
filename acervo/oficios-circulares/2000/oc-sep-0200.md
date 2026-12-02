@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0200.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0200.pdf"
-sha256_arquivo: 468c463d172efd59895e7f0bd8e93a88f6584d92f159777604d1a59abfd5b802
+sha256_arquivo: "468c463d172efd59895e7f0bd8e93a88f6584d92f159777604d1a59abfd5b802"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SEP/N° 02/00"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SEP 02/00
 
@@ -102,7 +104,8 @@ Regulamentação
 –
 Ofícios­Circulares),
 os
-OfíciosCirculares/CVM/SNC/SEP/Nºs 01 e 02 de 2000 que tratam de aspectos relevantes para a elaboração, auditoria
+Ofícios­
+Circulares/CVM/SNC/SEP/Nºs 01 e 02 de 2000 que tratam de aspectos relevantes para a elaboração, auditoria
 e apresentação das demonstrações financeiras.
 
 Atenciosamente,

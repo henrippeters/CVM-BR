@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0104.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0104.pdf"
-sha256_arquivo: 2e3eb8055804b57605680b82b8b9544077d49a41446e0c1e4e70cd92d2296fad
+sha256_arquivo: "2e3eb8055804b57605680b82b8b9544077d49a41446e0c1e4e70cd92d2296fad"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SEP/N° 01/04"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SEP 01/04
 
@@ -37,7 +39,8 @@ no módulo de Atualização de Dados Cadastrais, do número de protocolo de envi
 IPE, do documento comprobatório da alteração (atas de assembléias, de reuniões do conselho de
 administração etc.)
 As seguintes informações serão objeto de atualização pelo DRI, Síndico ou Liquidante:
-denominação social e comercial, data da constituição da companhia, endereço, telefone, fax, email, instituição de negociação, tipo de controle acionário, data do exercício social, valores
+denominação social e comercial, data da constituição da companhia, endereço, telefone, fax, e­
+mail, instituição de negociação, tipo de controle acionário, data do exercício social, valores
 mobiliários emitidos pela companhia, setor de atividade (se mais de um, mencionar o principal),
 mercado de negociação e informações do atual auditor independente. Alertamos que fica
 mantida a sistemática de atualização pelo sistema IPE dos dados de DRI, Síndico ou Liquidante,

@@ -6,12 +6,14 @@ numero: "324"
 data: 1999-12-06
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Solifity DTVM Investiment, e Edson Luiz Anacleto, Vicente Adalberto Ranieri e Paulo Egídio da Silva, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-versao_texto: "publicação no portal da CVM"
+versao_texto: "Deliberação CVM 324"
 publicacao: "Publicada no DOU de 10.12.99"
 fonte: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli324.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli324.pdf"
-sha256_arquivo: 287a675493ef83f2d6c95364e8f4f0ea5f7799013ef7f717604aacca66e2dacb
+sha256_arquivo: "ae96c1f7af8bed8a3f3fcd2ab6291e6837d1e85329b12d78047a384caffa5d8b"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Deliberação CVM 324"
+conferido_em: "2026-12-02"
 ---
 # Deliberação CVM 324
 
@@ -27,8 +29,8 @@ Nacional no 702, de 26 de agosto de 1981, e considerando o que consta do Process
 DELIBEROU:
 I - alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de
 que a empresa SOLIFITY DTVM INVESTIMENT, domiciliada na cidade de São Paulo - SP, seu
-representante, Sr. EDSON LUIZ ANACLETO, CPF no 804.157.098-49, e os Srs. VICENTE
-ADALBERTO RANIERI, CPF no 832.372.918-20 e PAULO EGÍDIO DA SILVA, CPF no 070.978.14829, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários,
+representante, Sr. EDSON LUIZ ANACLETO, CPF no ***.157.098-**, e os Srs. VICENTE
+ADALBERTO RANIERI, CPF no ***.372.918-** e PAULO EGÍDIO DA SILVA, CPF no ***.978.148**, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários,
 porquanto não integram o sistema de distribuição previsto no art. 15 da Lei no 6.385, de 7 de dezembro de
 1976;
 II - determinar às referidas pessoas a imediata suspensão das atividades de compra, venda e

@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0302.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0302.pdf"
-sha256_arquivo: 30fa85d6f35b76b0f7961b4bad87a2e5de41d534ee6d296c866fbd8e4c41ab7a
+sha256_arquivo: "30fa85d6f35b76b0f7961b4bad87a2e5de41d534ee6d296c866fbd8e4c41ab7a"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SIN/N° 03/02"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SIN 03/02
 
@@ -126,7 +128,8 @@ representante e a senha antiga. A partir de 07/08/2002 o envio deste documento s
 pelo "Informe mensal por conta titular de investidores não residentes", no formato XML, que
 será obrigatoriamente entregue via CVMweb.
 5. O documento Informe semestral de investidores não residentes por passageiro, mencionado
-no item 3 acima, só será exigido a partir da posição de 31/12/2002 e será objeto de OFÍCIOCIRCULAR específico, no qual serão fornecidas as informações necessárias a seu preenchimento
+no item 3 acima, só será exigido a partir da posição de 31/12/2002 e será objeto de OFÍCIO­
+CIRCULAR específico, no qual serão fornecidas as informações necessárias a seu preenchimento
 e aos prazos de entrega.
 
 6. Finalmente, colocamo­nos à disposição para o esclarecimento de eventuais dúvidas através do
@@ -160,6 +163,7 @@ de
 ATIVOS
 da
 CVM
+­
 http://www.cvmdmz.cvm.gov.br/SWB/Sistemas/SCW/CPublica/CPublicaAtivos.asp ) quais ações
 compõem a carteira do investidor que está sendo informada. Este documento é obrigatório para
 todos os investidores (passageiros) que compõem uma conta coletiva e para os titulares das
