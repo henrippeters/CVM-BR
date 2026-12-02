@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0416.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0416.pdf"
-sha256_arquivo: cd91a4c8e3c4af43288f14e089e4d8e019fd702419f56befa4796a98fd7819e5
+sha256_arquivo: "cd91a4c8e3c4af43288f14e089e4d8e019fd702419f56befa4796a98fd7819e5"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SEP/N° 04/16"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SEP 04/16
 
@@ -35,7 +37,8 @@ que somente serão aceitos documentos gerados pela versão 10.0.
 3. O download da versão 10.0 poderá ser feito pela página eletrônica da CVM na rede mundial de
 computadores (http://www.cvm.gov.br, seção INFORMAÇÕES DE REGULADOS, Companhias,
 item Acesso a informações das Companhias e envio de documentos, Empresas.NET ou por meio da
-Central de Sistemas, Informações sobre companhias, Programas de envio de documentos Downloads), bem como pela página da BM&FBOVESPA (http://www.bmfbovespa.com.br, seção
+Central de Sistemas, Informações sobre companhias, Programas de envio de documentos ­
+Downloads), bem como pela página da BM&FBOVESPA (http://www.bmfbovespa.com.br, seção
 Serviços – Serviços para Empresas, Sistema Empresas.NET).
 4. A versão 10.0 somente poderá ser instalada em computadores que sigam o padrão IBM (PC),
 tenham o Microsoft.Net Framework 4 ou superior e o sistema operacional Windows XP Service

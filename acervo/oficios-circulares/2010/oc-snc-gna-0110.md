@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0110.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-gna-0110.pdf"
-sha256_arquivo: 767338b1a255dc650bf24c7e99e43c7f394663d89372fed584243f23aae855c1
+sha256_arquivo: "767338b1a255dc650bf24c7e99e43c7f394663d89372fed584243f23aae855c1"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SNC/GNA/N° 01/10"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SNC GNA 01/10
 
@@ -85,7 +87,8 @@ estabelece diversas formas de atendimento ao Programa, seja em cursos presenciai
 docente, seja na participação em cursos à distância, cada vez mais freqüentes, principalmente via internet, o que pode
 minimizar o problema.
 Por outro lado, a CVM verificou que muitos dos profissionais que apresentaram essa justificativa também não possuem
-clientes que atuam no mercado de valores mobiliários. Assim, esses auditores deveriam avaliar a relação custobenefício em manter o seu registro junto à CVM, posto que a distância, o custo, a inexistência de datas, ou outros
+clientes que atuam no mercado de valores mobiliários. Assim, esses auditores deveriam avaliar a relação custo­
+benefício em manter o seu registro junto à CVM, posto que a distância, o custo, a inexistência de datas, ou outros
 elementos do gênero, não podem ser aceitos como justificativa para o não cumprimento ao Programa, uma vez que a
 atualização profissional é condição essencial para a realização da atividade de auditoria independente dentro de padrões
 adequados de qualidade.

@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0311.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0311.pdf"
-sha256_arquivo: c34cdf5c849dd3ff41f5bb42f9315e7026503dc130a1798d825d280eb70148bf
+sha256_arquivo: "c34cdf5c849dd3ff41f5bb42f9315e7026503dc130a1798d825d280eb70148bf"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SNC/SEP/N° 03/11"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SNC/SEP 03/11
 
@@ -73,7 +75,8 @@ ix. efeito de mudanças na composição da entidade [...]. No caso de
 combinação de negócios, a entidade deve evidenciar as informações requeridas
 pelo Pronunciamento Técnico CPC 15 – Combinação de Negócios; e
 x. mudanças nos passivos contingentes ou ativos contingentes.
-c. esclarece­se, ainda, no item 18, que, "com exceção do requerido no item 16(i) [CPC 15 Combinação de Negócios], as divulgações requeridas por [...] outros Pronunciamentos
+c. esclarece­se, ainda, no item 18, que, "com exceção do requerido no item 16(i) [CPC 15 ­
+Combinação de Negócios], as divulgações requeridas por [...] outros Pronunciamentos
 não são requeridas se as demonstrações contábeis intermediárias da entidade contêm
 somente demonstrações contábeis condensadas";
 d. define­se, ainda, no item 14 que "a demonstração contábil intermediária é preparada em

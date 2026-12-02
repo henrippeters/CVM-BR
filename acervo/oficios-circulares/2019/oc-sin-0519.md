@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0519.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0519.pdf"
-sha256_arquivo: cc25c719a75a4b0884274df8c7a7b458451456b23d20a179305239a3544aa9bb
+sha256_arquivo: "cc25c719a75a4b0884274df8c7a7b458451456b23d20a179305239a3544aa9bb"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular CVM/SIN 05/19"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SIN 05/19
 
@@ -47,7 +49,8 @@ fundo estruturado pós‐transformação na base cadastral correspondente.
 4. Por esse motivo, foi implantada no SGF funcionalidade, representada pela flag “Transformação de
 fundo ICVM 555 para Fundo Estruturado” na aba “Dados Gerais” do sistema para a automatização do
 procedimento. Ou seja, nos casos específicos de transformação de fundos ICVM 555 em fundos
-estruturados, a ativação dessa flag é condição obrigatória para o registro do fundo estruturado póstransformação no sistema SGF, sem mais necessidade de envio de qualquer solicitação à GIES.
+estruturados, a ativação dessa flag é condição obrigatória para o registro do fundo estruturado pós‐
+transformação no sistema SGF, sem mais necessidade de envio de qualquer solicitação à GIES.
 5. Desse modo, nos casos específicos de transformação de fundos ICVM 555 em fundos estruturados,
 o administrador deverá seguir os seguintes passos:
 a) Encerrar o fundo regulado pela Instrução CVM 555 no sistema CVMWeb, utilizando como data de
@@ -77,7 +80,8 @@ fundo estruturado novo, não relacionado a qualquer processo de transformação.
 obtido o registro do fundo estruturado pós‐transformação no sistema SGF, sendo este fundo
 registrado no sistema na situação “fase pré‐operacional”.
 e) Para os casos em que o fundo ICVM 555 já estava em funcionamento normal quando da
-ocorrência da transformação, o administrador deverá, logo após o registro do fundo estruturado póstransformação no SGF, alterar a situação do fundo estruturado para “em funcionamento normal”.
+ocorrência da transformação, o administrador deverá, logo após o registro do fundo estruturado pós‐
+transformação no SGF, alterar a situação do fundo estruturado para “em funcionamento normal”.
 Para isso, deverá realizar um reporte de “1ª integralização de cotas” no SGF, inserindo a data‐base de
 transformação do fundo no campo “Data da 1ª integralização de cotas”, o valor do patrimônio
 líquido do fundo no momento da transformação no campo “Valor integralizado”, e o mês de

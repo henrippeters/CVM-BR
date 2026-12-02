@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0211.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0211.pdf"
-sha256_arquivo: 327b37ef300e4d24b1ef7f4b91d8a6049cb933a08c179de6b5f097eb6b9985a1
+sha256_arquivo: "327b37ef300e4d24b1ef7f4b91d8a6049cb933a08c179de6b5f097eb6b9985a1"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SIN/N° 02/11"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SIN 02/11
 
@@ -83,7 +85,8 @@ exceda o limite máximo de 50 cotistas, previsto no art. 1º, da Instrução CVM
 45, § 4º, da Instrução CVM 494/11).
 Finalmente, informamos que esclarecimentos adicionais sobre os procedimentos de
 registro e atualização de estatutos dos Clubes de Investimento poderão ser obtidos com a
-Diretoria da Central Depositária da BM&FBOVESPA, pelos telefones (11) 25654153/4704/4760 ou, ainda, pelo e­mail cadastro.clube@bvmf.com.br. Dúvidas quanto à
+Diretoria da Central Depositária da BM&FBOVESPA, pelos telefones (11) 2565­
+4153/4704/4760 ou, ainda, pelo e­mail cadastro.clube@bvmf.com.br. Dúvidas quanto à
 interpretação das Novas Instruções também poderão encaminhadas à BM&FBOVESPA ou à
 CVM, seguindo os procedimentos descritos no item 7 do OFÍCIO­CIRCULAR/CVM/SIN/Nº
 4/2010, de 8 de novembro de 2010, disponível para consulta em nosso website

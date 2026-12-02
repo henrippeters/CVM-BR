@@ -10,8 +10,10 @@ versao_texto: "publicação no portal da CVM"
 temas: ["Administrador de Carteira", "Administradores de Carteiras", "Corretora", "Fundo de Investimento", "Fundos de Investimento", "Fundos de Investimento em Participações", "Intermediários", "Ofício Circular"]
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi-sin/oc-smi-sin-0320.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi-sin/anexos/oc-smi-sin-0320.pdf"
-sha256_arquivo: ecf29801aeb1530be8dae58ca47122cb91f5d66371b65148a833ffc38ae09359
+sha256_arquivo: "ecf29801aeb1530be8dae58ca47122cb91f5d66371b65148a833ffc38ae09359"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício Circular CVM/SMI/SIN 03/2020"
+conferido_em: "2026-12-02"
 ---
 # Ofício Circular CVM/SMI/SIN 03/2020
 
@@ -61,7 +63,8 @@ encaminhados diretamente à CVM, para que esta, então, possa promover sua circu
 5.
 Nesse contexto, para facilitar a disponibilização desses Ofícios Judiciais, promover maior
 efetividade em seu recebimento pelo mercado, e garantir maior segurança ao procedimento, a CVM adota
-mecânica informatizada específica de transmissão dos Ofícios Judiciais, conforme consignado no OFÍCIOCIRCULAR/CVM/SMI/Nº 4/2015.
+mecânica informatizada específica de transmissão dos Ofícios Judiciais, conforme consignado no OFÍCIO­
+CIRCULAR/CVM/SMI/Nº 4/2015.
 6.
 A propósito, os Ofícios Judiciais recebidos pela CVM por meio de seu Protocolo Digital são
 agrupados e disponibilizados diariamente aos participantes, por meio do Sistema Eletrônico de Informações –

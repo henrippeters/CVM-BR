@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0311.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0311.pdf"
-sha256_arquivo: 84a57657283312dca162709c1b3a2cd26099300fda37a941b60489f52551613d
+sha256_arquivo: "84a57657283312dca162709c1b3a2cd26099300fda37a941b60489f52551613d"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SIN/N° 03/11"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SIN 03/11
 
@@ -38,7 +40,8 @@ acerca de determinados aspectos da regulamentação aqui apresentados, não repr
 necessariamente, a interpretação final da Comissão de Valores Mobiliários sobre o tema.
 Assim, expomos a seguir entendimentos manifestados por esta Superintendência em decorrência
 de consultas e reclamações efetuadas por participantes do mercado.
-Ressaltamos que o presente ofício foi elaborado tomando como base o OfícioCircular/CVM/SIN/Nº 04, de 8 de novembro de 2010. As alterações e adições promovidas estão
+Ressaltamos que o presente ofício foi elaborado tomando como base o Ofício­
+Circular/CVM/SIN/Nº 04, de 8 de novembro de 2010. As alterações e adições promovidas estão
 em caracteres azuis e em negrito.
 1. Instrução CVM nº 409/04 – Fundos de Investimento
 1.1 Ações de Companhias Fechadas em Carteira – Art. 2º, VII e Art. 64, VI
