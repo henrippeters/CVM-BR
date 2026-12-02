@@ -13,7 +13,8 @@ from openpyxl import load_workbook
 url="https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/Estoque_Regulatorio_CVM.xlsx"
 p=Path("auditoria/estoque-regulatorio")
 p.mkdir(parents=True,exist_ok=True)
-with urllib.request.urlopen(url,timeout=90) as response:
+request=urllib.request.Request(url,headers={"User-Agent":"Pesquisa documental publica CVM-BR/1.0 (+https://github.com/henrippeters/CVM-BR)"})
+with urllib.request.urlopen(request,timeout=90) as response:
     raw=response.read()
 book=load_workbook(BytesIO(raw),read_only=False,data_only=True)
 (p/"estoque-oficial.xlsx").write_bytes(raw)
