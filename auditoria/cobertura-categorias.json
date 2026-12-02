@@ -1,0 +1,29 @@
+{
+ "resolucoes": {
+  "quantidade": 252
+ },
+ "instrucoes": {
+  "quantidade": 627
+ },
+ "deliberacoes": {
+  "quantidade": 908
+ },
+ "pareceres-orientacao": {
+  "quantidade": 41
+ },
+ "oficios-circulares": {
+  "quantidade": 605
+ },
+ "notas-explicativas": {
+  "quantidade": 77
+ },
+ "decisoesconjuntas": {
+  "quantidade": 34
+ },
+ "portarias": {
+  "quantidade": 65
+ },
+ "portaria_conjunta": {
+  "quantidade": 2
+ }
+}

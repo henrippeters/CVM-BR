@@ -1,0 +1,45 @@
+{
+ "consulta": "2026-12-02",
+ "arquivos": 2611,
+ "fichas_indexadas": 2611,
+ "faltantes": 0,
+ "por_redacao": {
+  "texto_coincidente": 2548,
+  "texto_divergente": 40,
+  "ocr_requer_revisao_visual": 22,
+  "pendente": 1
+ },
+ "por_vigencia": {
+  "revogacao_indicada_na_ficha": 1162,
+  "sem_revogacao_expressa_identificada_na_ficha": 1449
+ },
+ "categorias": {
+  "resolucoes": {
+   "quantidade": 252
+  },
+  "instrucoes": {
+   "quantidade": 627
+  },
+  "deliberacoes": {
+   "quantidade": 908
+  },
+  "pareceres-orientacao": {
+   "quantidade": 41
+  },
+  "oficios-circulares": {
+   "quantidade": 605
+  },
+  "notas-explicativas": {
+   "quantidade": 77
+  },
+  "decisoesconjuntas": {
+   "quantidade": 34
+  },
+  "portarias": {
+   "quantidade": 65
+  },
+  "portaria_conjunta": {
+   "quantidade": 2
+  }
+ }
+}
