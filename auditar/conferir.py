@@ -1,0 +1,126 @@
+"""Auditoria das fichas e dos arquivos publicados pela CVM. Executar na raiz de CVM-BR."""
+import datetime as dt
+import hashlib
+import json
+import re
+import time
+import urllib.parse as url
+import urllib.request
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+import conversor
+
+OUT = Path("auditoria")
+OUT.mkdir(exist_ok=True)
+BASE = "https://conteudo.cvm.gov.br"
+TODAY = dt.date.today().isoformat()
+
+def download(address):
+    if url.urlsplit(address).hostname != "conteudo.cvm.gov.br":
+        raise ValueError("Endereço fora do portal oficial")
+    req = urllib.request.Request(address, headers={"User-Agent":"Pesquisa documental publica CVM-BR/1.0"})
+    with urllib.request.urlopen(req, timeout=35) as response:
+        return response.read()
+
+def write(name, obj):
+    path = OUT / name
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf8")
+    tmp.replace(path)
+
+def read_item(path):
+    raw = path.read_text(encoding="utf8")
+    head, text = raw.split("\n---\n",1)
+    def field(k):
+        m = re.search(r"(?m)^"+k+r": (.*)$", head)
+        if not m: return ""
+        try: return json.loads(m[1])
+        except ValueError: return m[1]
+    return {"fonte":field("fonte"),"arquivo":field("arquivo"),"hash_acervo":field("sha256_arquivo"),
+            "revogada_acervo":field("revogada"),"ocr":field("ocr"),"texto":text.partition("\n")[2].strip(),"path":path.as_posix()}
+
+def normalized(s):
+    return " ".join(s.split())
+
+def list_series(series):
+    page = 1
+    result = {}
+    while True:
+        params = dict(buscado="true", filtro="todos", contCategoriasCheck="1", itensPagina="500",
+                      pasta=series, vimDaCategoria="/legislacao/"+series+"/", searchPage=page)
+        endpoint=BASE+"/legislacao/index.html?"+url.urlencode(params)
+        raw=download(endpoint).decode("utf8")
+        items, pages=conversor.ler_listagem(raw)
+        if not items: raise ValueError("Sem itens na página "+str(page))
+        for item in items:
+            result[conversor.url_abs(item["href"])]=item["titulo"]
+        if page>=pages: return result
+        page+=1
+
+def verify(item):
+    address, local = item
+    row={"fonte":address,"consulta":TODAY,"arquivo_acervo":local.get("path"),
+         "redacao":"pendente","vigencia":"indeterminada"}
+    try:
+        page=download(address)
+        detail=conversor.ler_detalhe(page.decode("utf8"),address)
+        if not detail or not detail["titulo"]: raise ValueError("Ficha oficial sem identificação")
+        row.update(titulo=detail["titulo"],hash_ficha=hashlib.sha256(page).hexdigest(),
+                   publicacao=detail["publicacao"],notas=detail["notas"],revogada_por=detail["revogada_por"],
+                   arquivos_oficiais=detail["arquivos"],revogada_acervo=local.get("revogada_acervo"))
+        explicit=detail["revogada"]
+        row["vigencia"]="revogacao_indicada_na_ficha" if explicit else "sem_revogacao_expressa_identificada_na_ficha"
+        if local: row["divergencia_marcador_revogacao"]=local["revogada_acervo"]!=explicit
+        if not detail["arquivos"]: raise ValueError("Ficha sem arquivo textual reconhecido")
+        selected=detail["arquivos"][0]
+        file=download(selected["url"])
+        digest=hashlib.sha256(file).hexdigest()
+        row.update(arquivo_conferido=selected["url"],rotulo=selected["rotulo"],sha256_oficial=digest,
+                   mesmo_binario=digest==local.get("hash_acervo"),mesmo_link=selected["url"]==local.get("arquivo"))
+        body,ocr=conversor.converter(selected["url"],file)
+        if len(normalized(body))<40: raise ValueError("Arquivo sem texto comparável")
+        row["clausulas_temporais"]=[x.strip()[:1100] for x in body.splitlines() if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad",x,re.I)][:25]
+        row["redacao"]=("ausente_no_acervo" if not local else "ocr_requer_revisao_visual" if ocr or local.get("ocr")
+                        else "texto_coincidente" if normalized(body)==normalized(local["texto"])
+                        else "texto_divergente")
+        if not local or row["redacao"]=="texto_divergente":
+            name=hashlib.sha256(address.encode()).hexdigest()[:20]
+            p=OUT/"redacoes"/(name+".md");p.parent.mkdir(exist_ok=True)
+            p.write_text("# "+detail["titulo"]+"\n\n"+address+"\n\n"+body,encoding="utf8");row["redacao_oficial_extraida"]=p.as_posix()
+    except Exception as ex:
+        row["pendencia"]=str(ex)
+    return row
+
+def main():
+    local={}
+    for path in Path("acervo").glob("*/*/*.md"):
+        r=read_item(path)
+        if r["fonte"] in local: raise ValueError("Fonte duplicada: "+r["fonte"])
+        local[r["fonte"]]=r
+    if not local: raise ValueError("Acervo vazio")
+    indexed={}; diagnostics={}
+    for series in conversor.CATEGORIAS:
+        try:
+            found=list_series(series);indexed.update(found);diagnostics[series]={"quantidade":len(found)}
+        except Exception as ex:diagnostics[series]={"erro":str(ex)}
+    write("cobertura-categorias.json",diagnostics)
+    write("faltantes.json",{k:v for k,v in indexed.items() if k not in local})
+    write("sem-correspondencia-no-indice.json",sorted(local.keys()-indexed.keys()))
+    keys=sorted(local.keys()|indexed.keys()); rows=[]
+    # Uma falha geral de acesso exige nova consulta, sem repetir milhares de pedidos recusados.
+    if not indexed:
+        try:download(next(iter(local)))
+        except Exception as ex:
+            rows=[{"fonte":k,"arquivo_acervo":local[k]["path"],"redacao":"pendente","vigencia":"indeterminada","consulta":TODAY,"pendencia":"Portal indisponível na coleta: "+str(ex)} for k in keys]
+    if not rows:
+        with ThreadPoolExecutor(3) as pool: rows=list(pool.map(verify,((k,local.get(k,{})) for k in keys)))
+    with (OUT/"conferencia-individual.jsonl").open("w",encoding="utf8") as f:
+        for row in rows:f.write(json.dumps(row,ensure_ascii=False)+"\n")
+    report=dict(consulta=TODAY,arquivos=len(local),fichas_indexadas=len(indexed),faltantes=len(indexed.keys()-local.keys()),
+                por_redacao=dict(Counter(r["redacao"] for r in rows)),por_vigencia=dict(Counter(r["vigencia"] for r in rows)),categorias=diagnostics)
+    write("resultado.json",report)
+    print(json.dumps(report,ensure_ascii=False))
+if __name__=="__main__":main()
