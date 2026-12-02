@@ -1,0 +1,15 @@
+# Brasil · Comissão de Valores Mobiliários
+
+Mercado de capitais brasileiro, companhias abertas, fundos, ofertas públicas, intermediários, auditoria e divulgação de informações. Inclui resoluções, instruções históricas, deliberações, decisões conjuntas, portarias, pareceres de orientação, ofícios circulares e notas explicativas. Para pareceres e ofícios, registre a natureza interpretativa. A série histórica de processos sancionadores e decisões individuais do Colegiado fica fora da contagem inicial.
+
+## Onde pesquisar
+
+O [acervo em Markdown](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16) organiza um arquivo por ato, espécie e ano. O [relatório de cobertura da edição inicial](https://github.com/BrunooMoniz/normas-cvm/tree/0d3002402351d3abef6f8c3c6ac3ad16fbc41e16/COBERTURA.md) descreve as séries. A edição de partida informa **2.611 registros**. A contagem é do compilador. A comparação independente de cada registro com o índice oficial está pendente.
+
+Para pesquisar o acervo completo no computador, use `git clone --recurse-submodules https://github.com/henrippeters/CVM-BR.git`. Na pasta clonada, pesquise com `git grep --recurse-submodules -in -e "oferta pública"`.
+
+## Vigência e atualização
+
+Confira o texto original ou consolidado, os anexos, o dispositivo alterador ou revogador e sua data de efeitos na [consulta oficial](https://conteudo.cvm.gov.br/legislacao/). O marcador de revogação e o texto convertido do acervo auxiliar exigem conferência para a data do fato pesquisado. O histórico Git permite recuperar a edição consultada.
+
+A atualização diária no Codex consulta a fonte oficial e o DOU, confere alterações na compilação de [Bruno Moniz](https://github.com/BrunooMoniz/normas-cvm) e registra atos novos, correções e lacunas. Para pesquisa histórica, guarde o identificador do commit junto da referência oficial.
