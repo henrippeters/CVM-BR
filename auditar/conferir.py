@@ -86,6 +86,13 @@ def verify(item):
             if not primary:raise ValueError("Texto da resolução não identificado na ficha")
             selected={"url":primary,"rotulo":"Texto do ato publicado pela CVM"}
             row["arquivos_oficiais"]=[selected]+candidates
+        if re.match(r"anexo|manual",selected["rotulo"],re.I):
+            stem=url.urlsplit(address).path.rsplit("/",1)[-1].removesuffix(".html")
+            anchors=BeautifulSoup(page,"html.parser").select("a[href]")
+            primary={url.urljoin(address,a["href"]) for a in anchors if a["href"].endswith("/"+stem+".pdf")}
+            if len(primary)!=1:raise ValueError("Ato principal exige conferência na ficha com anexos")
+            selected={"url":primary.pop(),"rotulo":detail["titulo"]}
+            row["arquivos_oficiais"]=[selected]+[c for c in candidates if c["url"]!=selected["url"]]
         if detail["titulo"]=="Resolução CVM 175":
             versions=[a for a in candidates if re.search(r"consolid_Atualizacao\d+\.pdf$",a["url"],re.I)]
             if versions:selected=max(versions,key=lambda a:int(re.search(r"Atualizacao(\d+)",a["url"],re.I)[1]))
