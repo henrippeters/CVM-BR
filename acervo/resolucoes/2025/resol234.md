@@ -6,353 +6,1837 @@ numero: "234"
 data: 2025-08-04
 ementa: "Dispõe sobre o cadastro de participantes do mercado de valores mobiliários na Comissão de Valores Mobiliários e revoga a Resolução CVM nº 51 , de 31 de agosto de 2021."
 revogada: false
-versao_texto: "publicação no portal da CVM"
+versao_texto: "Texto do ato publicado pela CVM"
 publicacao: "Publicada no DOU de 05.08.2025; Retificada no DOU de 06.08.2025"
 temas: ["Cadastro de Participantes Regulados"]
 fonte: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol234.html"
-arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol234_Justificativa_DispensaAIR.pdf"
-sha256_arquivo: 12ae75d8e34b3d0e98bfb3dfad6d2d1c83b1877f203dcfe19146a69cff41dcf1
+arquivo: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol234.htm"
+sha256_arquivo: "a7ea35ffdf0ecdabe1f8b5f3c8406552e6476c223cb8eeaf5cf4ac927298e395"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Texto do ato publicado pela CVM"
+conferido_em: "2026-12-02"
 ---
 # Resolução CVM 234
 
-COMISSÃO DE VALORES MOBILIÁRIOS
-Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ – CEP: 20050-901 – Brasil - Tel.: (21) 3554-8686
-Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP – CEP: 01333-010 – Brasil - Tel.: (11) 2146-2000
-SCN Q.02 – Bl. A – Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF – CEP: 70712-900 – Brasil -Tel.: (61) 3327-2030/2031
-www.cvm.gov.br
-
-Ofício Interno nº 14/2025/CVM/SDM/GDN-1
-Rio de Janeiro, 24 de julho de 2025.
-
-Ao Colegiado
-
-Assunto: Proposta de Minuta de Resolução para substituir a Resolução CVM nº
-51/2021 – Processos 19957.002053/2025-51 e 19957.008430/2025-65.
-
-Prezados membros do Colegiado,
-
-1.
-
-CONTEXTO
-
-1.
-Trata-se de proposta de edição de minuta de Resolução (“Minuta”) para
-substituir a Resolução CVM nº 51, de 31 de agosto de 2021 (“Resolução CVM 51”),
-que dispõe sobre cadastro de participantes de mercado. Se aprovada, a proposta
-implicará a revogação da Resolução CVM 51.
-2.
-Quando comparada com a Resolução CVM 51, a Minuta não contém
-alterações signiﬁcativas de conteúdo ou estrutura. Todas as mudanças propostas
-encontram-se nos Anexos A e B da Minuta.
-3.
-Entretanto, por conta da quantidade de revogações e inclusões pontuais
-que seriam necessárias na norma vigente, a Superintendência de Desenvolvimento
-de Mercado (“SDM”) optou por editar uma nova Resolução, a ﬁm de tornar a leitura
-mais fluída para os usuários.
-4.
-A proposta versa sobre alterações de ordem técnico-formal no conteúdo
-presente hoje nos Anexos da Resolução CVM 51, que será espelhado e atualizado
-nos Anexos da nova Minuta. Assim, a estrutura e o conteúdo da Minuta reﬂetirão os
-dados relevantes que já são atualmente fornecidos pelos participantes em
-cumprimento às demais normas que os regulam.
-5.
-Conforme exposto nos Ofícios Internos nº 4/2025/CVM/SMI/GME (doc.
-2271875) e nº 9/2025/CVM/SMI/GSUI-2 (doc. 2377311), a Superintendência de
-Relações com o Mercado e Intermediários (“SMI”) entendeu que determinados
-ajustes seriam oportunos no contexto atual da migração do cadastro do antigo
-Ofício Interno 14 RCVM 234 (2388443)
-
-SEI 19957.002053/2025-51 / pg. 1
-
-Sistema Integrado de Participantes do Mercado (“SIC”) para o novo sistema de
-cadastro da CVM.
-6.
-A partir desse contato inicial e aproveitando o contexto de migração de
-cadastro, a SDM dialogou internamente com as outras áreas técnicas para
-complementar as sugestões inicialmente sugeridas pela SMI, todas detalhadas
-adiante, no tópico 2.
-7.
-Portanto, a SDM está de acordo com todos os ajustes sugeridos, que
-permitirão correções de ordem técnico-formal para dirimir pequenas inconsistências
-e ambiguidades presentes na norma vigente e atualizá-la por meio da Minuta.
-2.
-
-ALTERAÇÕES PROPOSTAS
-
-2.1.
-Substituição das menções ao "mercado organizado de valores
-mobiliários" por "administrador de mercado organizado de valores
-mobiliários" (item III, Anexo A, e item III, Anexo B da Minuta)
-8.
-O art. 2º da Resolução CVM 51, e também da Minuta, estabelece regras
-que devem ser seguidas pelos participantes indicados no Anexo A para alteração ou
-conﬁrmação de informações do formulário cadastral, cujo conteúdo reﬂete o Anexo
+RESOLUÇÃO CVM Nº 234, DE 4 de AGOSTO de 2025
+Dispõe sobre o cadastro de participantes do mercado de valores
+mobiliários na Comissão de Valores Mobiliários e revoga a Resolução CVM nº 51,
+de 31 de agosto de 2021.
+O
+PRESIDENTE SUBSTITUTO DA COMISSÃO DE
+VALORES MOBILIÁRIOS – CVM
+torna público que o Colegiado, em reunião realizada
+em 30 de julho de 2025, de acordo com o disposto no art. 8
+o
+,
+inciso I, da Lei n
+o
+6.385, de 7
+dezembro
+de
+1976,
+APROVOU
+a seguinte Resolução:
+CAPÍTULO I – ÂMBITO E FINALIDADE
+Art.
+1º  Esta Resolução dispõe sobre o cadastro de participantes do mercado de
+valores mobiliários na Comissão de Valores Mobiliários – CVM.
+Art.
+2º  Os participantes indicados no Anexo A devem, por meio de sistema eletrônico
+disponível na rede mundial de computadores:
+I –
+atualizar seu formulário cadastral sempre que qualquer informação nele contida for
+alterada, em até 7 (sete) dias úteis contados do fato que deu causa à alteração;
+e
+II –
+a partir do ano seguinte ao cadastro inicial, confirmar que as informações
+contidas no formulário continuam válidas até o dia 31 de março de cada ano, à
+exceção dos participantes mencionados nos incisos VI e VII do Anexo A, que
+devem confirmar as informações até 30 de abril, e no inciso VIII, que devem
+confirmar as informações até 31 de maio.
+§ 1º
+ O disposto no
+caput
+não se aplica a participantes que estejam com seu
+registro suspenso.
+§ 2º  Os
+assessores de investimento pessoas jurídicas e pessoas naturais devem cumprir o
+disposto nos incisos I e II do caput conforme regras:
+I –
+definidas por instituição credenciadora e autorreguladora autorizada pela CVM;
+e
+II –
+previamente aprovadas pela CVM.
+CAPÍTULO
+II – CADASTRO
+Art.
+3º  O formulário cadastral é documento eletrônico cujo conteúdo reflete o Anexo
 B.
-9.
-Entretanto, há uma inconsistência de redação presente nos atuais itens
-XVI do Anexo A e 16 do Anexo B da Resolução CVM 51, que solicitam informações do
-“mercado organizado de valores mobiliários”, quando na verdade a entidade
-regulada pela CVM, cujas informações se quer obter, é a “administradora de
-mercados organizados de valores mobiliários”, que mantém um ou mais mercados.
-10.
-Deste modo, a Minuta corrige isso em seus itens III do Anexo A e 3 do
-Anexo B, para que neles constem o termo correto "administrador de mercado
-organizado de valores mobiliários".
+Art. 4º  O
+Superintendente Geral fica autorizado a promover alterações, inclusões ou
+eliminações de participantes e outras de ordem técnico-formal que se façam
+necessárias nos Anexos A e B.
+Art.
+5º  O endereço informado no formulário cadastral será utilizado para envio de
+intimações e correspondências expedidas pela CVM.
+Parágrafo
+único.  Para efeito do disposto no
+caput
+, os participantes podem
+informar mais de um endereço físico ou eletrônico.
+Art.
+6º  O descumprimento do disposto no art. 2º sujeita o participante à multa
+diária prevista na norma específica que trata de multas cominatórias.
+Parágrafo
+único.  O valor da multa cominatória de que trata o
+caput
+será reduzido
+à metade quando se tratar de atraso do cumprimento do disposto no art. 2º, II,
+por parte de auditor independente que não possua clientes no âmbito do mercado
+de valores mobiliários.
+CAPÍTULO III – DISPOSIÇÕES FINAIS
+Art. 7º  Fica
+revogada
+a
+Resolução
+CVM nº 51, de 31 de agosto de 2021
+.
+Art.
+8º  Esta Resolução entra em vigor
+no dia 10 de
+setembro de 2025
+.
+Assinado
+eletronicamente por
+OTTO EDUARDO FONSECA
+DE ALBUQUERQUE LOBO
+Presidente substituto
+Anexo A à Resolução CVM nº 234, de 4 de AGOSTO de 2025
+Estabelece a relação de participantes de que trata o art.
+2º
+I –
+administrador de carteira - pessoa jurídica;
+II –
+administrador de carteira - pessoa natural;
+III
+– administrador de mercado organizado de valores mobiliários
+IV –
+agências de classificação de risco de crédito;
+V – agente
+fiduciário;
+VI –
+auditor independente - pessoa jurídica;
+VII –
+auditor independente - pessoa natural;
+VIII
+– companhia securitizadora;
+IX –
+consultor - pessoa jurídica;
+X – consultor
+- pessoa natural;
+XI –
+coordenadores de ofertas públicas de valores mobiliários;
+XII –
+custodiante de valores mobiliários;
+XIII
+– depositário central de valores mobiliários;
+XIV –
+emissor de Certificado de Potencial Adicional de Construção - CEPAC;
+XV –
+escriturador de valores mobiliários;
+XVI – intermediário de valores mobiliários; e
+XVII – prestador de serviço de plataforma eletrônica de
+investimento participativo.
+Anexo B à Resolução CVM nº 234, de 4 de AGOSTO de 2025
+Dispõe sobre o conteúdo das informações cadastrais de que
+trata o art. 3º
+1 - INFORMAÇÕES CADASTRAIS RELATIVAS AO ADMINISTRADOR DE
+CARTEIRA (PESSOA JURÍDICA)
+1.
+Dados Gerais:
+1.1.
+CNPJ.
+1.2.
+Denominação
+social.
+1.3.
+Data
+de início da denominação social.
+1.4.
+Denominação
+comercial.
+1.5.
+Data
+de início da denominação comercial.
+2.
+Sede:
+2.1.
+Logradouro.
 2.2.
-Substituição da menção a "Responsável - Diretor e/ou Contato"
-por "Responsável - Diretor Geral" e Inclusão dos dados do “Diretor de
-Autorregulação” no item III do Anexo B da Minuta
-11.
-No Anexo B constam as informações cadastrais que devem ser prestadas
-pelas entidades mencionadas no Anexo A. Uma das informações solicitadas à
-entidade administradora de mercado é a do Diretor responsável pela instituição.
-Nesse caso, o Diretor Geral é a ﬁgura que melhor se amolda a esse papel em face
-de suas atribuições dispostas no art. 34 da Resolução CVM 135, de 10 de junho de
-2022, (“Resolução CVM 135”).
-12.
-Entretanto, a redação atual “Responsável – Diretor /ou Contato” do item
-16 do Anexo B, da Resolução CVM 51, acaba gerando ambiguidade e levar à
-interpretação de que a norma restaria cumprida com a prestação de informações
-sobre outro diretor ou mesmo um outro contato qualquer pela instituição.
-13.
-Tendo em vista que o Diretor Geral é o responsável pela instituição e
-detém o acesso máster ao sistema CVMWeb, a Minuta corrige a ambiguidade em
-seu item III do Anexo B, para que nele conste o termo correto "Responsável - Diretor
-Geral ".
-14.
-Além disso, o Diretor de Autorregulação, com funções detalhadas nos
-arts. 61 e seguintes da Resolução CVM 135, também possui função de grande
-relevância na entidade administradora de mercados. Portanto, em comparação a
-Resolução CVM 51, a Minuta acrescenta a obrigatoriedade de disponibilização de
-seus dados de identiﬁcação e de contato na seção “Responsável – Diretor de
-Autorregulação” no item 3 do Anexo B.
-Ofício Interno 14 RCVM 234 (2388443)
-
-SEI 19957.002053/2025-51 / pg. 2
-
+Complemento.
 2.3.
-Inclusão do participante “Depositário Central de Valores
-Mobiliários” (Item XIII do Anexo A e Item 13 do Anexo B da Minuta)
-15.
-Atualmente, a prestação do serviço de depósito centralizado de valores
-mobiliários é regulada pela Resolução CVM nº 31, de 19 de maio de 2021
-(“Resolução CVM 31”). Ela dispõe sobre os requisitos necessários para que o
-participante obtenha autorização para prestação do serviço, além dos seus direitos e
-obrigações.
-16.
-Por ser um participante regulado, ele precisa manter os seus dados
-cadastrais atualizados junto à CVM, a ﬁm de atender aos deveres informacionais
-presentes nas normas, tais como dados do Diretor responsável pela Resolução CVM
-31 e do Diretor de Compliance (incisos I e II do art. 22 da Resolução CVM 31), além
-do Diretor responsável pela prevenção à lavagem de dinheiro, ao ﬁnanciamento do
-terrorismo e da proliferação de armas de destruição em massa (Resolução CVM 50,
-de 31 de agosto de 2021).
-17.
-Essas e outras informações adicionais (Dados gerais e Endereço) já são
-comunicadas na data de obtenção da autorização, por todos os depositários
-autorizados para a SMI, que fica encarregada de ajustar manualmente o SIC.
-18.
-Entretanto, dado o crescente número de agentes autorizados a
-prestarem o serviço de depositário, e com o objetivo de alinhar a Minuta com o novo
-sistema de cadastro que substituirá o SIC, propõe-se a inclusão do participante nos
-Anexos A e B, para que tais informações sejam incluídas diretamente por ele no
-sistema. Dessa forma, o processo de inserção das informações será mais eﬁciente e
-descentralizado.
-19.
-É verdade que a inclusão dos depositários na Minuta irá obrigá-los a: (i)
-atualizar seu formulário cadastral sempre que qualquer informação nele contida for
-alterada, em até 7 (sete) dias úteis contados do fato que deu causa à alteração, e
-(ii) preencher anualmente, até o dia 31 de março, a declaração eletrônica de
-conformidade, sob pena de multa, informando que os dados estão atualizados.
-20.
-No entanto, para a quase totalidade dos dados referentes aos diretores
-citados no cadastro, já há a obrigatoriedade de suas atualizações por força da
-Resolução CVM 31 e Resolução CVM 50. Por conta disso, considerou-se que o
-aumento de carga regulatória relativo às atualizações impacta minimamente o
-participante.
-21.
-Portanto, em comparação com a norma vigente, a Minuta propõe a
-inclusão do participante “Depositário Centralizado de Valores Mobiliários” no item
-XIII do Anexo A, e das seguintes informações cadastrais no item 13 do Anexo B: (i)
-Dados gerais, (ii) Endereço, (iii) Diretor responsável pelo cumprimento das normas
-relativas à atuação do depositário central de valores mobiliários, (iv) Diretor
-responsável pelo cumprimento de regras, políticas, procedimentos e controles
-internos, e (v) Diretor responsável pela prevenção à lavagem de dinheiro, ao
-financiamento do terrorismo e da proliferação de armas de destruição em massa.
+Bairro.
 2.4.
-Substituição dos itens VII, VIII, XIII e XIV, do Anexo A da
-Resolução CVM 51, pelo item XVI da Minuta, denominado "intermediários
-de valores mobiliários”, com respectiva inclusão do item 16 no Anexo B da
-Minuta
-22.
-O serviço de intermediação de valores mobiliários é regulado pela
-Resolução CVM 35. Segundo o seu art. 3º, a intermediação de operações em
-mercados regulamentados de valores mobiliários é privativa de instituições
-habilitadas a atuar como integrantes do sistema de distribuição, por conta própria e
-de terceiros.
-Ofício Interno 14 RCVM 234 (2388443)
-
-SEI 19957.002053/2025-51 / pg. 3
-
-23.
-Tais instituições podem assumir diversas formas, como por exemplo,
-corretoras, distribuidoras, bancos de investimento e bancos múltiplos com carteira
-de investimento.
-24.
-Desse modo, não é necessária a existência de um item especíﬁco para
-cada tipo de instituição, quando o objetivo é obter os dados cadastrais do
-participante que preste o serviço de intermediação de valores mobiliários.
-25.
-Por conta disso, propõe-se a criação de um único item 16 no Anexo B da
-Minuta, que consolidará todas as informações já presentes nos itens 7, 8, 13 e 14 do
-Anexo B da Resolução CVM 51: (i) Endereço, (ii) Diretor responsável pelo
-cumprimento das normas relativas à atuação do intermediário de valores
-mobiliários, (iii) Diretor responsável pela prevenção à lavagem de dinheiro, ao
-ﬁnanciamento do terrorismo e da proliferação de armas de destruição em massa e
-(iv) Responsável pelo serviço de ouvidoria no âmbito do mercado de valores
-mobiliários.
-26.
-Além disso, serão acrescentadas outras três informações já exigidas na
-prática aos participantes, mas que não constam na norma vigente: (i) Dados Gerais,
-(ii) Diretor responsável pelo cumprimento de regras, políticas, procedimentos e
-controles internos, e (iii) Diretor responsável por assessores de investimento,
-quando cabível.
+Município.
 2.5.
-Exclusão dos participantes “Administrador de fundo
-investimento em direitos creditórios”, “Administrador de fundo
-investimento imobiliário”
-
-de
-de
-
-27.
-Assim como no item anterior, foram detectadas outras oportunidades de
-racionalização do cadastro a partir de processo interno de revisão.
-28.
-Identiﬁcou-se que, no cenário atual, não há necessidades cadastrais
-específicas que justifiquem a existência de Anexo específico para os administradores
-de fundo de investimento imobiliário e de fundos de investimento em direitos
-creditórios, coexistindo com a figura genérica do administrador de carteira.
-29.
-Desse modo, a Minuta propõe a exclusão desses dois participantes (itens
-III e IV do Anexo A e Itens 3 e 4 do Anexo B da Resolução CVM 51), tendo em vista já
-serem suﬁcientes as previsões relativas aos participantes “administrador de carteira
-– pessoa jurídica” e “administrador de carteira – pessoa natural, itens I e II do Anexo
-A da Minuta.
+UF.
 2.6.
-
-Ajustes pontuais nos demais participantes
-
-30.
-Além disso, com o objetivo de atualizar as informações básicas
-solicitadas às demais instituições, que já fazem parte do cadastro atual, a Minuta
-propõe que sejam feitos os ajustes a seguir.
-31.
-Primeiramente, propõe-se que sejam incluídos nos itens 12 e 15 do
-Anexo B da Minuta, referentes ao Custodiante e Escriturador de Valores Mobiliários,
-(i) a seção “Dados Gerais”, (ii) a seção de “Diretor responsável pelo cumprimento de
-regras, políticas, procedimentos e controles internos”, referente aos arts. 28, II,
-Resolução CVM 33 e art. 17, II, Resolução CVM 32, e (iii) a seção “Diretor
-responsável pela prevenção à lavagem de dinheiro, ao ﬁnanciamento do terrorismo
-e da proliferação de armas de destruição em massa”, referente à Resolução CVM 50.
-32.
-Em segundo lugar, para o Coordenador de Ofertas Públicas (item 11 do
-Anexo B da Minuta), foram incluídas as seções de “Dados Gerais” e de “Diretor
-responsável pelo cumprimento de regras, políticas, procedimentos e controles
-internos”.
-33.
-
-Por ﬁm, para todos os participantes, em comparação com a Resolução
-Ofício Interno 14 RCVM 234 (2388443)
-
-SEI 19957.002053/2025-51 / pg. 4
-
-CVM 51, foram propostos os seguintes ajustes: (i) na seção de “Dados Gerais”, foi
-incluída a informação do “CNPJ” para Pessoa Jurídica e “CPF” para Pessoa Física, (ii)
-foram realocados os dados de “endereço da página eletrônica” para a seção
-“Endereço” ou “Sede”, (iii) foi incluído a “Data Fim” relativa aos Diretores de todos
-os participantes que tinham essa informação ausente, e (iv) foi excluída a
-informação de “Caixa Postal”.
+Cep.
+2.7.
+Telefone.
+2.8.
+E-mail.
+2.9.
+Endereço
+da página eletrônica.
 3.
-PÚBLICA
-
-ANÁLISE
-
-DE
-
-IMPACTO
-
-REGULATÓRIO
-
-(“AIR”)
-
-E
-
-CONSULTA
-
-34.
-Como visto acima, a Minuta propõe alterações de caráter técnico-formal
-para inclusão de dados que já são solicitados aos participantes atualmente. Isso a
-caracteriza como um ato normativo de baixo impacto, portanto, passível de dispensa
-de AIR, nos termos do art. 2º, II c/c art. 4º, III, do Decreto nº 10.411, de 30 de junho
-de 2020 (“Decreto 10.411”), reﬂetido no art. 14, III, da Resolução CVM nº 67, de 10
-de março de 2022 (“Resolução CVM 67”).
-35.
-Ademais, diante de hipótese de dispensa de AIR, a Consulta Pública
-torna-se facultativa, nos termos do art. 9º-A, caput, Decreto 10.411, e art. 31, I, b,
-Resolução CVM 67. Diante do caráter limitado e operacional das mudanças
-propostas, não se justifica, a nosso ver, a realização de uma consulta pública.
-36.
-Por ﬁm, em atendimento ao disposto no art. 14 do Decreto 10.411,
-propõe-se que ao ﬁm de 10 (dez) anos se veriﬁque se a norma editada permanece
-adequada ao estoque regulatório vigente à época.
+Correspondência:
+3.1.
+Logradouro.
+3.2.
+Complemento.
+3.3.
+Bairro.
+3.4.
+Município.
+3.5.
+UF.
+3.6.
+Cep.
+3.7.
+Telefone.
+3.8.
+E-mail.
+3.9.
+Diretor
+Responsável ou Sócio Gerente.
+3.10.
+CPF.
+3.11.
+Pessoa
+física ou jurídica contratada para prestar serviços de análise de títulos e valores
+mobiliários.
+2 - INFORMAÇÕES CADASTRAIS RELATIVAS AO ADMINISTRADOR DE
+CARTEIRA (PESSOA NATURAL)
+1.
+Dados Gerais:
+1.1.
+CPF.
+1.2.
+Nome.
+1.3.
+Logradouro.
+1.4.
+Complemento.
+1.5.
+Bairro.
+1.6.
+Município.
+1.7.
+UF.
+1.8.
+Cep.
+1.9.
+Telefone.
+1.10.
+E-mail.
+3 - INFORMAÇÕES CADASTRAIS RELATIVAS AO ADMINISTRADOR DE MERCADO
+ORGANIZADO DE VALORES MOBILIÁRIOS
+1.
+Dados Gerais:
+1.1.
+Denominação
+social.
+1.2.
+Data
+de início da denominação social.
+1.3.
+Denominação
+comercial.
+1.4.
+Data
+de início da denominação comercial.
+1.5.
+CNPJ.
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+Cep.
+2.8.
+Telefones
+relacionados.
+2.9.
+E-mails
+relacionados.
+2.10.
+Endereço
+da página eletrônica.
+3.
+Responsável – Diretor Geral:
+3.1.
+CPF.
+3.2.
+Nome.
+3.3.
+E-mail.
+3.4.
+Logradouro.
+3.5.
+Complemento.
+3.6.
+Bairro.
+3.7.
+UF.
+3.8.
+Município.
+3.9.
+Cep.
+3.10.
+Telefones
+Relacionados.
+3.11.
+Data
+de Início.
+3.12.
+Data
+de Fim.
 4.
-
-CONCLUSÃO
-
-37.
-Finalmente, propõe-se o encaminhamento deste Ofício Interno com a
-Minuta para deliberação do Colegiado da CVM, com relatoria da SDM.
-
-Atenciosamente,
-Bruno Heine Peixoto
-Inspetor Federal do Mercado de Capitais - GDN-1
-
-De acordo,
-Raphael Acácio Gomes dos Santos de Souza
-Gerente de Desenvolvimento de Normas – 1 (GDN-1)
-
-De acordo,
-Antônio Carlos Berwanger
-Superintendente de Desenvolvimento de Mercado (SDM)
-
-Ofício Interno 14 RCVM 234 (2388443)
-
-SEI 19957.002053/2025-51 / pg. 5
-
-Documento assinado eletronicamente por Bruno Heine Peixoto, Inspetor
-Federal do Mercado de Capitais, em 24/07/2025, às 13:28, com
-fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
-
-Documento assinado eletronicamente por Raphael Acácio Gomes dos
-Santos de Souza, Gerente, em 24/07/2025, às 13:46, com fundamento no
-art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
-
-Documento assinado eletronicamente por Antonio Carlos Berwanger,
-Superintendente, em 24/07/2025, às 15:06, com fundamento no art. 6º do
-Decreto nº 8.539, de 8 de outubro de 2015.
-A autenticidade do documento pode ser conferida no site
-https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador
-2388443 e o código CRC 78EA76F6.
-This document's authenticity can be verified by accessing
-https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador"
-2388443 and the "Código CRC" 78EA76F6.
-
-Referência: Processo nº 19957.002053/2025-51
-
-Ofício Interno 14 RCVM 234 (2388443)
-
-Documento SEI nº 2388443
-
-SEI 19957.002053/2025-51 / pg. 6
+Responsável – Diretor de Autorregulação:
+4.1.
+CPF.
+4.2.
+Nome.
+4.3.
+E-mail.
+4.4.
+Logradouro.
+4.5.
+Complemento.
+4.6.
+Bairro.
+4.7.
+UF.
+4.8.
+Município.
+4.9.
+Cep.
+4.10.
+Telefones
+Relacionados.
+4.11.
+Data
+de Início.
+4.12.
+Data
+de Fim.
+4 - INFORMAÇÕES CADASTRAIS RELATIVAS À AGÊNCIA DE
+CLASSIFICAÇÃO DE RISCO DE CRÉDITO
+1.
+Dados Gerais:
+1.1.
+Denominação
+social.
+1.2.
+Data
+de início da denominação social.
+1.3.
+Denominação
+social anterior, se houver.
+1.4.
+Data
+de Constituição.
+1.5.
+CNPJ.
+1.6.
+País
+de Origem.
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+Município.
+2.6.
+UF.
+2.7.
+Cep.
+2.8.
+Telefones
+relacionados.
+2.9.
+E-mails
+relacionados.
+2.10.
+Endereço
+da página eletrônica.
+3.
+Diretor responsável pela Agência de Classificação de
+Risco de crédito:
+3.1.
+Nome.
+3.2.
+CPF.
+3.3.
+E-mail.
+3.4.
+Telefones
+relacionados.
+3.5.
+Data
+de Início.
+3.6.
+Data
+de Fim.
+3.7.
+Logradouro.
+3.8.
+Complemento.
+3.9.
+Bairro.
+3.10.
+UF.
+3.11.
+Município.
+3.12.
+Cep.
+4.
+Diretor responsável pelo cumprimento de regras,
+políticas, procedimentos e controles internos:
+4.1.
+Nome.
+4.2.
+CPF.
+4.3.
+E-mail.
+4.4.
+Telefones
+relacionados.
+4.5.
+Data
+de Início.
+4.6.
+Data
+de Fim.
+4.7.
+Logradouro.
+4.8.
+Complemento.
+4.9.
+Bairro.
+4.10.
+UF.
+4.11.
+Município.
+4.12.
+Cep.
+5 - INFORMAÇÕES CADASTRAIS RELATIVAS AO AGENTE FIDUCIÁRIO
+1.
+Dados Gerais:
+1.1.
+Denominação
+social.
+1.2.
+Data
+de início da denominação social.
+1.3.
+Denominação
+comercial.
+1.4.
+Data
+de início da denominação comercial.
+1.5.
+CNPJ
+ou CPF.
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+CEP.
+2.8.
+Telefone.
+2.9.
+E-mail.
+2.10.
+Endereço
+da página eletrônica.
+3.
+Diretor indicado para contato:
+3.1.
+CPF.
+3.2.
+Nome.
+3.3.
+E-mail.
+3.4.
+Logradouro.
+3.5.
+Complemento.
+3.6.
+Bairro.
+3.7.
+UF.
+3.8.
+Município.
+3.9.
+CEP.
+3.10.
+Telefones
+Relacionados.
+6 - INFORMAÇÕES CADASTRAIS RELATIVAS AO
+AUDITOR INDEPENDENTE (PESSOA JURÍDICA)
+1.
+Dados Gerais:
+1.1.
+CNPJ.
+1.2.
+Denominação
+social.
+1.3.
+E-mails
+relacionados.
+1.4.
+Endereço
+da página eletrônica.
+1.5.
+Data
+de início da denominação social.
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+Cep.
+2.8.
+Telefones
+relacionados.
+3.
+Representantes:
+3.1.
+CPF.
+3.2.
+Nome.
+3.3.
+Conselho
+de classe.
+3.4.
+E-mails
+relacionados.
+3.5.
+Data
+de início.
+3.6.
+Data
+de fim.
+7 - INFORMAÇÕES CADASTRAIS RELATIVAS AO AUDITOR INDEPENTENTE
+(PESSOA NATURAL)
+1.
+Dados Gerais:
+1.1.
+CPF.
+1.2.
+Nome.
+1.3.
+Endereço
+da página eletrônica.
+1.4.
+E-mails
+relacionados.
+1.5.
+Data
+de início.
+2.
+Endereço:
+2.1.
+Logradouro.
+2.2.
+Complemento.
+2.3.
+Bairro.
+2.4.
+UF.
+2.5.
+Município.
+2.6.
+Cep.
+2.7.
+Telefones
+relacionados.
+8 - INFORMAÇÕES CADASTRAIS RELATIVAS
+ÀS COMPANHIAS SECURITIZADORAS
+1.
+Dados gerais:
+1.1.
+Nome
+empresarial
+1.2.
+Data
+da última alteração do nome empresarial
+1.3.
+Nome
+empresarial anterior
+1.4.
+Data
+de constituição
+1.5.
+CNPJ
+1.6.
+Código
+CVM
+1.7.
+Data
+de registro na CVM
+1.8.
+Categoria
+de registro na CVM
+a)
+S1
+b)
+S2
+1.9.
+Data
+de registro na atual categoria CVM
+1.10.
+Situação
+do registro na CVM:
+a)
+ativo
+b)
+em
+análise
+c)
+não
+concedido
+d)
+suspenso
+e)
+cancelado
+1.11.
+Data
+de início da situação do registro na CVM
+1.12.
+Situação
+da companhia securitizadora:
+a)
+fase
+pré-operacional
+b)
+fase
+operacional
+c)
+em
+recuperação judicial ou equivalente
+d)
+em
+recuperação extrajudicial
+e)
+em
+falência
+f)
+em
+liquidação extrajudicial
+g)
+em
+liquidação judicial
+h)
+paralisada
+1.13.
+Data
+de início da situação da companhia securitizadora
+1.14.
+Espécie
+de controle acionário
+a)
+estatal
+b)
+estrangeiro
+c)
+privado
+nacional
+1.15.
+Data
+da última alteração da espécie de controle acionário
+1.16.
+Data
+de encerramento do exercício social
+1.17.
+Data
+da última alteração do exercício social
+1.18.
+Página
+da companhia securitizadora na rede mundial de computadores
+1.19.
+Canais
+de comunicação utilizados pela companhia securitizadora
+a)
+Jornais
+nos quais a companhia securitizadora realiza as publicações exigidas por lei
+b)
+Canais
+de comunicação nos quais a companhia securitizadora divulga informações sobre
+atos e fatos relevantes, incluindo o endereço eletrônico nos casos de portais
+de notícias.
+2.
+Valores mobiliários e mercados de negociação:
+2.1.
+Para
+cada espécie de valor mobiliário admitida à negociação em mercados
+regulamentados no Brasil:
+a)
+Nome:
+i)
+Debêntures
+ii)
+Certificados
+de recebíveis imobiliários
+iii)
+Certificado
+de recebíveis do agronegócio
+iv)
+Outros
+títulos de securitização
+v)
+Outros
+valores mobiliários
+b)
+Mercado
+no qual os valores mobiliários são negociados:
+i)
+Balcão
+organizado
+ii)
+Bolsa
+c)
+Entidade
+administradora do mercado no qual os valores mobiliários são admitidos à
+negociação.
+3.
+Auditor:
+3.1.
+Nome
+3.2.
+CPF
+ou CNPJ
+3.3.
+Data
+de início da prestação de serviço
+3.4.
+Responsável
+técnico
+3.5.
+CPF
+do responsável técnico
+4.
+Diretor responsável pelas atividades de securitização:
+4.1.
+Tipo
+de responsável:
+a)
+Diretor
+de atividades de securitização
+b)
+Administrador
+judicial
+c)
+Gestor
+judicial
+d)
+Síndico
+e)
+Representante
+legal
+4.2.
+Nome
+4.3.
+CPF
+ou CNPJ
+4.4.
+E-mail
+4.5.
+Endereço
+a)
+Logradouro
+b)
+Complemento
+c)
+Bairro
+d)
+Município
+e)
+UF
+f)
+CEP
+4.6.
+Telefone
+4.7.
+Data
+de início da condição de responsável
+4.8.
+Data
+de fim da condição de responsável
+5.
+Diretor responsável pelo cumprimento de regras,
+políticas, procedimentos e controles internos:
+5.1.
+Nome
+5.2.
+CPF
+ou CNPJ
+5.3.
+E-mail
+5.4.
+Endereço
+a)
+Logradouro
+b)
+Complemento
+c)
+Bairro
+d)
+Município
+e)
+UF
+f)
+CEP
+5.5.
+Telefone
+5.6.
+Data
+de início da condição de responsável
+5.7.
+Data
+de fim da condição de responsável
+6.
+Diretor responsável pela distribuição de valores
+mobiliários, se for o caso:
+6.1.
+Nome
+6.2.
+CPF
+6.3.
+E-mail
+6.4.
+Endereço
+a)
+Logradouro
+b)
+Complemento
+c)
+Bairro
+d)
+Município
+e)
+UF
+f)
+CEP
+6.5.
+Telefone
+6.6.
+Data
+de início da condição de responsável
+6.7.
+Data
+de fim da condição de responsável
+9 - INFORMAÇÕES CADASTRAIS RELATIVAS
+AO CONSULTOR (PESSOA JURÍDICA)
+1.
+Dados Gerais:
+1.1.
+CNPJ.
+1.2.
+Denominação
+social.
+1.3.
+Data
+de início da denominação social.
+1.4.
+Denominação
+comercial.
+1.5.
+Data
+de início da denominação comercial
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+Cep.
+2.8.
+Telefones
+relacionados.
+2.9.
+E-mails
+relacionados.
+2.10.
+Endereço
+da página eletrônica.
+10 - INFORMAÇÕES CADASTRAIS RELATIVAS AO CONSULTOR (PESSOA
+NATURAL)
+1.
+Dados Gerais:
+1.1.
+CPF.
+1.2.
+Nome.
+1.3.
+Endereço
+da página eletrônica.
+1.4.
+Data
+de início.
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+Cep.
+2.8.
+Telefones
+relacionados.
+2.9.
+E-mails
+relacionados.
+11 – INFORMAÇÔES CADASTRAIS RELATIVAS
+AO COORDENADOR DE OFERTAS PÚBLICAS DE VALORES MOBILIÁRIOS
+1.
+Dados Gerais:
+1.1.
+Denominação social.
+1.2.
+Data de início da denominação social.
+1.3.
+Denominação comercial.
+1.4.
+Data de início da denominação comercial.
+1.5.
+CNPJ.
+2.
+Endereço:
+2.1.
+Tipo de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+Cep.
+2.8.
+Telefone.
+2.9.
+E-mail.
+2.10.
+Endereço da página eletrônica.
+3.
+Diretor responsável pelas normas e procedimentos a serem
+observados na intermediação de ofertas públicas de valores mobiliários:
+3.1.
+CPF.
+3.2.
+Nome.
+3.3.
+E-mail.
+3.4.
+Logradouro.
+3.5.
+Complemento.
+3.6.
+Bairro.
+3.7.
+UF.
+3.8.
+Município.
+3.9.
+Cep.
+3.10.
+Telefones relacionados.
+3.11.
+Data de início.
+3.12.
+Data de fim.
+4.
+Diretor responsável pelo cumprimento de regras, políticas,
+procedimentos e controles internos:
+4.1.
+CPF.
+4.2.
+Nome.
+4.3.
+E-mail.
+4.4.
+Logradouro.
+4.5.
+Complemento.
+4.6.
+Bairro.
+4.7.
+UF.
+4.8.
+Município.
+4.9.
+Cep.
+4.10.
+Telefones relacionados.
+4.11.
+Data de início.
+4.12.
+Data de fim.
+12 – INFORMAÇÕES CADASTRAIS RELATIVAS AO CUSTODIANTE DE
+VALORES MOBILIÁRIOS
+1.
+Dados Gerais:
+1.1.
+Denominação
+social.
+1.2.
+Data
+de início da denominação social.
+1.3.
+Denominação
+comercial.
+1.4.
+Data
+de início da denominação comercial.
+1.5.
+CNPJ.
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+Cep.
+2.8.
+Telefones.
+2.9.
+E-mails.
+2.10.
+Endereço
+da página eletrônica.
+3.
+Diretor responsável pelo cumprimento das normas relativas
+à atuação do custodiante de valores mobiliários:
+3.1.
+CPF.
+3.2.
+Nome.
+3.3.
+E-mail.
+3.4.
+Logradouro.
+3.5.
+Complemento.
+3.6.
+Bairro.
+3.7.
+UF.
+3.8.
+Município.
+3.9.
+Cep.
+3.10.
+Telefones.
+3.11.
+Data
+de Início.
+3.12.
+Data
+de fim.
+4.
+Diretor responsável pelo cumprimento de regras,
+políticas, procedimentos e controles internos:
+4.1.
+CPF.
+4.2.
+Nome.
+4.3.
+E-mail.
+4.4.
+Logradouro.
+4.5.
+Complemento.
+4.6.
+Bairro.
+4.7.
+UF.
+4.8.
+Município.
+4.9.
+Cep.
+4.10.
+Telefone.
+4.11.
+Data
+de início.
+4.12.
+Data
+de fim.
+5.
+Diretor responsável pela prevenção à lavagem de dinheiro,
+ao financiamento do terrorismo e da proliferação de armas de destruição em
+massa:
+5.1.
+CPF.
+5.2.
+Nome.
+5.3.
+E-mail.
+5.4.
+Logradouro.
+5.5.
+Complemento.
+5.6.
+Bairro.
+5.7.
+UF.
+5.8.
+Município.
+5.9.
+Cep.
+5.10.
+Telefone.
+5.11.
+Data
+de início.
+5.12.
+Data
+de fim.
+6.
+Diretor responsável pelo serviço de ouvidoria no âmbito
+do mercado de valores mobiliários:
+6.1.
+CPF.
+6.2.
+Nome.
+6.3.
+E-mail.
+6.4.
+Logradouro.
+6.5.
+Complemento.
+6.6.
+Bairro.
+6.7.
+UF.
+6.8.
+Município.
+6.9.
+Cep.
+6.10.
+Telefones
+relacionados.
+6.11.
+Data
+de início.
+6.12.
+Data
+de fim.
+13 - INFORMAÇÕES CADASTRAIS RELATIVAS AOS DEPOSITÁRIOS
+CENTRAIS DE VALORES MOBILIÁRIOS
+1.
+Dados Gerais:
+1.1.
+Denominação
+social.
+1.2.
+Data
+de início da denominação social.
+1.3.
+Denominação
+comercial.
+1.4.
+Data
+de início da denominação comercial.
+1.5.
+CNPJ.
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+Cep.
+2.8.
+Telefone.
+2.9.
+E-mail.
+2.10.
+Endereço
+da página eletrônica.
+3.
+Diretor responsável pelo cumprimento das normas relativas
+à atuação do depositário central de valores mobiliários:
+3.1.
+CPF.
+3.2.
+Nome.
+3.3.
+E-mail.
+3.4.
+Logradouro.
+3.5.
+Complemento.
+3.6.
+Bairro.
+3.7.
+UF.
+3.8.
+Município.
+3.9.
+Cep.
+3.10.
+Telefone.
+3.11.
+Data
+de início.
+3.12.
+Data
+de fim.
+4.
+Diretor responsável pelo cumprimento de regras,
+políticas, procedimentos e controles internos:
+4.1.
+CPF.
+4.2.
+Nome.
+4.3.
+E-mail.
+4.4.
+Logradouro.
+4.5.
+Complemento.
+4.6.
+Bairro.
+4.7.
+UF.
+4.8.
+Município.
+4.9.
+Cep.
+4.10.
+Telefone.
+4.11.
+Data
+de início.
+4.12.
+Data
+de fim.
+5.
+Diretor responsável pela prevenção à lavagem de dinheiro,
+ao financiamento do terrorismo e da proliferação de armas de destruição em
+massa:
+5.1.
+CPF.
+5.2.
+Nome.
+5.3.
+E-mail.
+5.4.
+Logradouro.
+5.5.
+Complemento.
+5.6.
+Bairro.
+5.7.
+UF.
+5.8.
+Município.
+5.9.
+Cep.
+5.10.
+Telefones
+relacionados.
+5.11.
+Data
+de início.
+5.12.
+Data
+de fim.
+14 - INFORMAÇÕES CADASTRAIS RELATIVAS
+AO EMISSOR DE CERTIFICADO DE POTENCIAL ADICIONAL DE CONSTRUÇÃO - CEPAC
+1.
+Dados Gerais:
+1.1.
+CNPJ.
+1.2.
+Denominação
+social.
+1.3.
+Data
+de início da denominação social.
+1.4.
+Situação.
+1.5.
+Data
+de início da situação.
+2.
+Responsável:
+2.1.
+CPF
+2.2.
+Nome
+2.3.
+E-mail
+2.4.
+Logradouro.
+2.5.
+Complemento.
+2.6.
+Bairro.
+2.7.
+UF.
+2.8.
+Município.
+2.9.
+Cep.
+2.10.
+Telefones
+relacionados.
+2.11.
+Data
+de início.
+2.12.
+Data
+de Fim.
+3.
+Endereço:
+3.1.
+Tipo
+de endereço.
+3.2.
+Logradouro.
+3.3.
+Complemento.
+3.4.
+Bairro.
+3.5.
+UF.
+3.6.
+Município.
+3.7.
+Cep.
+3.8.
+Telefones
+relacionados.
+3.9.
+E-mails
+relacionados.
+3.10.
+Endereço
+da página eletrônica.
+15 – INFORMAÇÕES CADASTRAIS RELATIVAS AO ESCRITURADOR DE
+VALORES MOBILIÁRIOS
+1.
+Dados Gerais:
+1.1.
+Denominação
+social.
+1.2.
+Data
+de início da denominação social.
+1.3.
+Denominação
+comercial.
+1.4.
+Data
+de início da denominação comercial.
+1.5.
+CNPJ.
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+Cep.
+2.8.
+Telefones.
+2.9.
+E-mails.
+2.10.
+Endereço
+da página eletrônica
+3.
+Diretor responsável pelo cumprimento das normas relativas
+à atuação do escriturador de valores mobiliários:
+3.1.
+CPF.
+3.2.
+Nome.
+3.3.
+E-mail.
+3.4.
+Logradouro.
+3.5.
+Complemento.
+3.6.
+Bairro.
+3.7.
+UF.
+3.8.
+Município.
+3.9.
+Cep.
+3.10.
+Telefones.
+3.11.
+Data
+de Início.
+3.12.
+Data
+de fim.
+4.
+Diretor responsável pelo cumprimento de regras,
+políticas, procedimentos e controles internos:
+4.1.
+CPF.
+4.2.
+Nome.
+4.3.
+E-mail.
+4.4.
+Logradouro.
+4.5.
+Complemento.
+4.6.
+Bairro.
+4.7.
+UF.
+4.8.
+Município.
+4.9.
+Cep.
+4.10.
+Telefones.
+4.11.
+Data
+de Início.
+4.12.
+Data
+de Fim.
+5.
+Diretor responsável pela prevenção à lavagem de dinheiro,
+ao financiamento do terrorismo e da proliferação de armas de destruição em
+massa:
+5.1.
+CPF.
+5.2.
+Nome.
+5.3.
+E-mail.
+5.4.
+Logradouro.
+5.5.
+Complemento.
+5.6.
+Bairro.
+5.7.
+UF.
+5.8.
+Município.
+5.9.
+Cep.
+5.10.
+Telefone.
+5.11.
+Data
+de início.
+5.12.
+Data
+de fim.
+6.
+Diretor responsável pelo serviço de ouvidoria no âmbito
+do mercado de valores mobiliários:
+6.1.
+CPF.
+6.2.
+Nome.
+6.3.
+E-mail.
+6.4.
+Logradouro.
+6.5.
+Complemento.
+6.6.
+Bairro.
+6.7.
+UF.
+6.8.
+Município.
+6.9.
+Cep.
+6.10.
+Telefones
+relacionados.
+6.11.
+Data
+de início.
+6.12.
+Data
+de fim.
+16 - INFORMAÇÕES CADASTRAIS RELATIVAS AOS INTERMEDIÁRIOS DE
+VALORES MOBILIÁRIOS
+1.
+Dados Gerais:
+1.1.
+Denominação
+social.
+1.2.
+Data
+de início da denominação social.
+1.3.
+Denominação
+comercial.
+1.4.
+Data
+de início da denominação comercial.
+1.5.
+CNPJ.
+2.
+Endereço:
+2.1.
+Tipo
+de endereço.
+2.2.
+Logradouro.
+2.3.
+Complemento.
+2.4.
+Bairro.
+2.5.
+UF.
+2.6.
+Município.
+2.7.
+Cep.
+2.8.
+Telefone.
+2.9.
+E-mail.
+2.10.
+Endereço
+da página eletrônica.
+3.
+Diretor responsável pelo cumprimento das normas relativas
+à atuação do intermediário de valores mobiliários:
+3.1.
+CPF.
+3.2.
+Nome.
+3.3.
+E-mail.
+3.4.
+Logradouro.
+3.5.
+Complemento.
+3.6.
+Bairro.
+3.7.
+UF.
+3.8.
+Município.
+3.9.
+Cep.
+3.10.
+Telefone.
+3.11.
+Data
+de início.
+3.12.
+Data
+de fim
+4.
+Diretor responsável pelo cumprimento de regras,
+políticas, procedimentos e controles internos:
+4.1.
+CPF.
+4.2.
+Nome.
+4.3.
+E-mail.
+4.4.
+Logradouro.
+4.5.
+Complemento.
+4.6.
+Bairro.
+4.7.
+UF.
+4.8.
+Município.
+4.9.
+Cep.
+4.10.
+Telefone.
+4.11.
+Data
+de início.
+4.12.
+Data
+de fim.
+5.
+Diretor responsável pela prevenção à lavagem de dinheiro,
+ao financiamento do terrorismo e da proliferação de armas de destruição em
+massa:
+5.1.
+CPF.
+5.2.
+Nome.
+5.3.
+E-mail.
+5.4.
+Logradouro.
+5.5.
+Complemento.
+5.6.
+Bairro.
+5.7.
+UF.
+5.8.
+Município.
+5.9.
+Cep.
+5.10.
+Telefones
+relacionados.
+5.11.
+Data
+de início.
+5.12.
+Data
+de fim.
+6.
+Responsável pelo serviço de ouvidoria no âmbito do
+mercado de valores mobiliários:
+6.1.
+CPF.
+6.2.
+Nome.
+6.3.
+E-mail.
+6.4.
+Logradouro.
+6.5.
+Complemento.
+6.6.
+Bairro.
+6.7.
+UF.
+6.8.
+Município.
+6.9.
+Cep.
+6.10.
+Telefone.
+6.11.
+Data
+de início.
+6.12.
+Data
+de fim.
+7.
+Diretor responsável por assessores de investimento, quando
+cabível:
+7.1.
+CPF.
+7.2.
+Nome.
+7.3.
+E-mail.
+7.4.
+Logradouro.
+7.5.
+Complemento.
+7.6.
+Bairro.
+7.7.
+UF.
+7.8.
+Município.
+7.9.
+Cep.
+7.10.
+Telefone.
+7.11.
+Data
+de início.
+7.12.
+Data
+de fim.
+17– INFORMAÇÕES CADASTRAIS RELATIVAS À PRESTADOR DE SERVIÇO DE
+PLATAFORMA ELETRÔNICA DE INVESTIMENTO PARTICIPATIVO
+1.
+Dados Gerais:
+1.1.
+CNPJ.
+1.2.
+Denominação
+social.
+1.3.
+Data
+de início da denominação social.
+1.4.
+Denominação
+comercial.
+1.5.
+Data
+de início da denominação comercial
+1.6.
+Situação.
+1.7.
+Data
+de início da Situação.
+2.
+Administrador Responsável:
+2.1.
+CPF.
+2.2.
+Nome.
+2.3.
+E-mail.
+2.4.
+Logradouro.
+2.5.
+Complemento.
+2.6.
+Bairro.
+2.7.
+UF.
+2.8.
+Município.
+2.9.
+Cep.
+2.10.
+Telefones
+relacionados.
+2.11.
+Data
+de início.
+2.12.
+Data
+de Fim.
+3.
+Endereço da plataforma:
+3.1.
+Tipo
+de endereço.
+3.2.
+Logradouro.
+3.3.
+Complemento.
+3.4.
+Bairro.
+3.5.
+UF.
+3.6.
+Município.
+3.7.
+Cep.
+3.8.
+Telefones
+relacionados.
+3.9.
+E-mails
+relacionados.
+3.10.
+Endereço
+da página eletrônica.
