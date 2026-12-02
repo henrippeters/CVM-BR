@@ -1,0 +1,1560 @@
+{
+  "data_informada_no_estoque": "2026-09-08",
+  "consulta": "2026-12-02",
+  "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/Estoque_Regulatorio_CVM.xlsx",
+  "linhas_confrontadas": [
+    {
+      "linha": "9",
+      "grupo": "Administradores de carteiras de valores mobiliários",
+      "norma": "Resolução CVM 21, de 25 de fevereiro de 2021",
+      "especie": "resolucao",
+      "numero": 21,
+      "acervo": [
+        "resolucoes/2021/resol021.md"
+      ]
+    },
+    {
+      "linha": "10",
+      "grupo": "Administradores de carteiras de valores mobiliários",
+      "norma": "Resolução CVM 22, de 25 de fevereiro de 2021",
+      "especie": "resolucao",
+      "numero": 22,
+      "acervo": [
+        "resolucoes/2021/resol022.md"
+      ]
+    },
+    {
+      "linha": "11",
+      "grupo": "Agências de classificação de risco de crédito",
+      "norma": "Resolução CVM 9, de 27 de outubro de 2020",
+      "especie": "resolucao",
+      "numero": 9,
+      "acervo": [
+        "resolucoes/2020/resol009.md"
+      ]
+    },
+    {
+      "linha": "12",
+      "grupo": "Agentes fiduciários",
+      "norma": "Resolução CVM 17, de 9 de fevereiro de 2021",
+      "especie": "resolucao",
+      "numero": 17,
+      "acervo": [
+        "resolucoes/2021/resol017.md"
+      ]
+    },
+    {
+      "linha": "13",
+      "grupo": "Analistas de valores mobiliários",
+      "norma": "Resolução CVM 20, de 25 de fevereiro de 2021",
+      "especie": "resolucao",
+      "numero": 20,
+      "acervo": [
+        "resolucoes/2021/resol020.md"
+      ]
+    },
+    {
+      "linha": "14",
+      "grupo": "Assessores de investimento",
+      "norma": "Resolução CVM 178, de 14 de fevereiro de 2023",
+      "especie": "resolucao",
+      "numero": 178,
+      "acervo": [
+        "resolucoes/2023/resol178.md"
+      ]
+    },
+    {
+      "linha": "15",
+      "grupo": "Atos expedidos pela CVM",
+      "norma": "Resolução CVM nº 1, de 6 de agosto de 2020",
+      "especie": "resolucao",
+      "numero": 1,
+      "acervo": [
+        "resolucoes/2020/resol001.md"
+      ]
+    },
+    {
+      "linha": "16",
+      "grupo": "Auditor independente",
+      "norma": "Resolução CVM 23, de 25 de fevereiro de 2021",
+      "especie": "resolucao",
+      "numero": 23,
+      "acervo": [
+        "resolucoes/2021/resol023.md"
+      ]
+    },
+    {
+      "linha": "17",
+      "grupo": "BDR",
+      "norma": "Resolução CVM 182, de 11 de maio de 2023",
+      "especie": "resolucao",
+      "numero": 182,
+      "acervo": [
+        "resolucoes/2023/resol182.md"
+      ]
+    },
+    {
+      "linha": "18",
+      "grupo": "Cadastro de investidores e PLDFTP",
+      "norma": "Resolução CVM 50, de 31 de agosto de 2021",
+      "especie": "resolucao",
+      "numero": 50,
+      "acervo": [
+        "notas-explicativas/2021/nota_resol050.md",
+        "resolucoes/2021/resol050.md"
+      ]
+    },
+    {
+      "linha": "19",
+      "grupo": "Cadastro de investidores e PLDFTP",
+      "norma": "Resolução CVM 225, de 27 de dezembro de 2024",
+      "especie": "resolucao",
+      "numero": 225,
+      "acervo": [
+        "resolucoes/2024/resol225.md"
+      ]
+    },
+    {
+      "linha": "20",
+      "grupo": "Cadastro de participantes regulados",
+      "norma": "Resolução CVM 234, de 4 de agosto de 2025",
+      "especie": "resolucao",
+      "numero": 234,
+      "acervo": [
+        "resolucoes/2025/resol234.md"
+      ]
+    },
+    {
+      "linha": "21",
+      "grupo": "Clubes de investimento",
+      "norma": "Resolução CVM 11, de 18 de novembro de 2020",
+      "especie": "resolucao",
+      "numero": 11,
+      "acervo": [
+        "resolucoes/2020/resol011.md"
+      ]
+    },
+    {
+      "linha": "22",
+      "grupo": "Companhias abertas",
+      "norma": "Resolução CVM 25, de 30 de março de 2021",
+      "especie": "resolucao",
+      "numero": 25,
+      "acervo": [
+        "resolucoes/2021/resol025.md"
+      ]
+    },
+    {
+      "linha": "23",
+      "grupo": "Companhias abertas",
+      "norma": "Resolução CVM 44, de 23 de agosto de 2021",
+      "especie": "resolucao",
+      "numero": 44,
+      "acervo": [
+        "resolucoes/2021/resol044.md"
+      ]
+    },
+    {
+      "linha": "24",
+      "grupo": "Companhias abertas",
+      "norma": "Resolução CVM 70, de 22 de março de 2022",
+      "especie": "resolucao",
+      "numero": 70,
+      "acervo": [
+        "resolucoes/2022/resol070.md"
+      ]
+    },
+    {
+      "linha": "25",
+      "grupo": "Companhias abertas",
+      "norma": "Resolução CVM 77, de 29 de março de 2022",
+      "especie": "resolucao",
+      "numero": 77,
+      "acervo": [
+        "resolucoes/2022/resol077.md"
+      ]
+    },
+    {
+      "linha": "26",
+      "grupo": "Companhias abertas",
+      "norma": "Resolução CVM 78, de 29 de março de 2022",
+      "especie": "resolucao",
+      "numero": 78,
+      "acervo": [
+        "resolucoes/2022/resol078.md"
+      ]
+    },
+    {
+      "linha": "27",
+      "grupo": "Companhias abertas",
+      "norma": "Resolução CVM 80, de 29 de março de 2022",
+      "especie": "resolucao",
+      "numero": 80,
+      "acervo": [
+        "resolucoes/2022/resol080.md"
+      ]
+    },
+    {
+      "linha": "28",
+      "grupo": "Companhias abertas",
+      "norma": "Resolução CVM 81, de 29 de março de 2022",
+      "especie": "resolucao",
+      "numero": 81,
+      "acervo": [
+        "resolucoes/2022/resol081.md"
+      ]
+    },
+    {
+      "linha": "29",
+      "grupo": "Companhias abertas",
+      "norma": "Resolução CVM 166, de 1 de setembro de 2022",
+      "especie": "resolucao",
+      "numero": 166,
+      "acervo": [
+        "resolucoes/2022/resol166.md"
+      ]
+    },
+    {
+      "linha": "30",
+      "grupo": "Companhias abertas",
+      "norma": "Resolução CVM 232, de 3 de julho de 2025",
+      "especie": "resolucao",
+      "numero": 232,
+      "acervo": [
+        "resolucoes/2025/resol232.md"
+      ]
+    },
+    {
+      "linha": "31",
+      "grupo": "Companhias securitizadoras",
+      "norma": "Resolução CVM 60, de 23 de dezembro de 2021",
+      "especie": "resolucao",
+      "numero": 60,
+      "acervo": [
+        "resolucoes/2021/resol060.md"
+      ]
+    },
+    {
+      "linha": "32",
+      "grupo": "Companhias securitizadoras",
+      "norma": "Resolução CVM 165, de 18 de agosto de 2022",
+      "especie": "resolucao",
+      "numero": 165,
+      "acervo": [
+        "resolucoes/2022/resol165.md"
+      ]
+    },
+    {
+      "linha": "33",
+      "grupo": "Consultores de valores mobiliários",
+      "norma": "Resolução CVM 19, de 25 de fevereiro de 2021",
+      "especie": "resolucao",
+      "numero": 19,
+      "acervo": [
+        "resolucoes/2021/resol019.md"
+      ]
+    },
+    {
+      "linha": "34",
+      "grupo": "Fundos de investimento",
+      "norma": "Resolução CVM 82, de 29 de março de 2022",
+      "especie": "resolucao",
+      "numero": 82,
+      "acervo": [
+        "resolucoes/2022/resol082.md"
+      ]
+    },
+    {
+      "linha": "35",
+      "grupo": "Fundos de investimento",
+      "norma": "Resolução CVM 172, de 1 de novembro de 2022",
+      "especie": "resolucao",
+      "numero": 172,
+      "acervo": [
+        "resolucoes/2022/resol172.md"
+      ]
+    },
+    {
+      "linha": "36",
+      "grupo": "Fundos de investimento",
+      "norma": "Resolução CVM 175, de 23 de dezembro de 2022",
+      "especie": "resolucao",
+      "numero": 175,
+      "acervo": [
+        "resolucoes/2022/resol175.md"
+      ]
+    },
+    {
+      "linha": "37",
+      "grupo": "Identidade visual institucional",
+      "norma": "Resolução CVM 49, de 31 de agosto de 2021",
+      "especie": "resolucao",
+      "numero": 49,
+      "acervo": [
+        "resolucoes/2021/resol049.md"
+      ]
+    },
+    {
+      "linha": "38",
+      "grupo": "Infraestrutura de mercado",
+      "norma": "Resolução CVM 31, de 19 de maio de 2021",
+      "especie": "resolucao",
+      "numero": 31,
+      "acervo": [
+        "resolucoes/2021/resol031.md"
+      ]
+    },
+    {
+      "linha": "39",
+      "grupo": "Infraestrutura de mercado",
+      "norma": "Resolução CVM 32, de 19 de maio de 2021",
+      "especie": "resolucao",
+      "numero": 32,
+      "acervo": [
+        "resolucoes/2021/resol032.md"
+      ]
+    },
+    {
+      "linha": "40",
+      "grupo": "Infraestrutura de mercado",
+      "norma": "Resolução CVM 33, de 19 de maio de 2021",
+      "especie": "resolucao",
+      "numero": 33,
+      "acervo": [
+        "resolucoes/2021/resol033.md"
+      ]
+    },
+    {
+      "linha": "41",
+      "grupo": "Infraestrutura de mercado",
+      "norma": "Resolução CVM 34, de 19 de maio de 2021",
+      "especie": "resolucao",
+      "numero": 34,
+      "acervo": [
+        "resolucoes/2021/resol034.md"
+      ]
+    },
+    {
+      "linha": "42",
+      "grupo": "Intermediários",
+      "norma": "Resolução CVM 35, de 26 de maio de 2021",
+      "especie": "resolucao",
+      "numero": 35,
+      "acervo": [
+        "resolucoes/2021/resol035.md"
+      ]
+    },
+    {
+      "linha": "43",
+      "grupo": "Intermediários",
+      "norma": "Resolução CVM 36, de 26 de maio de 2021",
+      "especie": "resolucao",
+      "numero": 36,
+      "acervo": [
+        "resolucoes/2021/resol036.md"
+      ]
+    },
+    {
+      "linha": "44",
+      "grupo": "Intermediários",
+      "norma": "Resolução CVM 37, de 26 de maio de 2021",
+      "especie": "resolucao",
+      "numero": 37,
+      "acervo": [
+        "resolucoes/2021/resol037.md"
+      ]
+    },
+    {
+      "linha": "45",
+      "grupo": "Investidores não residentes",
+      "norma": "Resolução CVM 13, de 18 de novembro de 2020",
+      "especie": "resolucao",
+      "numero": 13,
+      "acervo": [
+        "resolucoes/2020/resol013.md"
+      ]
+    },
+    {
+      "linha": "46",
+      "grupo": "Mercados organizados",
+      "norma": "Resolução CVM 62, de 19 de janeiro de 2022",
+      "especie": "resolucao",
+      "numero": 62,
+      "acervo": [
+        "resolucoes/2022/resol062.md"
+      ]
+    },
+    {
+      "linha": "47",
+      "grupo": "Mercados organizados",
+      "norma": "Resolução CVM 133, de 10 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 133,
+      "acervo": [
+        "resolucoes/2022/resol133.md"
+      ]
+    },
+    {
+      "linha": "48",
+      "grupo": "Mercados organizados",
+      "norma": "Resolução CVM 135, de 10 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 135,
+      "acervo": [
+        "resolucoes/2022/resol135.md"
+      ]
+    },
+    {
+      "linha": "49",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 12, de 18 de novembro de 2020",
+      "especie": "resolucao",
+      "numero": 12,
+      "acervo": [
+        "resolucoes/2020/resol012.md"
+      ]
+    },
+    {
+      "linha": "50",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 14, de 9 de dezembro de 2020",
+      "especie": "resolucao",
+      "numero": 14,
+      "acervo": [
+        "resolucoes/2020/resol014.md"
+      ]
+    },
+    {
+      "linha": "51",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 28, de 16 de abril de 2021",
+      "especie": "resolucao",
+      "numero": 28,
+      "acervo": [
+        "resolucoes/2021/resol028.md"
+      ]
+    },
+    {
+      "linha": "52",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM  42, de 22 de julho de 2021",
+      "especie": "resolucao",
+      "numero": 42,
+      "acervo": [
+        "resolucoes/2021/resol042.md"
+      ]
+    },
+    {
+      "linha": "53",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 68, de 10 de março de 2022",
+      "especie": "resolucao",
+      "numero": 68,
+      "acervo": [
+        "resolucoes/2022/resol068.md"
+      ]
+    },
+    {
+      "linha": "54",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 71, de 22 de março de 2022",
+      "especie": "resolucao",
+      "numero": 71,
+      "acervo": [
+        "resolucoes/2022/resol071.md"
+      ]
+    },
+    {
+      "linha": "55",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 72, de 22 de março de 2022",
+      "especie": "resolucao",
+      "numero": 72,
+      "acervo": [
+        "resolucoes/2022/resol072.md"
+      ]
+    },
+    {
+      "linha": "56",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 73, de 22 de março de 2022",
+      "especie": "resolucao",
+      "numero": 73,
+      "acervo": [
+        "resolucoes/2022/resol073.md"
+      ]
+    },
+    {
+      "linha": "57",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 74, de 22 de março de 2022",
+      "especie": "resolucao",
+      "numero": 74,
+      "acervo": [
+        "resolucoes/2022/resol074.md"
+      ]
+    },
+    {
+      "linha": "58",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 75, de 22 de março de 2022",
+      "especie": "resolucao",
+      "numero": 75,
+      "acervo": [
+        "resolucoes/2022/resol075.md"
+      ]
+    },
+    {
+      "linha": "59",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 76, de 22 de março de 2022",
+      "especie": "resolucao",
+      "numero": 76,
+      "acervo": [
+        "resolucoes/2022/resol076.md"
+      ]
+    },
+    {
+      "linha": "60",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM  89, de 6 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 89,
+      "acervo": [
+        "resolucoes/2022/resol089.md"
+      ]
+    },
+    {
+      "linha": "61",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 90, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 90,
+      "acervo": [
+        "resolucoes/2022/resol090.md"
+      ]
+    },
+    {
+      "linha": "62",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 91, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 91,
+      "acervo": [
+        "resolucoes/2022/resol091.md"
+      ]
+    },
+    {
+      "linha": "63",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 92, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 92,
+      "acervo": [
+        "resolucoes/2022/resol092.md"
+      ]
+    },
+    {
+      "linha": "64",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 93, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 93,
+      "acervo": [
+        "resolucoes/2022/resol093.md"
+      ]
+    },
+    {
+      "linha": "65",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 94, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 94,
+      "acervo": [
+        "resolucoes/2022/resol094.md"
+      ]
+    },
+    {
+      "linha": "66",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 95, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 95,
+      "acervo": [
+        "resolucoes/2022/resol095.md"
+      ]
+    },
+    {
+      "linha": "67",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 96, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 96,
+      "acervo": [
+        "resolucoes/2022/resol096.md"
+      ]
+    },
+    {
+      "linha": "68",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 97, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 97,
+      "acervo": [
+        "resolucoes/2022/resol097.md"
+      ]
+    },
+    {
+      "linha": "69",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 99, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 99,
+      "acervo": [
+        "resolucoes/2022/resol099.md"
+      ]
+    },
+    {
+      "linha": "70",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 100, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 100,
+      "acervo": [
+        "resolucoes/2022/resol100.md"
+      ]
+    },
+    {
+      "linha": "71",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 101, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 101,
+      "acervo": [
+        "resolucoes/2022/resol101.md"
+      ]
+    },
+    {
+      "linha": "72",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 102, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 102,
+      "acervo": [
+        "resolucoes/2022/resol102.md"
+      ]
+    },
+    {
+      "linha": "73",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 103, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 103,
+      "acervo": [
+        "resolucoes/2022/resol103.md"
+      ]
+    },
+    {
+      "linha": "74",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 104, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 104,
+      "acervo": [
+        "resolucoes/2022/resol104.md"
+      ]
+    },
+    {
+      "linha": "75",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 105, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 105,
+      "acervo": [
+        "resolucoes/2022/resol105.md"
+      ]
+    },
+    {
+      "linha": "76",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 106, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 106,
+      "acervo": [
+        "resolucoes/2022/resol106.md"
+      ]
+    },
+    {
+      "linha": "77",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 107, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 107,
+      "acervo": [
+        "resolucoes/2022/resol107.md"
+      ]
+    },
+    {
+      "linha": "78",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 108, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 108,
+      "acervo": [
+        "resolucoes/2022/resol108.md"
+      ]
+    },
+    {
+      "linha": "79",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 109, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 109,
+      "acervo": [
+        "resolucoes/2022/resol109.md"
+      ]
+    },
+    {
+      "linha": "80",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 110, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 110,
+      "acervo": [
+        "resolucoes/2022/resol110.md"
+      ]
+    },
+    {
+      "linha": "81",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 111, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 111,
+      "acervo": [
+        "resolucoes/2022/resol111.md"
+      ]
+    },
+    {
+      "linha": "82",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 112, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 112,
+      "acervo": [
+        "resolucoes/2022/resol112.md"
+      ]
+    },
+    {
+      "linha": "83",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 113, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 113,
+      "acervo": [
+        "resolucoes/2022/resol113.md"
+      ]
+    },
+    {
+      "linha": "84",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 114, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 114,
+      "acervo": [
+        "resolucoes/2022/resol114.md"
+      ]
+    },
+    {
+      "linha": "85",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 115, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 115,
+      "acervo": [
+        "resolucoes/2022/resol115.md"
+      ]
+    },
+    {
+      "linha": "86",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 116, de 20 de maio de 2022",
+      "especie": "resolucao",
+      "numero": 116,
+      "acervo": [
+        "resolucoes/2022/resol116.md"
+      ]
+    },
+    {
+      "linha": "87",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 119, de 3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 119,
+      "acervo": [
+        "resolucoes/2022/resol119.md"
+      ]
+    },
+    {
+      "linha": "88",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 120, de 3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 120,
+      "acervo": [
+        "resolucoes/2022/resol120.md"
+      ]
+    },
+    {
+      "linha": "89",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 121, de 3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 121,
+      "acervo": [
+        "resolucoes/2022/resol121.md"
+      ]
+    },
+    {
+      "linha": "90",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 122, de 3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 122,
+      "acervo": [
+        "resolucoes/2022/resol122.md"
+      ]
+    },
+    {
+      "linha": "91",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 123, de 3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 123,
+      "acervo": [
+        "resolucoes/2022/resol123.md"
+      ]
+    },
+    {
+      "linha": "92",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 125, de  3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 125,
+      "acervo": [
+        "resolucoes/2022/resol125.md"
+      ]
+    },
+    {
+      "linha": "93",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 126, de  3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 126,
+      "acervo": [
+        "resolucoes/2022/resol126.md"
+      ]
+    },
+    {
+      "linha": "94",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 127, de  3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 127,
+      "acervo": [
+        "resolucoes/2022/resol127.md"
+      ]
+    },
+    {
+      "linha": "95",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 128, de  3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 128,
+      "acervo": [
+        "resolucoes/2022/resol128.md"
+      ]
+    },
+    {
+      "linha": "96",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 129, de  3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 129,
+      "acervo": [
+        "resolucoes/2022/resol129.md"
+      ]
+    },
+    {
+      "linha": "97",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 130, de  3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 130,
+      "acervo": [
+        "resolucoes/2022/resol130.md"
+      ]
+    },
+    {
+      "linha": "98",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 131, de  3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 131,
+      "acervo": [
+        "resolucoes/2022/resol131.md"
+      ]
+    },
+    {
+      "linha": "99",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 132, de  3 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 132,
+      "acervo": [
+        "resolucoes/2022/resol132.md"
+      ]
+    },
+    {
+      "linha": "100",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 136, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 136,
+      "acervo": [
+        "resolucoes/2022/resol136.md"
+      ]
+    },
+    {
+      "linha": "101",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 139, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 139,
+      "acervo": [
+        "resolucoes/2022/resol139.md"
+      ]
+    },
+    {
+      "linha": "102",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 140, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 140,
+      "acervo": [
+        "resolucoes/2022/resol140.md"
+      ]
+    },
+    {
+      "linha": "103",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 141, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 141,
+      "acervo": [
+        "resolucoes/2022/resol141.md"
+      ]
+    },
+    {
+      "linha": "104",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 142, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 142,
+      "acervo": [
+        "resolucoes/2022/resol142.md"
+      ]
+    },
+    {
+      "linha": "105",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 143, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 143,
+      "acervo": [
+        "resolucoes/2022/resol143.md"
+      ]
+    },
+    {
+      "linha": "106",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 144, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 144,
+      "acervo": [
+        "resolucoes/2022/resol144.md"
+      ]
+    },
+    {
+      "linha": "107",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 145, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 145,
+      "acervo": [
+        "resolucoes/2022/resol145.md"
+      ]
+    },
+    {
+      "linha": "108",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 146, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 146,
+      "acervo": [
+        "resolucoes/2022/resol146.md"
+      ]
+    },
+    {
+      "linha": "109",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 147, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 147,
+      "acervo": [
+        "resolucoes/2022/resol147.md"
+      ]
+    },
+    {
+      "linha": "110",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 148, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 148,
+      "acervo": [
+        "resolucoes/2022/resol148.md"
+      ]
+    },
+    {
+      "linha": "111",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 149, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 149,
+      "acervo": [
+        "resolucoes/2022/resol149.md"
+      ]
+    },
+    {
+      "linha": "112",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 150, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 150,
+      "acervo": [
+        "resolucoes/2022/resol150.md"
+      ]
+    },
+    {
+      "linha": "113",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 151, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 151,
+      "acervo": [
+        "resolucoes/2022/resol151.md"
+      ]
+    },
+    {
+      "linha": "114",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 153, de 15 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 153,
+      "acervo": [
+        "resolucoes/2022/resol153.md"
+      ]
+    },
+    {
+      "linha": "115",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 155, de 23 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 155,
+      "acervo": [
+        "resolucoes/2022/resol155.md"
+      ]
+    },
+    {
+      "linha": "116",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 156, de 23 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 156,
+      "acervo": [
+        "notas-explicativas/2022/nota_resol156.md",
+        "resolucoes/2022/resol156.md"
+      ]
+    },
+    {
+      "linha": "117",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 157, de 23 de junho de 2022",
+      "especie": "resolucao",
+      "numero": 157,
+      "acervo": [
+        "resolucoes/2022/resol157.md"
+      ]
+    },
+    {
+      "linha": "118",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 176, de 23 de dezembro de 2022",
+      "especie": "resolucao",
+      "numero": 176,
+      "acervo": [
+        "resolucoes/2022/resol176.md"
+      ]
+    },
+    {
+      "linha": "119",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 188, de 9 de outubro de 2023",
+      "especie": "resolucao",
+      "numero": 188,
+      "acervo": [
+        "resolucoes/2023/resol188.md"
+      ]
+    },
+    {
+      "linha": "120",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 189, de 9 de outubro de 2023",
+      "especie": "resolucao",
+      "numero": 189,
+      "acervo": [
+        "resolucoes/2023/resol189.md"
+      ]
+    },
+    {
+      "linha": "121",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 190, de  9 de outubro de 2023",
+      "especie": "resolucao",
+      "numero": 190,
+      "acervo": [
+        "resolucoes/2023/resol190.md"
+      ]
+    },
+    {
+      "linha": "122",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 191, de  9 de outubro de 2023",
+      "especie": "resolucao",
+      "numero": 191,
+      "acervo": [
+        "resolucoes/2023/resol191.md"
+      ]
+    },
+    {
+      "linha": "123",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 193, de 20 de outubro de 2023",
+      "especie": "resolucao",
+      "numero": 193,
+      "acervo": [
+        "resolucoes/2023/resol193.md"
+      ]
+    },
+    {
+      "linha": "124",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 197, de 26 de dezembro de 2023",
+      "especie": "resolucao",
+      "numero": 197,
+      "acervo": [
+        "resolucoes/2023/resol197.md"
+      ]
+    },
+    {
+      "linha": "125",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 199, de 9 de fevereiro de 2024",
+      "especie": "resolucao",
+      "numero": 199,
+      "acervo": [
+        "resolucoes/2024/resol199.md"
+      ]
+    },
+    {
+      "linha": "126",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 205, de 5 de junho de 2024",
+      "especie": "resolucao",
+      "numero": 205,
+      "acervo": [
+        "resolucoes/2024/resol205.md"
+      ]
+    },
+    {
+      "linha": "127",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 211, de 23 de setembro de 2024",
+      "especie": "resolucao",
+      "numero": 211,
+      "acervo": [
+        "resolucoes/2024/resol211.md"
+      ]
+    },
+    {
+      "linha": "128",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 212, de 23 de setembro de 2024",
+      "especie": "resolucao",
+      "numero": 212,
+      "acervo": [
+        "resolucoes/2024/resol212.md"
+      ]
+    },
+    {
+      "linha": "129",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 213, de 23 de setembro de 2024",
+      "especie": "resolucao",
+      "numero": 213,
+      "acervo": [
+        "resolucoes/2024/resol213.md"
+      ]
+    },
+    {
+      "linha": "130",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 217, de 29 de outubro de 2024",
+      "especie": "resolucao",
+      "numero": 217,
+      "acervo": [
+        "resolucoes/2024/resol217.md"
+      ]
+    },
+    {
+      "linha": "131",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 218, de 29 de outubro de 2024",
+      "especie": "resolucao",
+      "numero": 218,
+      "acervo": [
+        "resolucoes/2024/resol218.md"
+      ]
+    },
+    {
+      "linha": "132",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 223, de 16 dezembro de 2024",
+      "especie": "resolucao",
+      "numero": 223,
+      "acervo": [
+        "resolucoes/2024/resol223.md"
+      ]
+    },
+    {
+      "linha": "133",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 237, de 23 de dezembro de 2025",
+      "especie": "resolucao",
+      "numero": 237,
+      "acervo": [
+        "resolucoes/2025/resol237.md"
+      ]
+    },
+    {
+      "linha": "134",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 238, de 23 de dezembro de 2025",
+      "especie": "resolucao",
+      "numero": 238,
+      "acervo": [
+        "resolucoes/2025/resol238.md"
+      ]
+    },
+    {
+      "linha": "135",
+      "grupo": "Normas contábeis",
+      "norma": "Resolução CVM 242, de 13 de abril de 2026",
+      "especie": "resolucao",
+      "numero": 242,
+      "acervo": [
+        "resolucoes/2026/resol242.md"
+      ]
+    },
+    {
+      "linha": "136",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 6, de 14 de setembro de 2020",
+      "especie": "resolucao",
+      "numero": 6,
+      "acervo": [
+        "resolucoes/2020/resol006.md"
+      ]
+    },
+    {
+      "linha": "137",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 8, de 14 de outubro de 2020",
+      "especie": "resolucao",
+      "numero": 8,
+      "acervo": [
+        "resolucoes/2020/resol008.md"
+      ]
+    },
+    {
+      "linha": "138",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 27, de 8 de abril de 2021",
+      "especie": "resolucao",
+      "numero": 27,
+      "acervo": [
+        "resolucoes/2021/resol027.md"
+      ]
+    },
+    {
+      "linha": "139",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 84, de 31 de março de 2022",
+      "especie": "resolucao",
+      "numero": 84,
+      "acervo": [
+        "resolucoes/2022/resol084.md"
+      ]
+    },
+    {
+      "linha": "140",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 86, de 31 de março de 2022",
+      "especie": "resolucao",
+      "numero": 86,
+      "acervo": [
+        "resolucoes/2022/resol086.md"
+      ]
+    },
+    {
+      "linha": "141",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 88, de 27 de abril de 2022",
+      "especie": "resolucao",
+      "numero": 88,
+      "acervo": [
+        "resolucoes/2022/resol088.md"
+      ]
+    },
+    {
+      "linha": "142",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 160, de 13 de julho de 2022",
+      "especie": "resolucao",
+      "numero": 160,
+      "acervo": [
+        "resolucoes/2022/resol160.md"
+      ]
+    },
+    {
+      "linha": "143",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 161, de 13 de julho de 2022",
+      "especie": "resolucao",
+      "numero": 161,
+      "acervo": [
+        "resolucoes/2022/resol161.md"
+      ]
+    },
+    {
+      "linha": "144",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 163, de 13 de julho de 2022",
+      "especie": "resolucao",
+      "numero": 163,
+      "acervo": [
+        "resolucoes/2022/resol163.md"
+      ]
+    },
+    {
+      "linha": "145",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 215, de 29 de outubro de 2024",
+      "especie": "resolucao",
+      "numero": 215,
+      "acervo": [
+        "resolucoes/2024/resol215.md"
+      ]
+    },
+    {
+      "linha": "146",
+      "grupo": "Ofertas públicas ",
+      "norma": "Resolução CVM 232, de 3 de julho de 2025",
+      "especie": "resolucao",
+      "numero": 232,
+      "acervo": [
+        "resolucoes/2025/resol232.md"
+      ]
+    },
+    {
+      "linha": "147",
+      "grupo": "Ouvidoria",
+      "norma": "Resolução CVM 43, de 17 de agosto de 2021",
+      "especie": "resolucao",
+      "numero": 43,
+      "acervo": [
+        "resolucoes/2021/resol043.md"
+      ]
+    },
+    {
+      "linha": "148",
+      "grupo": "Portabilidade",
+      "norma": "Resolução CVM 210, 26 de agosto de 2024",
+      "especie": "resolucao",
+      "numero": 210,
+      "acervo": [
+        "resolucoes/2024/resol210.md"
+      ]
+    },
+    {
+      "linha": "149",
+      "grupo": "Regimento interno",
+      "norma": "Resolução CVM 24, de 5 de março de 2021",
+      "especie": "resolucao",
+      "numero": 24,
+      "acervo": [
+        "resolucoes/2021/resol024.md"
+      ]
+    },
+    {
+      "linha": "150",
+      "grupo": "Ritos processuais",
+      "norma": "Resolução CVM 45, de 31 de agosto de 2021",
+      "especie": "resolucao",
+      "numero": 45,
+      "acervo": [
+        "resolucoes/2021/resol045.md"
+      ]
+    },
+    {
+      "linha": "151",
+      "grupo": "Ritos processuais",
+      "norma": "Resolução CVM 46, de 31 de agosto de 2021",
+      "especie": "resolucao",
+      "numero": 46,
+      "acervo": [
+        "resolucoes/2021/resol046.md"
+      ]
+    },
+    {
+      "linha": "152",
+      "grupo": "Ritos processuais",
+      "norma": "Resolução CVM 47, de 31 de agosto de 2021",
+      "especie": "resolucao",
+      "numero": 47,
+      "acervo": [
+        "resolucoes/2021/resol047.md"
+      ]
+    },
+    {
+      "linha": "153",
+      "grupo": "Ritos processuais",
+      "norma": "Resolução CVM 48, de 31 de agosto de 2021",
+      "especie": "resolucao",
+      "numero": 48,
+      "acervo": [
+        "resolucoes/2021/resol048.md"
+      ]
+    },
+    {
+      "linha": "154",
+      "grupo": "Ritos processuais",
+      "norma": "Resolução CVM 67, de 10 de março de 2022",
+      "especie": "resolucao",
+      "numero": 67,
+      "acervo": [
+        "resolucoes/2022/resol067.md"
+      ]
+    },
+    {
+      "linha": "155",
+      "grupo": "Sandbox regulatório",
+      "norma": "Resolução CVM 29, de 11 de maio de 2021",
+      "especie": "resolucao",
+      "numero": 29,
+      "acervo": [
+        "resolucoes/2021/resol029.md"
+      ]
+    },
+    {
+      "linha": "156",
+      "grupo": "Sistema integrado de gestão de riscos da CVM",
+      "norma": "Resolução CVM 53, de 15 de outubro de 2021",
+      "especie": "resolucao",
+      "numero": 53,
+      "acervo": [
+        "resolucoes/2021/resol053.md"
+      ]
+    },
+    {
+      "linha": "157",
+      "grupo": "Sistemas de gestão institucional da CVM",
+      "norma": "Resolução CVM 52, de 31 de agosto de 2021",
+      "especie": "resolucao",
+      "numero": 52,
+      "acervo": [
+        "resolucoes/2021/resol052.md"
+      ]
+    },
+    {
+      "linha": "158",
+      "grupo": "Sociedades beneficiárias de recursos oriundos de incentivos fiscais (cias. incentivadas)",
+      "norma": "Resolução CVM 10, de 3 de novembro de 2020",
+      "especie": "resolucao",
+      "numero": 10,
+      "acervo": [
+        "resolucoes/2020/resol010.md"
+      ]
+    },
+    {
+      "linha": "159",
+      "grupo": "Suitability",
+      "norma": "Resolução CVM 30, de 11 de maio de 2021",
+      "especie": "resolucao",
+      "numero": 30,
+      "acervo": [
+        "resolucoes/2021/resol030.md"
+      ]
+    },
+    {
+      "linha": "160",
+      "grupo": "Taxas, débitos e restituições",
+      "norma": "Resolução CVM 54, de 20 de outubro de 2021",
+      "especie": "resolucao",
+      "numero": 54,
+      "acervo": [
+        "resolucoes/2021/resol054.md"
+      ]
+    },
+    {
+      "linha": "161",
+      "grupo": "Taxas, débitos e restituições",
+      "norma": "Resolução CVM 55, de 20 de outubro de 2021",
+      "especie": "resolucao",
+      "numero": 55,
+      "acervo": [
+        "resolucoes/2021/resol055.md"
+      ]
+    },
+    {
+      "linha": "162",
+      "grupo": "Taxas, débitos e restituições",
+      "norma": "Resolução CVM 56, de 20 de outubro de 2021",
+      "especie": "resolucao",
+      "numero": 56,
+      "acervo": [
+        "resolucoes/2021/resol056.md"
+      ]
+    },
+    {
+      "linha": "163",
+      "grupo": "Taxas, débitos e restituições",
+      "norma": "Resolução CVM 57, de 20 de outubro de 2021",
+      "especie": "resolucao",
+      "numero": 57,
+      "acervo": [
+        "resolucoes/2021/resol057.md"
+      ]
+    }
+  ],
+  "outros_rotulos": []
+}
