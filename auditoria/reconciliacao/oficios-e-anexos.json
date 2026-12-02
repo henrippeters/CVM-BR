@@ -1,0 +1,74 @@
+[
+  {
+    "titulo": "Ofício-Circular CVM/SIN/SNC 01/15",
+    "arquivo": "acervo/oficios-circulares/2015/oc-sin-snc-0115.md",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0115.html",
+    "documento": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0115.pdf",
+    "sha256": "a758a43b96fee1b25b32ca81c56e04ae8603aada6f7191dc2241e93ca8661cfa",
+    "documento_auxiliar": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0115-1.pdf"
+  },
+  {
+    "titulo": "Ofício Circular CVM/SIN 01/23",
+    "arquivo": "acervo/oficios-circulares/2023/oc-sin-0123.md",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0123.html",
+    "documento": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0123.pdf",
+    "sha256": "6bf78c1508eea25274e60cfe648fc833f4ec43407a0b181b4e25ea822dd72981",
+    "documento_auxiliar": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/Documentacao_Tecnica_Plataforma_Supevisao_v11.pdf"
+  },
+  {
+    "titulo": "Ofício-Circular CVM/SIN 02/14",
+    "arquivo": "acervo/oficios-circulares/2014/oc-sin-0214.md",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0214.html",
+    "documento": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0214.pdf",
+    "sha256": "f6c2b08f4d72089a9bcab19a7ad6a25794db0cc96f72c48593fba6db5bf61a45",
+    "documento_auxiliar": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/Manual_do_Usuario.pdf"
+  },
+  {
+    "titulo": "Ofício Circular CVM/SIN 05/23",
+    "arquivo": "acervo/oficios-circulares/2023/oc-sin-0523.md",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0523.html",
+    "documento": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0523.pdf",
+    "sha256": "fc75113c681804b310670bca32e42651bcb284ddee1ff6d13a94cc1da7b61730",
+    "documento_auxiliar": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/cvmweb-manual-de-uso-master-delegado.pdf"
+  },
+  {
+    "titulo": "Ofício-Circular nº 3/2024/CVM/SMI",
+    "arquivo": "acervo/oficios-circulares/2024/oc-smi-0324.md",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi/oc-smi-0324.html",
+    "documento": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/oc-smi-0324.pdf",
+    "sha256": "bb146658d788ae5228d6b2fabf2d85bb66f0abefbeb178048424abdc47b67441",
+    "documento_auxiliar": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/oc-smi-0324-anexo.pdf"
+  },
+  {
+    "titulo": "Ofício Circular CVM/SRE 01/24",
+    "arquivo": "acervo/oficios-circulares/2024/oc-sre-0124.md",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0124.html",
+    "documento": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0124.pdf",
+    "sha256": "51b58f732d5801c45712173c3286e4b044a82e06ebeab4af374511748aabb2f7",
+    "documento_auxiliar": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0124-anexo.pdf"
+  },
+  {
+    "titulo": "Ofício Circular CVM/SRE 03/22",
+    "arquivo": "acervo/oficios-circulares/2022/oc-sre-0322.md",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0322.html",
+    "documento": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0322.pdf",
+    "sha256": "89195cda47cfa5bedcd6664d3d66232068c31ca8d8ce9f3977ffe27cfbbfe898",
+    "documento_auxiliar": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0322-anexo.pdf"
+  },
+  {
+    "titulo": "Ofício Circular CVM/SRE 05/24",
+    "arquivo": "acervo/oficios-circulares/2024/oc-sre-0524.md",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0524.html",
+    "documento": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0524.pdf",
+    "sha256": "84246e3590d70c387a1a77a3d28cc8671c60bba2faa964980de79c1c9877302b",
+    "documento_auxiliar": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0524-anexo.pdf"
+  },
+  {
+    "titulo": "Ofício Circular CVM/SRE 09/23",
+    "arquivo": "acervo/oficios-circulares/2023/oc-sre-0923.md",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0923.html",
+    "documento": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0923.pdf",
+    "sha256": "fe325b94bee5ef84cd99581062526c4667f900c9af8eb916b12692ef75fc93ec",
+    "documento_auxiliar": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0923-anexo.pdf"
+  }
+]
