@@ -9,14 +9,17 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0210.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0210.pdf"
-sha256_arquivo: 18f28c6235bbcec542d84125d27c0897b950970de0bcbada23a9d353afd401e7
+sha256_arquivo: "18f28c6235bbcec542d84125d27c0897b950970de0bcbada23a9d353afd401e7"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SIN/N° 02/10"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SIN 02/10
 
 OFÍCIO­CIRCULAR/CVM/SIN/ Nº 02/2010
 
-Assunto: Procedimentos recomendáveis quando da aquisição de Cédulas de Crédito Bancário CCBs.
+Assunto: Procedimentos recomendáveis quando da aquisição de Cédulas de Crédito Bancário ­
+CCBs.
 Prezados Senhores,
 O presente Ofício­Circular tem como objetivo orientar os administradores de fundos de
 investimento regulados pela Instrução CVM nº 409/04 quanto aos procedimentos mínimos

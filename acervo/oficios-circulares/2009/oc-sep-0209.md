@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0209.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0209.pdf"
-sha256_arquivo: 8a5b58bf333f3d7d570293efbe82b78fd1c0b3c83a03022c4df266adc44d1a5c
+sha256_arquivo: "8a5b58bf333f3d7d570293efbe82b78fd1c0b3c83a03022c4df266adc44d1a5c"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SEP/N° 02/09"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SEP 02/09
 
@@ -144,7 +146,8 @@ padrão contábil brasileiro" (vide OFÍCIO­CIRCULAR/CVM/SEP/N°004/2007).
 
 As companhias abertas que optarem por divulgar suas Demonstrações Financeiras
 Consolidadas Intermediárias ou de Encerramento de Exercício em IFRS, devem
-encaminhar essas informações, via Sistema IPE, na categoria "Dados EconômicoFinanceiros", tipo "Demonstrações Financeiras em Padrões Internacionais",
+encaminhar essas informações, via Sistema IPE, na categoria "Dados Econômico­
+Financeiros", tipo "Demonstrações Financeiras em Padrões Internacionais",
 espécie "Demonstrações Financeiras em IFRS".
 Nesse caso, além do envio dessas informações pelo Sistema IPE, a companhia
 deve encaminhar os respectivos formulários ITR e DFP em IFRS, através da nova
@@ -231,7 +234,8 @@ a forma adequada de atualização do formulário, cuja formatação, atualmente,
 aceita o desequilíbrio entre o número de conselheiros titulares e suplentes, por
 força do artigo 161, parágrafo 1º, da Lei nº 6.404/76.
 Nesse caso, orienta­se que a companhia reapresente o IAN, repetindo os dados
-do titular nos campos destinados ao suplente, e incluindo no Quadro 14.02 "Outras Informações Consideradas Importantes para um Melhor Entendimento da
+do titular nos campos destinados ao suplente, e incluindo no Quadro 14.02 ­
+"Outras Informações Consideradas Importantes para um Melhor Entendimento da
 Companhia", observações quanto aos eventos que alteraram a situação da
 composição do Conselho Fiscal.
 Quando o equilíbrio vier a ser restabelecido, a companhia deverá voltar a
@@ -1258,7 +1262,8 @@ Inadimplentes (CADIN) e em Dívida Ativa.
 A Comissão de Valores Mobiliários, nos termos da Deliberação CVM nº 178/95,
 divulga semestralmente aos participantes do mercado a relação das companhias
 abertas que se encontram com o registro de companhia – de que trata o artigo 21
-da Lei nº 6.385/76, conforme estabelecido na Instrução CVM nº 202/93 desatualizado há mais de 6 (seis) meses.
+da Lei nº 6.385/76, conforme estabelecido na Instrução CVM nº 202/93 ­
+desatualizado há mais de 6 (seis) meses.
 Cabe ressaltar que a lista divulgada se refere a uma determinada data, pelo que
 não há que se falar em atualização ou correção da lista, a não ser no caso de
 inclusão indevida.
@@ -2083,7 +2088,8 @@ genérica e as consultas em tese, orientando­se no sentido de que sejam apresen
 todos os elementos e argumentos julgados importantes para a manifestação conclusiva
 da CVM.
 Consultas em matéria contábil devem ser acompanhadas de manifestação do auditor
-independente sobre o assunto, de acordo com o disposto no item 28.1 do OFÍCIOCIRCULAR/CVM/SNC/SEP/nº001/07.
+independente sobre o assunto, de acordo com o disposto no item 28.1 do OFÍCIO­
+CIRCULAR/CVM/SNC/SEP/nº001/07.
 Por fim, cabe destacar que a apresentação de consulta por parte da companhia não a
 exime do cumprimento, nos devidos prazos, das obrigações legais e regulamentares,
 ainda que objeto da consulta formulada.

@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0209.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0209.pdf"
-sha256_arquivo: 84c386f68b37c2930ab236a0f3486fd256a2dfac83748b743c759361722fe732
+sha256_arquivo: "84c386f68b37c2930ab236a0f3486fd256a2dfac83748b743c759361722fe732"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SIN/N° 02/09"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SIN 02/09
 
@@ -39,7 +41,8 @@ acerca de determinados aspectos da regulamentação aqui apresentados, não repr
 necessariamente, a interpretação final da Comissão de Valores Mobiliários sobre o tema.
 Assim, expomos a seguir entendimentos manifestados por esta Superintendência em decorrência
 de consultas e reclamações efetuadas por participantes do mercado.
-Ressaltamos que o presente ofício foi elaborado tomando como base o OfícioCircular/CVM/SIN/Nº 003 de 2008. As alterações e adições promovidas estão em caracteres
+Ressaltamos que o presente ofício foi elaborado tomando como base o Ofício­
+Circular/CVM/SIN/Nº 003 de 2008. As alterações e adições promovidas estão em caracteres
 azuis e em negrito.
 1. Instrução CVM nº 409/04 – Fundos de Investimento
 1.1 Ações de Companhias Fechadas em Carteira – Art. 2º, VII e Art. 64, VI
@@ -183,7 +186,8 @@ em um horário que não permitirá mais a realização de diversas movimentaçõ
 os seus recursos.
 1.9 Limites Distintos de Aplicação, Movimentação e Permanência– Art. 40
 Não há irregularidade na adoção de limites distintos de aplicação inicial mínima em um
-mesmo fundo de investimento, que variem de acordo com diferentes parcelas do públicoalvo a que se destina. Como exemplo, citamos o uso de limites de aplicação inicial
+mesmo fundo de investimento, que variem de acordo com diferentes parcelas do público­
+alvo a que se destina. Como exemplo, citamos o uso de limites de aplicação inicial
 menores para investidores que já possuam outros investimentos no mesmo
 administrador.
 Nesse sentido, como é dada publicidade às regras de aplicação mínima do fundo no
@@ -421,7 +425,8 @@ ao objetivo de investimento, perfil de risco e capacidade financeira para tolera
 investidor (regra de suitability).
 Assim, a averiguação do requisito de aplicação mínima deve ocorrer quando do ingresso
 do investidor no fundo. Por essa razão, não há na legislação exigência de manutenção,
-pelo investidor, de qualquer valor mínimo no fundo, ou ainda, de valores mínimos prédeterminados para aplicações adicionais. Não obstante, regras estabelecendo valores
+pelo investidor, de qualquer valor mínimo no fundo, ou ainda, de valores mínimos pré­
+determinados para aplicações adicionais. Não obstante, regras estabelecendo valores
 mínimos para manutenção de recursos aplicados em cotas podem ser estabelecidas em
 regulamento.
 Todavia, situações de resgates parciais em curto espaço de tempo após a aplicação
@@ -487,7 +492,8 @@ opção "Informe Cadastral", tipo de informe "Eventual", função "Enviar Docume
 A atualização deve ser providenciada em até 15 dias da ocorrência da alteração cadastral,
 nos termos previstos pelo Artigo 12, Parágrafo único.
 Alertamos, porém, para procedimento distinto que deve ser adotado quando a atualização
-se referir à mudança de denominação ou do responsável da administradora de carteiras Pessoa Jurídica.
+se referir à mudança de denominação ou do responsável da administradora de carteiras ­
+Pessoa Jurídica.
 No primeiro caso, a atualização deve ser informada à CVM através de correspondência
 firmada pelo Diretor Responsável, acompanhada de cópia do instrumento societário
 comprobatório da mudança de denominação da pessoa jurídica e, ainda, quando se tratar
@@ -614,7 +620,8 @@ que revele aptidão para a análise de investimentos perfazer prazo mínimo de 3
 exigência fica dispensada para os credenciados como analistas de valores mobiliários,
 que deverão apenas fazer prova desta condição, na forma prevista na regulamentação
 vigente sobre a atividade de analista);
-(v) formulário cadastral que conte com seu nome completo, CPF, endereço, telefone, facsímile e e­mail;
+(v) formulário cadastral que conte com seu nome completo, CPF, endereço, telefone, fac­
+símile e e­mail;
 (vi) declaração assinada pelo requerente, informando:
 (a) se está inabilitado para o exercício de cargo em instituições financeiras e demais
 entidades autorizadas a funcionar pela CVM ou BACEN, sociedades seguradoras,

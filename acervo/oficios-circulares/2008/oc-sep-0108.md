@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0108.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0108.pdf"
-sha256_arquivo: 6f84861001901dd94acc50c614bb6fa02d2c594a20092589dacdf1e8e0c5166a
+sha256_arquivo: "6f84861001901dd94acc50c614bb6fa02d2c594a20092589dacdf1e8e0c5166a"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SEP/N° 01/08"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SEP 01/08
 
@@ -177,7 +179,8 @@ devem
 encaminhar
 essas
 informações
-exclusivamente via Sistema IPE, na categoria "Dados EconômicoFinanceiros",
+exclusivamente via Sistema IPE, na categoria "Dados Econômico­
+Financeiros",
 tipo
 "Demonstrações
 Financeiras
@@ -257,7 +260,8 @@ Instrução CVM nº 202/93), de modo que a apresentação do formulário
 DFP não elide a obrigação de apresentação das DF’s completas, conforme
 explicitado no item 2 a seguir.
 As companhias abertas que optarem por divulgar suas Demonstrações
-Financeiras Consolidadas de encerramento de exercicio em IFRS, database
+Financeiras Consolidadas de encerramento de exercicio em IFRS, data­
+base
 31.12.07
 em
 diante,
@@ -618,7 +622,8 @@ valores mobiliários de emissão da companhia sejam admitidos à
 negociação, via Sistema IPE, por ocasião da publicação do primeiro
 anúncio de convocação da assembléia geral.
 Os documentos deverão conter as informações necessárias à
-compreensão das matérias a serem discutidas na assembléia. Ressaltase que a proposta da administração, por exemplo, não deve se restringir
+compreensão das matérias a serem discutidas na assembléia. Ressalta­
+se que a proposta da administração, por exemplo, não deve se restringir
 à enumeração dos itens a serem submetidos à deliberação assemblear,
 uma vez que tal procedimento a tornaria uma mera repetição de
 informações já contidas no Edital de Convocação.
@@ -900,7 +905,8 @@ detidas pelos administradores e pessoas ligadas e o outro, a posição
 consolidada de cada grupamento (diretoria, conselho de administração,
 conselho fiscal e órgãos técnicos ou consultivos), sendo que somente as
 posições consolidadas ficarão disponíveis no Sistema IPE.
-Com o objetivo de se ter uma informação completa e confiável, solicitase que as Companhias enviem voluntariamente os formulários, mesmo
+Com o objetivo de se ter uma informação completa e confiável, solicita­
+se que as Companhias enviem voluntariamente os formulários, mesmo
 
 nos meses em que não tenham sido verificadas movimentações ou
 alterações nas posições dos administradores e pessoas ligadas.
@@ -1837,7 +1843,8 @@ genérica e as consultas em tese, orientando­se no sentido de que sejam
 apresentados todos os elementos e argumentos julgados importantes para a
 manifestação conclusiva da CVM.
 Consultas em matéria contábil devem ser acompanhadas de manifestação do auditor
-independente sobre o assunto, de acordo com o disposto no item 28.1 do OFÍCIOCIRCULAR/CVM/SNC/SEP/nº001/07.
+independente sobre o assunto, de acordo com o disposto no item 28.1 do OFÍCIO­
+CIRCULAR/CVM/SNC/SEP/nº001/07.
 Por fim, cabe destacar que a apresentação de consulta por parte da companhia não a
 exime do cumprimento, nos devidos prazos, das obrigações legais e regulamentares,
 ainda que objeto da consulta formulada.
@@ -1965,7 +1972,8 @@ companhias deixou de ser feita de forma automática por meio de importação dos
 dados inseridos nos formulários DFP, IAN e ITR.
 
 Passaram a ser objeto de atualização cadastral por esse sistema: denominação
-social e comercial, data da constituição da companhia, endereço, telefone, fax, email, instituição de negociação dos valores mobiliários, setor de atividade, mercado
+social e comercial, data da constituição da companhia, endereço, telefone, fax, e­
+mail, instituição de negociação dos valores mobiliários, setor de atividade, mercado
 de negociação, situação da companhia e informações do atual auditor independente.
 Cabe lembrar que quaisquer dessas alterações devem ser feitas pela companhia e,
 dependendo do caso, posteriormente ao encaminhamento pelo Sistema IPE do ato de

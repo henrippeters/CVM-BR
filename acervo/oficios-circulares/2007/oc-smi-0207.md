@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi/oc-smi-0207.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/oc-smi-0207.pdf"
-sha256_arquivo: 2bbb0a990df3cac2c67751681b45826e779b7dbb949b7c045eb32cd7454f28fa
+sha256_arquivo: "2bbb0a990df3cac2c67751681b45826e779b7dbb949b7c045eb32cd7454f28fa"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SMI/N° 02/07"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SMI 02/07
 
@@ -27,7 +29,8 @@ a utilização da versão 3.0 do arquivo XML do documento "Demonstrativo de Comp
 Diversificação das Aplicações ­ CDA" passará a ser OBRIGATÓRIA a partir da competência
 setembro/2007 (prazo final de entrega 10/10/2007).
 2. Entretanto, opcionalmente o CDA de Junho/2007 (prazo final de entrega 10/07/2007) já poderá
-ser entregue de acordo com o novo padrão, conforme já informado no OFÍCIOCIRCULAR/CVM/SMI/Nº 01/2007.
+ser entregue de acordo com o novo padrão, conforme já informado no OFÍCIO­
+CIRCULAR/CVM/SMI/Nº 01/2007.
 3. Também o novo padrão do documento "Perfil Mensal" terá seu prazo de utilização obrigatória
 prorrogado para a competência de Julho/2007 (prazo final de entrega 10/08/2007).
 4. Finalmente, o prazo estabelecido para o novo "Extrato de Informações sobre o Fundo" passa a
@@ -40,7 +43,8 @@ prazo
 inicialmente
 divulgado
 no
-OFÍCIOCIRCULAR/CVM/SMI/Nº 01/2007.
+OFÍCIO­
+CIRCULAR/CVM/SMI/Nº 01/2007.
 Atenciosamente,
 Original assinado por
 WALDIR DE JESUS NOBRE

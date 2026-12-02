@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0308.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0308.pdf"
-sha256_arquivo: e863ab1c609b95865c1096bb5f68f8ea52819936b9a3205f26e28c7e3feab1f6
+sha256_arquivo: "e863ab1c609b95865c1096bb5f68f8ea52819936b9a3205f26e28c7e3feab1f6"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SIN/N° 03/08"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SIN 03/08
 
@@ -319,7 +321,8 @@ investidores qualificados, não poderão manter seus cotistas que, no momento da
 alteração, não atendam aos requisitos de qualificação da Instrução.
 
 Ainda nos termos daquele comunicado, relembramos que o permissivo transitório
-contido no dispositivo apenas se estende a cotistas que sejam fundos de varejo (nãodestinados exclusivamente a investidores qualificados) se, alternativamente, esses
+contido no dispositivo apenas se estende a cotistas que sejam fundos de varejo (não­
+destinados exclusivamente a investidores qualificados) se, alternativamente, esses
 fundos (a) forem transformados em fundos para investidores qualificados, caso em
 que seus antigos cotistas, mesmo não sendo investidores qualificados, poderão neles
 permanecer; ou (b) não admitirem novos cotistas, o que, em termos práticos,

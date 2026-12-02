@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0108.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0108.pdf"
-sha256_arquivo: fb9dc95862433f860a090c94aeaf9825063c65544b139d09ba0cf4229abcd304
+sha256_arquivo: "fb9dc95862433f860a090c94aeaf9825063c65544b139d09ba0cf4229abcd304"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SIN/N° 01/08"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SIN 01/08
 
@@ -24,7 +26,8 @@ Assunto: Adaptação de regulamentos de fundos que estabeleçam a cobrança de
 taxa de performance em função da alteração implementada pela Instrução CVM
 nº 465.
 Prezado Senhor,
-O art. 3º da Instrução CVM nº 465/08, que alterou o Plano Contábil dos Fundos de Investimento COFI, aprovado pela Instrução CVM nº 438/06, estabeleceu que a avaliação dos ativos de renda
+O art. 3º da Instrução CVM nº 465/08, que alterou o Plano Contábil dos Fundos de Investimento ­
+COFI, aprovado pela Instrução CVM nº 438/06, estabeleceu que a avaliação dos ativos de renda
 variável deve ser feita utilizando­se a última cotação diária de fechamento do mercado em que o
 ativo apresentar maior liquidez, desde que tenha sido negociado pelo menos uma vez nos
 últimos 90 dias, substituindo o cálculo que utiliza o valor médio das cotações.

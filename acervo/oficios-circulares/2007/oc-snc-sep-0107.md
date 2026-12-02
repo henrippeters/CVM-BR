@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0107.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0107.pdf"
-sha256_arquivo: d81d484a1b7126d5734a7e96412525442ac989309bac04b452c90f53fe59da26
+sha256_arquivo: "d81d484a1b7126d5734a7e96412525442ac989309bac04b452c90f53fe59da26"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular/CVM/SNC/SEP/N° 01/07"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular CVM/SNC/SEP 01/07
 
@@ -561,7 +563,8 @@ provisionamentos, práticas não consistentes no reconhecimento de receitas e de
 a) Pontos a serem cobertos na "Discussão e Análise da Administração";
 b) sistemas de controle interno envolvidas na validação das informações contábeis;
 c) políticas contábeis para transações, como:
-i) Transações relevantes que não são obrigatoriamente incluídas nas demonstrações financeiras ("off balancesheet transactions") devem ser detalhadas nas notas explicativas;
+i) Transações relevantes que não são obrigatoriamente incluídas nas demonstrações financeiras ("off balance­
+sheet transactions") devem ser detalhadas nas notas explicativas;
 
 ii) estimativas de provisões, como as Fiscais, trabalhistas e Cíveis, para Reestruturação e para benefícios a
 empregados (planos de aposentadoria e pensões) e para garantias;
@@ -676,7 +679,8 @@ a temporalidade e a continuidade da divulgação.
 a relevância das informações prestadas
 
 Não é qualquer tipo de informação que beneficia o funcionamento do mercado. A divulgação deve ser necessária e
-suficiente para facilitar a decisão do investidor, sem confundi­lo com excesso de informações, ou seja, entendendose como relevante aquela que pode alterar a percepção do investidor e ser capaz de permitir a comparação do
+suficiente para facilitar a decisão do investidor, sem confundi­lo com excesso de informações, ou seja, entendendo­
+se como relevante aquela que pode alterar a percepção do investidor e ser capaz de permitir a comparação do
 desempenho de uma mesma empresa no tempo e dela com outras empresas. Como exemplo, podemos citar as
 seguintes situações que devem estar refletidas no conjunto das informações contábeis (o conjunto das
 demonstrações contábeis anuais e trimestrais) e não contábeis (o formulário IAN – informações anuais):
@@ -1460,7 +1464,8 @@ a inclusão do Lajida/Ebitda como um dos itens de composição do lucro líquido
 
 a inclusão do Lajida/Ebitda na nota explicativa sobre informações por segmento de negócio;
 
-a análise da variação do Lajida/Ebitda: Lajida/Ebitda inicial +/­ despesas operacionais, +/­ CPV caixa, +/volume vendido, +/­ preço médio= Lajida/Ebitda final;
+a análise da variação do Lajida/Ebitda: Lajida/Ebitda inicial +/­ despesas operacionais, +/­ CPV caixa, +/­
+volume vendido, +/­ preço médio= Lajida/Ebitda final;
 
 a denominçação: Ebitda, Ebitda ajustado, Ebitda gerencial, margem do Ebitda sobre receita líquida;­ a
 indicação da depreciação "baseada na produção" e "baseado no volume de vendas";
@@ -1901,7 +1906,8 @@ uma definição de caixa ou equivalente de caixa, conforme estabelecido no pronu
 no pronunciamento internacional IAS 7, ambos com o título de Statement of Cash Flow. A DOAR está, portanto,
 baseada nos conceitos de capital circulante líquido e no regime de competência, o que significa apresentar a
 disponibilidade dentro do chamado ciclo financeiro da empresa e na geração de recursos operacionais a partir do
-resultado elaborado segundo o regime de competência. A demonstração dos fluxos de caixa, por outro lado, baseiase no conceito de disponibilidade imediata, demonstrado segundo o regime de caixa.
+resultado elaborado segundo o regime de competência. A demonstração dos fluxos de caixa, por outro lado, baseia­
+se no conceito de disponibilidade imediata, demonstrado segundo o regime de caixa.
 4.2 A Demonstração dos Fluxos de Caixa segundo a norma internacional IAS 7
 A seguir estão resumidos e comentados os principais pontos da norma sobre a demonstração de fluxo de caixa no
 IAS 7:
@@ -3218,7 +3224,8 @@ nominal
 823
 1.410
 
-Por ocasião da preparação das demonstrações financeiras do exercício findo em 31 de dezembro do ano 1, observase que a previsão de realização do valor $102 não se concretizou. Em função dessa situação, e pela necessidade de
+Por ocasião da preparação das demonstrações financeiras do exercício findo em 31 de dezembro do ano 1, observa­
+se que a previsão de realização do valor $102 não se concretizou. Em função dessa situação, e pela necessidade de
 revisão periódica, a companhia refaz seus estudos técnicos de viabilidade e conclui que continua válida a mesma
 previsão de recuperação, ou então, conclui por um valor diferente, desta vez em novos prazos a partir do ano 2.
 Nessa circunstância, a companhia deverá baixar o valor de $102 e constituir novo ativo fiscal, desde que atendidas
@@ -4124,7 +4131,8 @@ seus ativos, e não mais apenas o de custo, o que tem vital diferença de interp
 as receitas de vendas serão comparadas com um novo nível de despesas, o que afeta o resultado e as
 conseqüentes destinações nos cálculos de dividendos e retenções do lucro. Portanto, as reavaliações devem ser
 realizadas periodicamente, com uma regularidade tal que o valor líquido contábil não apresente diferenças
-significativas em relação ao valor de mercado ou de reposição na data de cada balanço. Não é adequado reavaliarse apenas uma vez na história dos balanços da companhia, e somar­se custos de ativos novos aos valores de
+significativas em relação ao valor de mercado ou de reposição na data de cada balanço. Não é adequado reavaliar­
+se apenas uma vez na história dos balanços da companhia, e somar­se custos de ativos novos aos valores de
 reavaliação contabilizados no passado, pois assim o saldo do imobilizado deixa de ter qualquer representatividade
 como informação.
 Tendo em vista que a Deliberação CVM nº 183/95 entrou em vigor em 1º julho de 1995, relativamente às
@@ -4667,7 +4675,8 @@ primeiro ano, 25% para o segundo ano e 50% para o terceiro ano não estará aten
 aberta deverá utilizar, ao longo dos três anos, quota de amortização equivalente a 33,33% do ativo diferido
 cambial.
 Na fixação do prazo de amortização, a companhia deve considerar as datas de vencimento e as parcelas dos
-passivos cambiais que originaram o diferimento. A título de ilustração, uma companhia aberta que possua tãosomente passivo cambial de longo prazo vencendo em dois anos não poderá amortizar o ativo diferido cambial
+passivos cambiais que originaram o diferimento. A título de ilustração, uma companhia aberta que possua tão­
+somente passivo cambial de longo prazo vencendo em dois anos não poderá amortizar o ativo diferido cambial
 resultante em prazo superior a esse período.
 17.3 Mudança do Período de Amortização
 A Deliberação CVM nº 404/01, em seu item X, prevê a hipótese de mudança no período de amortização do ativo
@@ -4811,7 +4820,8 @@ produção de estoques de longa maturação, devem ser registrados em conta dest
 que evidenciem a sua natureza, e classificados no mesmo grupo do ativo que lhe deu
 origem (grifamos)".
 A leitura do inciso I acima induz ao entendimento de que somente os juros decorrentes de financiamentos que
-foram obtidos exclusivamente para a construção ou produção de um bem devem ser capitalizados. A IAS 23 "Custos de Empréstimos", define ativo qualificável como o "ativo que necessariamente leva um período substancial
+foram obtidos exclusivamente para a construção ou produção de um bem devem ser capitalizados. A IAS 23 ­
+"Custos de Empréstimos", define ativo qualificável como o "ativo que necessariamente leva um período substancial
 de tempo para ficar pronto para o uso pretendido ou para venda". Nos itens 13 e 14 da IAS 23, o IASB estabelece
 o princípio geral de que os encargos financeiros diretamente atribuíveis à aquisição, produção ou construção de um
 ativo qualificável são aqueles encargos que teriam sido evitados, caso o gasto com esse ativo qualificável não
@@ -5267,7 +5277,8 @@ de continuidade, devendo o investimento continuar sendo avaliado pelo MEP.
 20.1.3 Venda Futura do Investimento
 A Instrução estabelece que no caso de investimento em controladas/coligadas que estejam operando
 normalmente, em que haja evidência de venda em futuro próximo, deve ser mantido o critério de avaliação pelo
-MEP até a data­base considerada para a venda (art. 7°). A questão que se tem colocado se refere ao termo "database", ou seja, se o investimento deve ser avaliado com base em balanço da data de venda.
+MEP até a data­base considerada para a venda (art. 7°). A questão que se tem colocado se refere ao termo "data­
+base", ou seja, se o investimento deve ser avaliado com base em balanço da data de venda.
 Cabe mencionar, preliminarmente, que o artigo 7° objetivou esclarecer que a intenção de venda do investimento,
 ainda que formalizada por protocolo de intenções ou outro documento, não caracteriza a perda de continuidade,
 devendo o investimento continuar sendo avaliado pelo MEP até o momento em que se efetive a venda.
@@ -5900,6 +5911,7 @@ Investimento
 
 (1.600)
 
+­
 1.600
 
 Passivo:
@@ -6226,7 +6238,8 @@ medição de risco (rating) de seus clientes, esmiuçando o algoritmo utilizado 
 sejam eleitos critérios objetivos.
 Risco de Taxa de Câmbio
 O endividamento e o resultado das operações da companhia são afetados significativamente pelo fator de risco de
-mercado taxa de câmbio (dólar norte­americano). Foram captados recursos em moeda estrangeira (dólar norteamericano), em 01.01.20X1, para financiar o seu capital de giro.
+mercado taxa de câmbio (dólar norte­americano). Foram captados recursos em moeda estrangeira (dólar norte­
+americano), em 01.01.20X1, para financiar o seu capital de giro.
 Em 01.04.20X1, foram obtidos recursos junto a instituição bancária norte­americana (Bank XYZ) para financiar a
 ampliação da capacidade instalada da companhia, visando a atender os futuros objetivos da companhia de
 aumento de sua participação no mercado internacional.
@@ -6691,7 +6704,8 @@ tomar o hedge; e (iii) como será medida a sua efetividade, especificando os en
 efetividade tanto prospectivas quanto retrospectivas;
 b) Espera­se que o hedge seja altamente efetivo para compensar as modificações no valor justo ou nos fluxos de
 caixa atribuíveis ao risco hedgeado, em linha com a estratégia de gerenciamento de risco originalmente
-documentada para a operação de hedge específica (no parágrafo BC 136 anexo Basis for Conclusions e no AG105AG113 Application Guidance, o pronunciamento qualifica a faixa de 80:125 por cento de resultados do hedge para
+documentada para a operação de hedge específica (no parágrafo BC 136 anexo Basis for Conclusions e no AG105­
+AG113 Application Guidance, o pronunciamento qualifica a faixa de 80:125 por cento de resultados do hedge para
 serem considerados como "quase completamente compensado");
 c) No hedge de fluxo de caixa a transação projetada objeto do hedge deve ser altamente provável e deve
 apresentar uma exposição a variações de fluxo de caixa que possam afetar o resultado;
@@ -7043,7 +7057,8 @@ tenha sido comunicada antes dessa data, para terceiros afetados por ela, de mane
 específica para criar nestes uma expectativa válida de que a entidade cumprirá com suas responsabilidades.
 
 16. Um evento que não gera imediatamente uma obrigação pode gerá­la em uma data posterior, em razão de
-mudanças na lei ou porque um ato (por exemplo, uma declaração pública na qual a entidade comprometese a fazer algo) da entidade dá origem a uma obrigação não formalizada.
+mudanças na lei ou porque um ato (por exemplo, uma declaração pública na qual a entidade compromete­
+se a fazer algo) da entidade dá origem a uma obrigação não formalizada.
 
 Dos parágrafos acima transcritos, conclui­se que a atual prática contábil adotada no Brasil para constituir provisão
 para custos com a manutenção do ativo imobilizado deverá ser alterada por força do reconhecimento somente de
@@ -7102,7 +7117,8 @@ utilizar por no mínimo mais de um exercício, e a segunda relacionada ao tratam
 subseqüentes após o reconhecimento inicial do ativo. Quanto aos desembolsos subseqüentes, consta do IAS 16:
 12. Segundo o princípio de reconhecimento do parágrafo 7, uma entidade não adiciona ao saldo contábil de um
 item do ativo imobilizado os gastos de manutenção do dia­a­dia do referido item do ativo imobilizado. Pelo
-contrário, estes gastos são reconhecidos nos resultados quando incorridos. Os gastos de manutenção do diaa­dia são primordialmente os custos de mão­de­obra e itens de rápido consumo, inclusive de pequenas
+contrário, estes gastos são reconhecidos nos resultados quando incorridos. Os gastos de manutenção do dia­
+a­dia são primordialmente os custos de mão­de­obra e itens de rápido consumo, inclusive de pequenas
 peças. A finalidade destes dispêndios é muitas vezes descrita como sendo para "reparações e manutenção"
 de um item do ativo imobilizado.
 
@@ -7348,7 +7364,8 @@ de avaliação.
 Em recente decisão, o Supremo Tribunal Federal – STF ­ proferiu sentença sobre o denominado “alargamento da
 base de cálculo” do PIS e da COFINS. Esse assunto está vinculado ao tratamento da questão acima comentada.
 Neste tópico, além de tudo quanto já foi comentado, é preciso considerar o comportamento do judiciário acerca de
-lides relacionadas ao questionamento de tributos. Como exemplo, pode­se citar as decisões relacionadas ao créditoprêmio do IPI em que, num primeiro momento, considerou­se as sentenças proferidas como definitivas para,
+lides relacionadas ao questionamento de tributos. Como exemplo, pode­se citar as decisões relacionadas ao crédito­
+prêmio do IPI em que, num primeiro momento, considerou­se as sentenças proferidas como definitivas para,
 depois, constatar­se que ainda havia um caminho judicial a ser percorrido, restando não resolvida a questão nessa
 esfera.
 Portanto, conforme já abordado, o registro contábil dos efeitos deste item está condicionado ao trânsito em julgado
@@ -7384,7 +7401,8 @@ Tratamento contábil dos ganhos contingentes
 Em razão das dificuldades que estão sendo encontradas pelos profissionais no tratamento de pleitos judiciais,
 fiscais e outros, feitos pelas empresas em ações judiciais, o Ibracon entendeu oportuno reafirmar seu
 entendimento sobre o tratamento contábil relativo aos denominados ganhos contingentes. Neste contexto, a
-presente Interpretação Técnica tem por finalidade orientar a aplicação do parágrafo 7 do Pronunciamento XXII Contingências, no tratamento contábil dos ganhos contingentes, especificamente voltado para os processos
+presente Interpretação Técnica tem por finalidade orientar a aplicação do parágrafo 7 do Pronunciamento XXII ­
+Contingências, no tratamento contábil dos ganhos contingentes, especificamente voltado para os processos
 judiciais na recuperação de tributos ou na extinção de obrigações tributárias registradas.
 Questão 1
 O que caracteriza um ganho contingente?
@@ -8557,7 +8575,8 @@ objetividade. Um resumo dessa declaração também deverá ser divulgada pela en
 relatórios anuais.
 Com base nas analises efetuadas nos relatórios dos administradores que acompanham as informações contábeis
 divulgadas em 2006, podemos concluir que houve uma expressiva melhora na qualidade da divulgação das
-informações requeridas pela Instrução CVM nº 381/03, cujos resultados foram divulgados no OFÍCIOCIRCULAR/CVM/SNC/SEP/nº 02/2006. Todavia, foram identificadas 18 companhias abertas que já haviam sido
+informações requeridas pela Instrução CVM nº 381/03, cujos resultados foram divulgados no OFÍCIO­
+CIRCULAR/CVM/SNC/SEP/nº 02/2006. Todavia, foram identificadas 18 companhias abertas que já haviam sido
 orientadas nos anos anteriores, por terem deixado de revelar pelo 2º ou 3º ano consecutivos os serviços de não
 auditoria, motivo pelo qual foram intimadas a prestar os esclarecimentos pela não divulgação da existência de
 outros serviços prestados pelos seus respectivos auditores independentes. Outras companhias identificadas como
@@ -8784,7 +8803,8 @@ demonstrações contábeis cujos pareceres de auditoria foram selecionados, est�
 evidenciadas/divulgadas, em notas explicativas, as informações exigidas por alguns atos normativos desta CVM,
 tais como: Deliberação CVM nº 273; Deliberação CVM nº 371; Instrução CVM nº 235/95; Instrução CVM nº
 371/02 e Instrução CVM nº 408/04, e, em não havendo uma adequada evidenciação/divulgação dessas
-informações, se os pareceres selecionados apresentam a necessária menção, nos termos da NBC T 11 ­ IT 05 Parecer dos Auditores Independentes das Demonstrações Contábeis, aprovada pela Resolução CFC nº 830/98.
+informações, se os pareceres selecionados apresentam a necessária menção, nos termos da NBC T 11 ­ IT 05 ­
+Parecer dos Auditores Independentes das Demonstrações Contábeis, aprovada pela Resolução CFC nº 830/98.
 30. Anexo ­ Consolidação das notas explicativas
 O texto abaixo foi extraído do corpo do ofício circular, conforme a referência feita no sub­item entre parênteses, e
 lista todas as orientações para divulgações em nota explicativa às demonstrações contábeis.
@@ -10396,10 +10416,7 @@ social.
 30.28.6 Seguros (28.2.6)
 Deve­se informar se existem e sobre quais ativos, as responsabilidades ou interesses cobertos.
 (PARECER DE ORIENTAÇÃO CVM nº 15/87)
-1
-
-Atuarial
-
+1Atuarial
 2
 
 Passivo Atuarial
