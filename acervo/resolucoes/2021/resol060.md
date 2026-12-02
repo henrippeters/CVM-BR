@@ -6,18 +6,20 @@ numero: "60"
 data: 2021-12-23
 ementa: "Dispõe sobre as companhias securitizadoras de direitos creditórios registradas na CVM e revoga as Instruções CVM nºs. 414 , de 30 de dezembro de 2004, 443 , de 8 de dezembro de 2006, 600 , de 1º de agosto de 2018, e 603 , de 31 de outubro de 2018."
 revogada: false
-versao_texto: "texto consolidado"
+versao_texto: "Resolução CVM 60 (texto consolidado) [DOC]"
 publicacao: "Publicada no DOU de 24.12.2021; Retificada no DOU de 06.01.2023"
-notas: "AUDIÊNCIA PÚBLICA: SDM 05/20 ALTERADA pelas Resoluções 162/22 , 179/23 , 194/23 e 226/25 ."
+notas: "AUDIÊNCIA PÚBLICA: SDM 05/20 ALTERADA pelas Resoluções 162/22 , 179/23 , 194/23 , 226/25 e 247/26 ."
 temas: ["Companhias Securitizadoras"]
 fonte: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol060.html"
 arquivo: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol060consolid.docx"
-sha256_arquivo: 43c8609e47cbe810ebc3b8e76b8d9303b44d5071c24795778c4e6e170f9d8255
+sha256_arquivo: "058ac8c2d9728b3d8fad9251da3939726decdd21a991ca4f2ebd4bd4481fd902"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Resolução CVM 60 (texto consolidado) [DOC]"
+conferido_em: "2026-12-02"
 ---
 # Resolução CVM 60
 
-RESOLUÇÃO CVM Nº 60 de 23 DE dezEMBRO de 2021 COM AS ALTERAÇÕES INTRODUZIDAS PELAs RESOLUÇões CVM Nº 162/22, 179/23, 194/23 e 226/25.
+RESOLUÇÃO CVM Nº 60 de 23 DE dezEMBRO de 2021 COM AS ALTERAÇÕES INTRODUZIDAS PELAs RESOLUÇões CVM Nº 162/22, 179/23, 194/23, 226/25 e 247/26.
 
 Dispõe sobre as companhias securitizadoras de direitos creditórios registradas na CVM e revoga as Instruções CVM nºs. 414, de 30 de dezembro de 2004, 443, de 8 de dezembro de 2006, 600, de 1º de agosto de 2018, e 603, de 31 de outubro de 2018.
 
@@ -1010,6 +1012,30 @@ I – tenham como público alvo exclusivamente sociedades integrantes do mesmo g
 II – sejam destinados à subscrição e negociação exclusivamente por investidores profissionais.
 
 * ***§ 2º*** ***com redação dada pela Resolução CVM nº 194 de 17 de novembro de 2023.***
+
+**Subseção V – Informações para o Sistema de Informações de Créditos – SCR**
+
+Art. 51-A. A companhia securitizadora deve encaminhar mensalmente, em até nove dias úteis após o encerramento do mês a que se referirem, informações relativas às operações de crédito ao Sistema de Informações de Créditos do Banco Central do Brasil – SCR, conforme modelos disponíveis na página do Banco Central do Brasil na rede mundial de computadores.
+
+Parágrafo único. A companhia securitizadora deve, adicionalmente:
+
+I – registrar-se no Sistema de Informações sobre Instituições de Interesse do Banco Central – Unicad;
+
+II – registrar no Unicad o nome e o contato do responsável pelas informações a serem remetidas ao SCR e do responsável técnico apto a dirimir dúvidas relacionadas à essa remessa e às informações nela contidas;
+
+III – zelar pela qualidade das informações encaminhadas ao SCR;
+
+IV – comunicar aos contratantes das operações de crédito que as informações a elas relativas serão enviadas ao SCR, caso não tenha havido comunicação anterior;
+
+V – guardar a autorização concedida pelo titular das informações para a realização de consultas junto ao SCR pelo prazo mínimo de cinco anos, contado a partir do vencimento ou da liquidação ou baixa da operação;
+
+VI – observar o sigilo das informações acessadas no SCR, conforme previsto na legislação que dispõe sobre o sigilo das operações de instituições financeiras;
+
+VII – observar as demais regras previstas na regulamentação do Conselho Monetário Nacional e do Banco Central do Brasil sobre o SCR como condição para acesso às informações contidas no SCR; e
+
+VIII – adotar as providências cabíveis de ocultação de dados de clientes no SCR em atendimento a determinações judiciais.
+
+* ***Subseção V incluída pela Resolução CVM nº 247 de 2 de outubro de 2026.***
 
 Seção III – Informações Eventuais
 

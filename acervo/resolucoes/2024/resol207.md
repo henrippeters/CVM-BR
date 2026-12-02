@@ -6,140 +6,257 @@ numero: "207"
 data: 2024-08-13
 ementa: "Altera as Resoluções CVM nº 47 , de 31 de agosto de 2021, Resolução CVM nº 80 , de 29 de março de 2002, e CVM nº 161 , de 13 de julho de 2022."
 revogada: false
-versao_texto: "publicação no portal da CVM"
+versao_texto: "Texto do ato publicado pela CVM"
 publicacao: "Publicada no DOU de 14.08.2024"
 fonte: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol207.html"
-arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol207_Justificativa_DispensaAIR.pdf"
-sha256_arquivo: d3a26dd72efe4e625e095c58520130fd9856b8f458aff35851fa1f26fe612f54
+arquivo: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol207.htm"
+sha256_arquivo: "488274c8419c4fbb95e767bc1ef0447d847d745c27c49e8d68f18937a2366a24"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Texto do ato publicado pela CVM"
+conferido_em: "2026-12-02"
 ---
 # Resolução CVM 207
 
-COMISSÃO DE VALORES MOBILIÁRIOS
-Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ – CEP: 20050-901 – Brasil - Tel.: (21) 3554-8686
-Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP – CEP: 01333-010 – Brasil - Tel.: (11) 2146-2000
-SCN Q.02 – Bl. A – Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF – CEP: 70712-900 – Brasil -Tel.: (61) 3327-2030/2031
-www.cvm.gov.br
-
-Ofício Interno nº 2/2024/CVM/SDM/GDN-1
-Rio de Janeiro, 30 de julho de 2024.
-
-Ao Colegiado,
-
-Assunto: Proposta de alteração normativa com ajustes pontuais nas Resoluções CVM
-nº 47, 80 e 161.
-
-Prezados membros do Colegiado,
-
-1.
-Trata-se de proposta de alteração normativa com ajustes pontuais nas
-Resoluções CVM nº 47, de 31 de agosto de 2021, nº 80, de 29 de março de 2022, e nº
-161, de 13 de julho de 2022, que tratam, respectivamente, (i) das multas
-cominatórias aplicadas pela CVM, (ii) do registro e da prestação de informações
-periódicas e eventuais dos emissores de valores mobiliários admitidos à negociação
-em mercados regulamentados; e (iii) do registro de coordenadores de ofertas
-públicas de distribuição de valores mobiliários e sobre as regras, procedimentos e
-controles internos a serem observados na intermediação de tais ofertas.
-2.
-A proposta de alteração surgiu a partir da constatação pela SRE de que,
-com o advento da Resolução CVM nº 161, de 2022, os coordenadores de ofertas
-públicas passaram a estar sujeitos ao envio de informações periódicas - e o Capítulo
-VIII da regra faz menção à possível incidência de multas cominatórias - , porém não
-houve a correspondente inclusão desse participante no Anexo A da Resolução CVM nº
-47, de 2021, que contém a indicação do valor da multa aplicável a cada participante
-que a ela se sujeita. Naturalmente, a ausência dessa informação compromete a
-possibilidade de efetiva cobrança de multas cominatórias em caso de
-descumprimento do dever de prestar as informações periódicas exigidas.
-3.
-Nesse sentido, nos termos da minuta de resolução alteradora em anexo,
-propõe-se:
-a) inclusão do coordenador de ofertas públicas no Anexo A da
-Resolução CVM nº 47, de 2021, juntamente com o valor diário da
-multa a ser cobrada no caso de atraso na entrega do formulário de
-referência (R$600,00) e outros documentos (R$500,00), em linha com
-os valores cobrados em casos similares;
-b) inclusão do art. 22-A na Resolução CVM nº 161, de 2022, para
-prever explicitamente a sujeição dos coordenadores à multa diária
-prevista na norma especíﬁca que trata de multas cominatórias em
-Ofício Interno 2 (1957245)
-
-SEI 19957.015790/2023-51 / pg. 1
-
-virtude do descumprimento dos prazos previstos nesta Resolução para
-entrega de informações periódicas.
-4.
-Ainda sobre alterações relacionadas a coordenadores de ofertas
-públicas, a pedido da SRE, propõe-se a alteração do § 1º do art. 18 da Resolução
-CVM nº 161, de 2022, para deixar claro o prazo de envio do relatório de que trata o
-dispositivo em questão e, ainda, especiﬁcar que o documento deve ser direcionado
-à SRE.
-5.
-Em relação às demais mudanças, diante da constatação da necessidade
-de adaptação do Anexo A da Resolução CVM nº 47, de 2021, no que diz respeito ao
-coordenador de ofertas públicas, a SDM, diretamente e mediante interações com
-outras áreas, examinou a necessidade de ajustes de mesma natureza, porém
-focados em outros participantes do mercado de capitais. Como resultado foram
-acrescidas alterações ao Anexo A, decorrentes do advento da Resolução CVM nº
-175, de 23 de dezembro de 2022, que consolidou obrigações periódicas antes
-previstas em normas esparsas sobre categorias especíﬁcas de fundos de
-investimento. Para facilitar a visualização dessas informações, encaminhamos em
-anexo (1977345) arquivo com alterações marcadas (à exceção das alterações
-decorrentes de mera reordenação de linhas da tabela para preservar a ordem
-alfabética na enumeração dos participantes de mercado).
-6.
-Também a propósito de ajustes complementares, (i) observou-se que o
-título do anexo A atualmente faz menção apenas a multas cominatórias ordinárias
-decorrentes de atrasos na prestação de informações periódicas, porém, o anexo
-também se destina a balizar a aplicação de multas cominatórias ordinárias
-decorrentes de atrasos na prestação de informações eventuais, como se depreende
-inclusive de disposição expressa nesse sentido no art. 4º, caput, da Resolução CVM
-nº 47, de 2021; e (ii) o art. 63 da Resolução CVM nº 80, de 2022, atualmente prevê a
-incidência de multas cominatórias apenas no caso de informações periódicas e,
-ainda que aplicação de multas cominatórias pelo atraso na prestação de
-informações eventuais seja incomum, não há razão para essa possibilidade ser
-afastada a priori, em desacordo com o que se veriﬁca em relação a outros
-participantes. Assim, esses dois pontos também estão contemplados na minuta de
-resolução alteradora.
-7.
-Considerando que as alterações propostas são de baixo impacto, uma
-vez que não introduzem novas obrigações ou alterações materiais, e apenas tornam
-o texto normativo consistente com outras normas já editadas pela CVM, a
-elaboração de análise de impacto regulatório (AIR) pode ser dispensada, nos termos
-do art. 14, III, da Resolução CVM nº 67, de 10 de março de 2022, e art. 4º, III, do
-Decreto nº 10.411, de 30 de junho de 2020.
-8.
-Adicionalmente, nos termos do art. 31, I, “a”, da Resolução CVM nº 67,
-de 2022, a realização de consulta pública pode ser objeto de dispensa, visto que
-trata de proposta de alteração específica e pontual.
-Atenciosamente,
-Raphael Souza
-Gerente de Desenvolvimento de Normas 1
-
-Antonio Berwanger
-Superintendente de Desenvolvimento de Mercado
-
-Ofício Interno 2 (1957245)
-
-SEI 19957.015790/2023-51 / pg. 2
-
-Documento assinado eletronicamente por Raphael Acácio Gomes dos
-Santos de Souza, Gerente, em 30/07/2024, às 18:16, com fundamento no
-art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
-
-Documento assinado eletronicamente por Antonio Carlos Berwanger,
-Superintendente, em 01/08/2024, às 11:04, com fundamento no art. 6º do
-Decreto nº 8.539, de 8 de outubro de 2015.
-A autenticidade do documento pode ser conferida no site
-https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador
-1957245 e o código CRC EA9DFB44.
-This document's authenticity can be verified by accessing
-https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador"
-1957245 and the "Código CRC" EA9DFB44.
-
-Referência: Processo nº 19957.015790/2023-51
-
-Ofício Interno 2 (1957245)
-
-Documento SEI nº 1957245
-
-SEI 19957.015790/2023-51 / pg. 3
+Resolução CVM nº 207, de 13 de AGOSTO de 2024
+Altera as Resoluções CVM nº 47, de 31 de agosto de 2021,
+Resolução CVM nº 80, de 29 de março de 2002, e CVM nº 161, de 13 de julho de
+2022.
+O
+PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM
+torna público que o Colegiado, em reunião realizada em 7 de agosto de 2024, com
+fundamento no disposto nos
+arts
+. 8º, I, 9º,
+caput
+,
+I e II, e § 1º, 11, § 11, 15, § 1º, I, e 16 da Lei nº 6.385, de 7 de dezembro
+de 1976,
+APROVOU
+a seguinte Resolução:
+Art. 1
+º  O
+Anexo A da
+Resolução CVM nº 47, de 31 de agosto de 2021,
+publicada
+no Diário Oficial da União (“DOU”) de 2 de setembro de 2021,
+passa a
+vigorar com a seguinte redação:
+“
+Valor diário da multa
+ordinária de que trata o art. 2º, I, para informações periódicas e eventuais
+previstas na regulamentação específica
+” (NR)
+“Art. 1
+º 
+...............................................
+Participante
+Valor
+  diário em função da não entrega da informação
+Administrador
+  de carteira de valores mobiliários, em relação à norma que trata do exercício
+  profissional de administração de carteiras de valores mobiliários
+I – R$ 500,00 (quinhentos reais)
+  para os administradores de carteira registrados na categoria “administrador
+  fiduciário”;
+II – R$
+  200,00 (duzentos reais) para as demais pessoas jurídicas; e
+III – R$ 100,00 (cem reais) para as
+  pessoas naturais.
+Administrador
+  de Fundos de Aposentadoria Programada Individual – FAPI
+I – R$ 1.000,00 (mil reais) para as
+  demonstrações financeiras auditadas; e
+II – R$ 500,00 (quinhentos reais)
+  para os demais documentos.
+Administrador
+  de Fundo Garantidor de Parcerias Público-Privadas –
+FGP
+I – R$ 1.000,00 (mil reais) para as
+  demonstrações financeiras auditadas; e
+II – R$ 500,00 (quinhentos reais)
+  para os demais documentos.
+Administrador
+  de fundo de investimento do Fundo de Garantia do Tempo de Serviço – FI-FGTS
+I – R$ 1.000,00 (mil reais) para as
+  demonstrações contábeis auditadas; e
+II – R$ 500,00 (quinhentos reais)
+  para os demais documentos.
+Administrador
+  de fundos de investimento obrigados a enviar informações ao Sistema de
+  Informações de Créditos –
+SCR
+do Banco Central do
+  Brasil – BCB
+R$ 500,00 (quinhentos reais)
+Administrador
+  de plataforma eletrônica de investimento participativo
+R$ 500,00 (quinhentos reais)
+Administrador
+  fiduciário de fundo de investimento
+I – R$ 1.000,00 (mil reais) para as
+  demonstrações financeiras auditadas; e
+II – R$ 500,00 (quinhentos reais)
+  para os demais documentos.
+Agência de
+  classificação de risco de crédito
+R$ 500,00 (quinhentos reais)
+Auditor
+  independente
+I – R$ 100,00 (cem reais) para as
+  informações e documentos requeridos na alínea “a” do art. 17 da norma que
+  dispõe sobre o registro e o exercício da atividade de auditoria independente;
+  e
+II – R$
+  200,00 (duzentos reais) para as informações e documentos requeridos no art.
+  16, nas alíneas “b” e “c” do art. 17 e nos §§ 1º e 2º do art. 28 da norma que
+  dispõe sobre o registro e o exercício da atividade de auditoria independente.
+Companhias
+  Securitizadoras (Categorias
+S1
+e
+S2
+)
+I – R$ 600,00 (seiscentos reais)
+  para o formulário de referência e demonstrações financeiras acompanhadas dos
+  documentos exigidos; e
+II – R$ 300,00 (trezentos reais)
+  para os demais documentos.
+Consultor
+  de valores mobiliários
+I – R$ 200,00 (duzentos reais) para
+  a consultoria pessoa jurídica; e
+II – R$ 100,00 (cem reais) para a
+  pessoa natural.
+Coordenador
+  de oferta pública de distribuição de valores mobiliários
+I – R$ 600,00 (seiscentos reais)
+  para o formulário de referência exigido na regulamentação específica; e
+II – R$ 500,00 (quinhentos reais)
+  para os demais documentos.
+Emissor de
+  valores mobiliários
+I – Emissores registrados na
+  categoria A:
+a) R$ 1.000,00 (mil reais) para o
+  formulário de referência, o formulário de informações trimestrais - ITR, o
+  formulário de demonstrações financeiras padronizadas - DFP e as demonstrações
+  financeiras acompanhadas dos documentos exigidos na regulamentação específica;
+  e
+b) R$ 500,00 (quinhentos reais) para
+  os demais documentos.
+II – Emissores registrados na
+  categoria A em recuperação judicial ou extrajudicial:
+(2)
+a) R$ 500,00 (quinhentos reais) para
+  o formulário de referência, o formulário de informações trimestrais - ITR, o
+  formulário de demonstrações financeiras padronizadas - DFP e as demonstrações
+  financeiras acompanhadas dos documentos exigidos na regulamentação
+  específica; e
+b) R$ 250,00 (duzentos e cinquenta
+  reais) para os demais documentos.
+III – Emissores registrados na
+  categoria B:
+a) R$ 600,00 (seiscentos reais) para
+  o formulário de referência, o formulário de informações trimestrais - ITR, o
+  formulário de demonstrações financeiras padronizadas - DFP e as demonstrações
+  financeiras acompanhadas dos documentos exigidos na regulamentação
+  específica; e
+b) R$ 300,00 (trezentos reais) para
+  os demais documentos.
+IV – Emissores registrados na
+  categoria B em recuperação judicial ou extrajudicial:
+(2)
+a) R$ 300,00 (trezentos reais) para
+  o formulário de referência, o formulário de informações trimestrais - ITR, o
+  formulário de demonstrações financeiras padronizadas - DFP e as demonstrações
+  financeiras acompanhadas dos documentos exigidos na regulamentação
+  específica; e
+b) R$
+  150,00 (cento e cinquenta reais) para os demais documentos.
+Empresa
+  emissora de certificados de investimento que caracterizem quotas
+  representativas de direitos de comercialização de obras e projetos
+  específicos da área audiovisual cinematográfica brasileira de produção
+  independente, bem como os de exibição, distribuição e infraestrutura técnica
+R$ 500,00 (quinhentos reais)
+Gestor da
+  carteira de ativos de fundo de investimento
+(1)
+I – R$ 1.000,00 (mil reais) para as
+  demonstrações financeiras auditadas; e
+II – R$ 500,00 (quinhentos reais)
+  para os demais documentos.
+Município
+  emissor de certificados de potencial adicional de construção –
+CEPAC
+R$ 500,00 (quinhentos reais)
+Participantes
+  indicados no Anexo 1 da norma que dispõe sobre o cadastro de participantes do
+  mercado de valores mobiliários, quanto à confirmação anual de que as
+  informações contidas em seu formulário cadastral continuam válidas
+I – R$ 200,00 (duzentos reais) para
+  o participante pessoa jurídica; e
+II – R$ 100,00 (cem reais) para o
+  participante pessoa natural.
+Representante
+  de investidor não residente
+R$ 500,00 (quinhentos reais)
+Sociedade
+  beneficiária de recursos oriundos de incentivos fiscais
+R$ 100,00 (cem reais)
+(1)
+Nos termos do art.
+80 do Anexo Normativo I da Resolução CVM nº 175, de 23 de dezembro de 2022, não
+há aplicação de multa cominatória em relação ao informe diário
+.
+(2)
+Nos termos do art. 63 da Resolução
+CVM nº 80, de 29 de março de 2022, não há aplicação de multa para emissor que
+esteja em falência ou em liquidação.” (NR)
+Art. 2
+º  A
+Resolução CVM nº
+80, de 29 de março de 2022,
+publicada no DOU de 30 de
+março de 2022,
+passa a vigorar com a seguinte redação:
+“Art. 63.  O emissor
+está sujeito à multa diária prevista na norma específica que trata de multas
+cominatórias em virtude do descumprimento dos prazos previstos nesta Resolução
+para entrega de informações periódicas e eventuais, sem prejuízo do disposto no
+art. 11 da Lei nº 6.385, de 1976.
+.............................................................”
+(NR)
+Art. 3
+º  A
+Resolução CVM nº
+161, de 13 de julho de 2022,
+publicada no DOU de 14 de
+julho de 2022,
+passa a vigorar com a seguinte redação:
+“Art. 18.
+..............................................
+§ 1
+º
+ O
+relatório de que trata o
+caput
+deve ser submetido aos
+órgãos de administração do coordenador, e encaminhado à SRE no prazo de 5
+(cinco) dias úteis após a sua aprovação.
+.............................................................”
+(NR)
+“Art.
+22-A
+. 
+Os coordenadores estão sujeitos à multa diária prevista na norma específica que
+trata de multas cominatórias em virtude do descumprimento dos prazos previstos
+nesta Resolução para entrega de informações periódicas e eventuais, sem
+prejuízo do disposto no art. 11 da Lei nº 6.385, de 1976.” (NR)
+Art. 4
+º  Esta
+Resolução entra
+em vigor em 2 de setembro de 2024.
+Assinado eletronicamente por
+JOÃO PEDRO BARROSO DO NASCIMENTO
+Presidente

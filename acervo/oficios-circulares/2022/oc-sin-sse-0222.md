@@ -9,8 +9,10 @@ revogada: false
 versao_texto: "publicação no portal da CVM"
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-sse-0222.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-sse-0222.pdf"
-sha256_arquivo: 59ed9a3e5a7dda30889d0601503b1084a98ade795a4652acf22e59472728f76b
+sha256_arquivo: "59ed9a3e5a7dda30889d0601503b1084a98ade795a4652acf22e59472728f76b"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício Circular CVM/SIN-SSE 02/22"
+conferido_em: "2026-12-02"
 ---
 # Ofício Circular CVM/SIN-SSE 02/22
 
@@ -52,7 +54,8 @@ Art. 3º São contribuintes da Taxa: I ‐ as pessoas naturais e jurídicas que 
 valores mobiliários; II ‐ as companhias abertas nacionais e as companhias estrangeiras sujeitas a registro na CVM; III
 ‐ as companhias securitizadoras; IV ‐ os fundos de investimento, independentemente dos ativos que componham
 sua carteira; V ‐ os administradores de carteira de valores mobiliários; VI ‐ os auditores independentes sujeitos a
-registro na CVM; VII ‐ os assessores de investimento; VIII ‐ os analistas e os consultores de valores mobiliários; IX as sociedades beneficiárias de recursos oriundos de incentivos fiscais registradas na CVM; X ‐ as entidades
+registro na CVM; VII ‐ os assessores de investimento; VIII ‐ os analistas e os consultores de valores mobiliários; IX ‐
+as sociedades beneficiárias de recursos oriundos de incentivos fiscais registradas na CVM; X ‐ as entidades
 administradoras de mercados organizados de valores mobiliários; XI ‐ as centrais depositárias de valores mobiliários
 e as demais instituições operadoras de infraestruturas de mercado; XII ‐ as plataformas eletrônicas de investimento
 coletivo e as pessoas jurídicas, com sede no País ou no exterior, participantes de ambiente regulatório experimental
@@ -159,14 +162,16 @@ ou a emissão de ato autorizativo equivalente.§ 1º A Taxa não recolhida no pr
 data do efetivo pagamento com os seguintes acréscimos: a) (revogada); b) (revogada); c) (revogada). I ‐ juros de
 mora equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), na via administrativa
 ou judicial, contados do mês seguinte ao do vencimento e calculados na forma da legislação aplicável aos tributos
-federais; II ‐ multa de mora, calculada nos termos e na forma da legislação aplicável aos tributos federais; e III encargos de 20% (vinte por cento), substitutivos da condenação do devedor em honorários advocatícios e calculados
+federais; II ‐ multa de mora, calculada nos termos e na forma da legislação aplicável aos tributos federais; e III ‐
+encargos de 20% (vinte por cento), substitutivos da condenação do devedor em honorários advocatícios e calculados
 sobre o total do débito inscrito como dívida ativa, que serão reduzidos para 10% (dez por cento) se o pagamento for
 efetuado antes do ajuizamento da execução § 3º São devidos na integralidade os valores estabelecidos nos Anexos
 I, II e III desta Lei pelos contribuintes registrados na CVM por período inferior a 365 (trezentos e sessenta e cinco)
 dias no ano de competência do tributo. § 4º No caso das ofertas referidas na alínea “a” do inciso II do caput deste
 artigo: I ‐ quando o valor da operação depender de procedimento de precificação, a Taxa deve ser recolhida com
 base no montante previsto para a captação que orientou a decisão pela realização da oferta, e deve ser recolhido
-eventual complemento da Taxa, por ocasião do registro da oferta, caso o valor da operação supere a previsão; e II não cabe ressarcimento da Taxa na hipótese de desistência da oferta.
+eventual complemento da Taxa, por ocasião do registro da oferta, caso o valor da operação supere a previsão; e II ‐
+não cabe ressarcimento da Taxa na hipótese de desistência da oferta.
 6
 Art. 2º Constitui fato gerador da Taxa o exercício do poder de polícia legalmente atribuído à Comissão de Valores
 Mobiliários ‐CVM. Parágrafo único. A CVM, no âmbito de suas competências, poderá editar atos normativos para

@@ -10,8 +10,10 @@ versao_texto: "publicação no portal da CVM"
 temas: ["Assessores de Investimento", "Ofício Circular"]
 fonte: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi/oc-smi-0224.html"
 arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/oc-smi-0224.pdf"
-sha256_arquivo: 8ac783c288b26ecfe5f16f05f9adcc4f90fb99da6ad4f7e12776890fecc1ef5a
+sha256_arquivo: "8ac783c288b26ecfe5f16f05f9adcc4f90fb99da6ad4f7e12776890fecc1ef5a"
 baixado_em: 2026-11-10
+rotulo_arquivo_conferido: "Ofício-Circular nº 2/2024/CVM/SMI"
+conferido_em: "2026-12-02"
 ---
 # Ofício-Circular nº 2/2024/CVM/SMI
 
@@ -97,7 +99,8 @@ registro.
 A própria Ancord poderá dar maiores esclarecimentos sobre os detalhes
 operacionais da nova ferramenta e das demais funcionalidades do sistema de
 credenciamento, pelo e-mail aai@ancord.org.br .
-Interpretação da expressão “com no mínimo igual destaque”, prevista no §1º do art. 24 da Resolução CVM nº 178/2023 do art. 24, §1º, da Resolução
+Interpretação da expressão “com no mínimo igual destaque”, prevista no ‐
+§1º do art. 24 da Resolução CVM nº 178/2023 do art. 24, §1º, da Resolução
 CVM 178
 10.
 O art. 24, §1º, da Resolução CVM 178 proíbe que os assessores de
