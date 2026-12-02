@@ -4,10 +4,10 @@
  "fichas_indexadas": 2611,
  "faltantes": 0,
  "por_redacao": {
-  "texto_coincidente": 2548,
-  "texto_divergente": 40,
-  "ocr_requer_revisao_visual": 22,
-  "pendente": 1
+  "texto_coincidente": 2536,
+  "texto_divergente": 52,
+  "ocr_requer_revisao_visual": 20,
+  "pendente": 3
  },
  "por_vigencia": {
   "revogacao_indicada_na_ficha": 1162,
