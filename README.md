@@ -17,3 +17,5 @@ A atualização diária no Codex consulta a fonte oficial e o DOU, confere alter
 ## Conferência com o órgão emissor
 
 Consulte as [vigências documentadas por dispositivo](auditoria/vigencia-documentada.md), os [PDFs oficiais das portarias históricas](auditoria/consolidacao/) e o [relatório de redações](auditoria/resultado.json). A publicação no DOU, o início da vigência e os efeitos de cada dispositivo podem ter datas distintas.
+
+Os [atos institucionais complementares](auditoria/portarias-institucionais/LEIA-ME.md) incluem 23 portarias de gestão ausentes da compilação inicial, com texto pesquisável e PDF oficial. Para a evolução histórica, a [tabela da CVM](auditoria/consolidacao/datas-de-entrada-em-vigor.json) identifica datas de entrada em vigor das resoluções examinadas no projeto de revisão e consolidação.
