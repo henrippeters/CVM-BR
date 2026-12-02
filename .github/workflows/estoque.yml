@@ -1,0 +1,26 @@
+name: Estoque regulatório oficial da CVM
+on:
+  workflow_dispatch:
+  push:
+    paths: [auditar/estoque.py, .github/workflows/estoque.yml]
+permissions:
+  contents: write
+jobs:
+  estoque:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - run: |
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+          python -m pip install openpyxl
+          python auditar/estoque.py
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add auditoria/estoque-regulatorio
+          if ! git diff --cached --quiet; then
+            git commit -m "Registrar planilha do estoque oficial e associações por linha"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
