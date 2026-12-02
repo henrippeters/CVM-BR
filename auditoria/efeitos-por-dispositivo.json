@@ -1,0 +1,47 @@
+{
+  "data_da_conferencia": "2026-12-02",
+  "atos": [
+    {
+      "numeros": [
+        237
+      ],
+      "dispositivo": "arts. 2º e 3º",
+      "inicio_vigencia": "2027-01-01",
+      "revoga_na_data": [
+        106,
+        156
+      ],
+      "aplicacao": "Exercícios sociais iniciados a partir de 1º de janeiro de 2027",
+      "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol237.htm"
+    },
+    {
+      "numeros": [
+        238
+      ],
+      "dispositivo": "art. 2º",
+      "inicio_vigencia": "2027-01-01",
+      "retificacao_dou": "2026-05-21",
+      "aplicacao": "Exercícios sociais iniciados a partir de 1º de janeiro de 2027",
+      "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol238.html"
+    },
+    {
+      "numeros": [
+        247
+      ],
+      "dispositivo": "arts. 1º a 5º",
+      "inicio_vigencia": "2026-11-01",
+      "alteracoes": "Resolução 60 e Anexo II da Resolução 175. O art. 4º revoga o inciso III do art. 31 do Anexo II.",
+      "prazo_transitorio": "As companhias securitizadoras já registradas na CVM na data da publicação têm até 31 de outubro de 2027 para adotar as providências do art. 1º.",
+      "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol247.htm"
+    },
+    {
+      "numeros": [
+        252
+      ],
+      "dispositivo": "art. 13",
+      "inicio_vigencia": "2027-01-04",
+      "publicacao_dou": "2026-12-01",
+      "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol252.htm"
+    }
+  ]
+}
