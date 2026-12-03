@@ -1,4 +1,6 @@
 """Arquiva os documentos vinculados às fichas oficiais das resoluções da CVM."""
+from html.parser import HTMLParser
+import re
 import hashlib
 import json
 import sys
@@ -12,6 +14,26 @@ from pathlib import Path
 ROOT = Path("anexos/resolucoes")
 MANIFEST = ROOT / "manifesto.json"
 LIMIT = 48 * 1024 * 1024
+
+class LegalText(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+
+    def handle_data(self, data):
+        self.parts.append(data)
+
+def is_legal_html(raw):
+    parser = LegalText()
+    try:
+        body = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        body = raw.decode("windows-1252", errors="replace")
+    parser.feed(body)
+    text = " ".join(" ".join(parser.parts).split()).casefold()
+    return bool(re.search(r"<(?:html|body)\b", body, re.I)
+                and re.search(r"resoluç[ãa]o\s+(?:da\s+)?cvm\b", text)
+                and re.search(r"\bart(?:igo|\.)\s*1(?!\d)", text))
 
 def collect(link):
     if urllib.parse.urlsplit(link).hostname != "conteudo.cvm.gov.br":
@@ -29,6 +51,8 @@ def collect(link):
     elif ext in (".xlsx", ".docx") and raw.startswith(b"PK\x03\x04"):
         pass
     elif ext in (".xls", ".doc") and raw.startswith(bytes.fromhex("d0cf11e0a1b11ae1")):
+        pass
+    elif ext in (".htm", ".html") and is_legal_html(raw):
         pass
     else:
         raise ValueError("Formato exige conferência individual")
@@ -56,6 +80,10 @@ def main():
     for link, refs in links.items():
         info = state.setdefault(link, {})
         info["fichas"] = refs
+        if info.get("erro") == "Formato exige conferência individual" and not info.get("leitor_html"):
+            if urllib.parse.urlsplit(link).path.lower().endswith((".html", ".htm")):
+                info.pop("consulta", None)
+                info["leitor_html"] = 1
     todo = sorted(links, key=lambda u: (bool(state[u].get("sha256")), state[u].get("consulta",""), u))
     for link in [u for u in todo if state[u].get("consulta") != today][:40]:
         info = state[link]
