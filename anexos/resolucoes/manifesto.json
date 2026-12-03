@@ -1078,204 +1078,364 @@
     "sha256": "7089735ec23736bec4bfae7dbe03fcad35a2a785694d1bf6ea2d031a2be5213f"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol090.pdf": {
+    "arquivo": "anexos/resolucoes/originais/df/df9a0825c2584f1168c9afceb957b748b5da5dcd1f68427606f5042db400ad04.pdf",
+    "bytes": 2688339,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol090.html": "Resolução CVM 90"
-    }
+    },
+    "sha256": "df9a0825c2584f1168c9afceb957b748b5da5dcd1f68427606f5042db400ad04"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol091.pdf": {
+    "arquivo": "anexos/resolucoes/originais/55/556047d231949edce2bc8bac19341fc5fec294d1eaa9656ca625b1bfef7f5a37.pdf",
+    "bytes": 1300259,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol091.html": "Resolução CVM 91"
-    }
+    },
+    "sha256": "556047d231949edce2bc8bac19341fc5fec294d1eaa9656ca625b1bfef7f5a37"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol092.pdf": {
+    "arquivo": "anexos/resolucoes/originais/ac/aca7bd2f6eea7596f3c1c6bf52f09171c9892c79dc63c0fc9d13aec30b77b82a.pdf",
+    "bytes": 1948401,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol092.html": "Resolução CVM 92"
-    }
+    },
+    "sha256": "aca7bd2f6eea7596f3c1c6bf52f09171c9892c79dc63c0fc9d13aec30b77b82a"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol093.pdf": {
+    "arquivo": "anexos/resolucoes/originais/5e/5ea63abf9a6cb390bce88d075d3f81a2f9501645478d7ce44c2b485f5bc44ca5.pdf",
+    "bytes": 2286901,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol093.html": "Resolução CVM 93"
-    }
+    },
+    "sha256": "5ea63abf9a6cb390bce88d075d3f81a2f9501645478d7ce44c2b485f5bc44ca5"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol094.pdf": {
+    "arquivo": "anexos/resolucoes/originais/66/66c30ce9be7cdf2818574ccf9058515466b8203347250f8837f75d2049ab3581.pdf",
+    "bytes": 1642722,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol094.html": "Resolução CVM 94"
-    }
+    },
+    "sha256": "66c30ce9be7cdf2818574ccf9058515466b8203347250f8837f75d2049ab3581"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol095.pdf": {
+    "arquivo": "anexos/resolucoes/originais/60/60ea4bbf166f5687185031ee7cd8acb71080e4fbd7082d7d29dfea8d4b942dbc.pdf",
+    "bytes": 2342363,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol095.html": "Resolução CVM 95"
-    }
+    },
+    "sha256": "60ea4bbf166f5687185031ee7cd8acb71080e4fbd7082d7d29dfea8d4b942dbc"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol096.pdf": {
+    "arquivo": "anexos/resolucoes/originais/55/55218109905552af034fcab192da372281b3d4ff5397bc8f08e517cd3ac95e0c.pdf",
+    "bytes": 1155174,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol096.html": "Resolução CVM 96"
-    }
+    },
+    "sha256": "55218109905552af034fcab192da372281b3d4ff5397bc8f08e517cd3ac95e0c"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol097.pdf": {
+    "arquivo": "anexos/resolucoes/originais/76/76185ca6bd06c9f5d872b63b2e34aa858597725658aa85b7f552df3733005ad3.pdf",
+    "bytes": 2264607,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol097.html": "Resolução CVM 97"
-    }
+    },
+    "sha256": "76185ca6bd06c9f5d872b63b2e34aa858597725658aa85b7f552df3733005ad3"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol098.pdf": {
+    "arquivo": "anexos/resolucoes/originais/1f/1f8e5f4fd28822c17151474e6a52398eb663f4833f08895163cc2858b837078a.pdf",
+    "bytes": 2160488,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol098.html": "Resolução CVM 98"
-    }
+    },
+    "sha256": "1f8e5f4fd28822c17151474e6a52398eb663f4833f08895163cc2858b837078a"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol099.pdf": {
+    "arquivo": "anexos/resolucoes/originais/0e/0e1ae2a7a08bdf5bb6dcf37fe166e29c289250c8fa20b975a68b723480201442.pdf",
+    "bytes": 1144623,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol099.html": "Resolução CVM 99"
-    }
+    },
+    "sha256": "0e1ae2a7a08bdf5bb6dcf37fe166e29c289250c8fa20b975a68b723480201442"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/Resol177.pdf": {
+    "arquivo": "anexos/resolucoes/originais/9a/9a4ee53d94703e994e39590c58004bd4867f02ce21ffe6d365d3e8e48b01172b.pdf",
+    "bytes": 564360,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol177.html": "Resolução CVM 177"
-    }
+    },
+    "sha256": "9a4ee53d94703e994e39590c58004bd4867f02ce21ffe6d365d3e8e48b01172b"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol100.pdf": {
+    "arquivo": "anexos/resolucoes/originais/fc/fc70c6d49a78eca1984024a08d9ee0dbd2ac1f2a91dddf34979f1090ef51ee06.pdf",
+    "bytes": 2305617,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol100.html": "Resolução CVM 100"
-    }
+    },
+    "sha256": "fc70c6d49a78eca1984024a08d9ee0dbd2ac1f2a91dddf34979f1090ef51ee06"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol101.pdf": {
+    "arquivo": "anexos/resolucoes/originais/11/11229b368e8e9f10447d3f4572d23bf793675800c64764be7493cb756eaa5de7.pdf",
+    "bytes": 1014538,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol101.html": "Resolução CVM 101"
-    }
+    },
+    "sha256": "11229b368e8e9f10447d3f4572d23bf793675800c64764be7493cb756eaa5de7"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol102.pdf": {
+    "arquivo": "anexos/resolucoes/originais/d3/d32267737b365e7329ae3538e6299e5a3c5ac2b980bd317a0a95fc6021f212e2.pdf",
+    "bytes": 1943298,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol102.html": "Resolução CVM 102"
-    }
+    },
+    "sha256": "d32267737b365e7329ae3538e6299e5a3c5ac2b980bd317a0a95fc6021f212e2"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol103.pdf": {
+    "arquivo": "anexos/resolucoes/originais/74/740d22912ad2ae2d96a8e52264d563ce852fcdb5676f57704ef7a4edccbc5969.pdf",
+    "bytes": 1659378,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol103.html": "Resolução CVM 103"
-    }
+    },
+    "sha256": "740d22912ad2ae2d96a8e52264d563ce852fcdb5676f57704ef7a4edccbc5969"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol104.pdf": {
+    "arquivo": "anexos/resolucoes/originais/3f/3f778ca38b0f8cb3efd77910fa3d6656cf641ee377526ed450a020021a09c4b3.pdf",
+    "bytes": 1189541,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol104.html": "Resolução CVM 104"
-    }
+    },
+    "sha256": "3f778ca38b0f8cb3efd77910fa3d6656cf641ee377526ed450a020021a09c4b3"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol105.pdf": {
+    "arquivo": "anexos/resolucoes/originais/08/08da40b6a096e79d7684a2f12b848c1b7e49b502beea60e7da05bca73876e259.pdf",
+    "bytes": 1063364,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol105.html": "Resolução CVM 105"
-    }
+    },
+    "sha256": "08da40b6a096e79d7684a2f12b848c1b7e49b502beea60e7da05bca73876e259"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol106.pdf": {
+    "arquivo": "anexos/resolucoes/originais/f6/f61eb0d29de894dfdf7b47121fcd12fa50b867ebe5f3580d78e8bee2234c7cd1.pdf",
+    "bytes": 2386744,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol106.html": "Resolução CVM 106"
-    }
+    },
+    "sha256": "f61eb0d29de894dfdf7b47121fcd12fa50b867ebe5f3580d78e8bee2234c7cd1"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol107.pdf": {
+    "arquivo": "anexos/resolucoes/originais/79/7929baca21df1183d2c63a18663fdd6cc2ab7519a262726f9c24fd3c4409333c.pdf",
+    "bytes": 1402816,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol107.html": "Resolução CVM 107"
-    }
+    },
+    "sha256": "7929baca21df1183d2c63a18663fdd6cc2ab7519a262726f9c24fd3c4409333c"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol108.pdf": {
+    "arquivo": "anexos/resolucoes/originais/74/7449fa13315512b156457312fbb719da704a3df632a803a277f17c2644b90b87.pdf",
+    "bytes": 1988216,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol108.html": "Resolução CVM 108"
-    }
+    },
+    "sha256": "7449fa13315512b156457312fbb719da704a3df632a803a277f17c2644b90b87"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol109.pdf": {
+    "arquivo": "anexos/resolucoes/originais/79/795278ee3735a5977c546455457b03b9bfde42212e2091a426f5339eca4c3ff0.pdf",
+    "bytes": 3408695,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol109.html": "Resolução CVM 109"
-    }
+    },
+    "sha256": "795278ee3735a5977c546455457b03b9bfde42212e2091a426f5339eca4c3ff0"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol110.pdf": {
+    "arquivo": "anexos/resolucoes/originais/56/5695448f39e253eab3e3521e2f60bfb173c7a39dc666a46946e18e6e6757c7d9.pdf",
+    "bytes": 3129050,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol110.html": "Resolução CVM 110"
-    }
+    },
+    "sha256": "5695448f39e253eab3e3521e2f60bfb173c7a39dc666a46946e18e6e6757c7d9"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol111.pdf": {
+    "arquivo": "anexos/resolucoes/originais/7b/7b67627d492721e2ef98b905f40fd92eb18150ef8c2e04739b880cdab6e83e55.pdf",
+    "bytes": 1180185,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol111.html": "Resolução CVM 111"
-    }
+    },
+    "sha256": "7b67627d492721e2ef98b905f40fd92eb18150ef8c2e04739b880cdab6e83e55"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol112.pdf": {
+    "arquivo": "anexos/resolucoes/originais/8e/8e9392e747962d95c08ea2f11ba61791c44854c41cc3e89a9c541915b02b0ecd.pdf",
+    "bytes": 2734935,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol112.html": "Resolução CVM 112"
-    }
+    },
+    "sha256": "8e9392e747962d95c08ea2f11ba61791c44854c41cc3e89a9c541915b02b0ecd"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol113.pdf": {
+    "arquivo": "anexos/resolucoes/originais/f4/f41a0cc2858ccac4a6bb659594a1c94719e42cb4943001296513c5da9c158598.pdf",
+    "bytes": 3865051,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol113.html": "Resolução CVM 113"
-    }
+    },
+    "sha256": "f41a0cc2858ccac4a6bb659594a1c94719e42cb4943001296513c5da9c158598"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol114.pdf": {
+    "arquivo": "anexos/resolucoes/originais/bc/bc9a41985eb6ea05027d9242bab3025a965dcac114422addc5394b96c5c7e1fd.pdf",
+    "bytes": 1971158,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol114.html": "Resolução CVM 114"
-    }
+    },
+    "sha256": "bc9a41985eb6ea05027d9242bab3025a965dcac114422addc5394b96c5c7e1fd"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol115.pdf": {
+    "arquivo": "anexos/resolucoes/originais/03/034faf30ceae8a71308c5f45e8014dab3468dca49569d0f5fdca5b4417b2b348.pdf",
+    "bytes": 3539095,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol115.html": "Resolução CVM 115"
-    }
+    },
+    "sha256": "034faf30ceae8a71308c5f45e8014dab3468dca49569d0f5fdca5b4417b2b348"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol116.pdf": {
+    "arquivo": "anexos/resolucoes/originais/56/563c0162205abd5b24163a690f4167f98e2dfd668fbfe2b44346c1c5ecd5ae44.pdf",
+    "bytes": 2626347,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol116.html": "Resolução CVM 116"
-    }
+    },
+    "sha256": "563c0162205abd5b24163a690f4167f98e2dfd668fbfe2b44346c1c5ecd5ae44"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol117.pdf": {
+    "arquivo": "anexos/resolucoes/originais/ff/ffef9202246d8bea5b0e8dd3f85236b61bc023f48ebc6319a2fd0d9321de7e9a.pdf",
+    "bytes": 1909889,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol117.html": "Resolução CVM 117"
-    }
+    },
+    "sha256": "ffef9202246d8bea5b0e8dd3f85236b61bc023f48ebc6319a2fd0d9321de7e9a"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol118.pdf": {
+    "arquivo": "anexos/resolucoes/originais/67/677f14ba6b5bca134da7ad19bf027296843979795960399016f944a915360644.pdf",
+    "bytes": 1470097,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol118.html": "Resolução CVM 118"
-    }
+    },
+    "sha256": "677f14ba6b5bca134da7ad19bf027296843979795960399016f944a915360644"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol119.pdf": {
+    "arquivo": "anexos/resolucoes/originais/5b/5bcd3d650d55a69535332a2d14cebf63ffb691528d3dff61fc24b9f3cf19a193.pdf",
+    "bytes": 4830979,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol119.html": "Resolução CVM 119"
-    }
+    },
+    "sha256": "5bcd3d650d55a69535332a2d14cebf63ffb691528d3dff61fc24b9f3cf19a193"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol120.pdf": {
+    "arquivo": "anexos/resolucoes/originais/3b/3b549ad7fc4695ae7fe76219cede523c8173224f5de0df8f0bd9c774b026f768.pdf",
+    "bytes": 2268464,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol120.html": "Resolução CVM 120"
-    }
+    },
+    "sha256": "3b549ad7fc4695ae7fe76219cede523c8173224f5de0df8f0bd9c774b026f768"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol121.pdf": {
+    "arquivo": "anexos/resolucoes/originais/98/983bfbc3d6e2fa9ef1f749102cc4c5d92a7dc52bf0832932637fec23c3ca1ac9.pdf",
+    "bytes": 2852406,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol121.html": "Resolução CVM 121"
-    }
+    },
+    "sha256": "983bfbc3d6e2fa9ef1f749102cc4c5d92a7dc52bf0832932637fec23c3ca1ac9"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol122.pdf": {
+    "arquivo": "anexos/resolucoes/originais/0d/0da2f1ff8dfccaeabb09d4469c8892b2b115875217424658b0533513e9215480.pdf",
+    "bytes": 2014044,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol122.html": "Resolução CVM 122"
-    }
+    },
+    "sha256": "0da2f1ff8dfccaeabb09d4469c8892b2b115875217424658b0533513e9215480"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol123.pdf": {
+    "arquivo": "anexos/resolucoes/originais/5a/5abed8335e1ea9c8edfd9f6969837b5259500778281544a09bf4417d5b1197ca.pdf",
+    "bytes": 1043790,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol123.html": "Resolução CVM 123"
-    }
+    },
+    "sha256": "5abed8335e1ea9c8edfd9f6969837b5259500778281544a09bf4417d5b1197ca"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol124.pdf": {
+    "arquivo": "anexos/resolucoes/originais/65/65cd3c40e531698cdcf4bb1f41f11559353fba2e493ea14ce50405335c146b42.pdf",
+    "bytes": 2377721,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol124.html": "Resolução CVM 124"
-    }
+    },
+    "sha256": "65cd3c40e531698cdcf4bb1f41f11559353fba2e493ea14ce50405335c146b42"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol125.pdf": {
+    "arquivo": "anexos/resolucoes/originais/51/51b9a942a605a0f521cbf820c6cd493df58c66676cf6137daa6e28576cf13328.pdf",
+    "bytes": 1392197,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol125.html": "Resolução CVM 125"
-    }
+    },
+    "sha256": "51b9a942a605a0f521cbf820c6cd493df58c66676cf6137daa6e28576cf13328"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol126.pdf": {
+    "arquivo": "anexos/resolucoes/originais/53/5325d04b09395621c75aa381cce275d73c90733410237851d6677580f29fd0e6.pdf",
+    "bytes": 954171,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol126.html": "Resolução CVM 126"
-    }
+    },
+    "sha256": "5325d04b09395621c75aa381cce275d73c90733410237851d6677580f29fd0e6"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol127.pdf": {
+    "arquivo": "anexos/resolucoes/originais/45/45cc4bd0dbcf50a0b8835bbe553b1716a146de76ea8eca47c9da135a4a6d9c87.pdf",
+    "bytes": 964840,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol127.html": "Resolução CVM 127"
-    }
+    },
+    "sha256": "45cc4bd0dbcf50a0b8835bbe553b1716a146de76ea8eca47c9da135a4a6d9c87"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol128.pdf": {
+    "arquivo": "anexos/resolucoes/originais/51/51d25a3da4cb14f6399226b117e19f4cb837bcc8a6c044227c680491852d2400.pdf",
+    "bytes": 896079,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol128.html": "Resolução CVM 128"
-    }
+    },
+    "sha256": "51d25a3da4cb14f6399226b117e19f4cb837bcc8a6c044227c680491852d2400"
   },
   "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol129.pdf": {
     "fichas": {
