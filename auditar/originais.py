@@ -1,0 +1,79 @@
+"""Arquiva os documentos vinculados às fichas oficiais das resoluções da CVM."""
+import hashlib
+import json
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import date
+from pathlib import Path
+
+ROOT = Path("anexos/resolucoes")
+MANIFEST = ROOT / "manifesto.json"
+LIMIT = 48 * 1024 * 1024
+
+def collect(link):
+    if urllib.parse.urlsplit(link).hostname != "conteudo.cvm.gov.br":
+        raise ValueError("Host fora do portal CVM")
+    req = urllib.request.Request(link, headers={"User-Agent": "Acervo publico CVM-BR/1.0"})
+    with urllib.request.urlopen(req, timeout=50) as response:
+        if urllib.parse.urlsplit(response.geturl()).hostname != "conteudo.cvm.gov.br":
+            raise ValueError("Redirecionamento fora da fonte")
+        raw = response.read(LIMIT + 1)
+    if not raw or len(raw) > LIMIT:
+        raise ValueError("Arquivo vazio ou maior que o limite por objeto")
+    ext = Path(urllib.parse.unquote(urllib.parse.urlsplit(link).path)).suffix.lower()
+    if ext == ".pdf" and b"%PDF-" in raw[:1024]:
+        pass
+    elif ext in (".xlsx", ".docx") and raw.startswith(b"PK\x03\x04"):
+        pass
+    elif ext in (".xls", ".doc") and raw.startswith(bytes.fromhex("d0cf11e0a1b11ae1")):
+        pass
+    else:
+        raise ValueError("Formato exige conferência individual")
+    digest = hashlib.sha256(raw).hexdigest()
+    dest = ROOT / "originais" / digest[:2] / (digest + ext)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if not dest.exists():
+        dest.write_bytes(raw)
+    return {"sha256": digest, "bytes": len(raw), "arquivo": dest.as_posix()}
+
+def main():
+    ROOT.mkdir(parents=True, exist_ok=True)
+    state = json.loads(MANIFEST.read_bytes()) if MANIFEST.exists() else {}
+    links = {}
+    for line in Path("auditoria/conferencia-individual.jsonl").open(encoding="utf8"):
+        row = json.loads(line)
+        if "/legislacao/resolucoes/" not in row["fonte"]:
+            continue
+        for item in row.get("arquivos_oficiais", []):
+            links.setdefault(item["url"], {})[row["fonte"]] = item.get("rotulo")
+    if not links:
+        sys.exit("Nenhum documento identificado nas fichas")
+    today = date.today().isoformat()
+    blocked = None
+    for link, refs in links.items():
+        info = state.setdefault(link, {})
+        info["fichas"] = refs
+    todo = sorted(links, key=lambda u: (bool(state[u].get("sha256")), state[u].get("consulta",""), u))
+    for link in [u for u in todo if state[u].get("consulta") != today][:40]:
+        info = state[link]
+        try:
+            info.update(collect(link))
+            info.pop("erro", None)
+        except (ValueError, OSError) as exc:
+            info["erro"] = str(exc)
+            if getattr(exc, "code", None) in (403, 429, 503):
+                blocked = str(exc)
+        info["consulta"] = today
+        if blocked:
+            break
+        time.sleep(0.35)
+    MANIFEST.write_text(json.dumps(state, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf8")
+    print(sum(bool(v.get("sha256")) for v in state.values()), "arquivos com hash de", len(links), "URLs nas fichas")
+    if blocked:
+        sys.exit("Coleta interrompida pela fonte: " + blocked)
+
+if __name__ == "__main__":
+    main()

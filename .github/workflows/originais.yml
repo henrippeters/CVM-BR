@@ -1,0 +1,39 @@
+name: Arquivar originais das resoluções CVM
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '19 11 * * *'
+  push:
+    paths: [auditar/originais.py, .github/workflows/originais.yml]
+permissions:
+  contents: write
+concurrency: originais-resolucoes-cvm
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Baixar a edição corrente
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+      - name: Preservar documentos e manifesto por lote
+        run: |
+          set -euo pipefail
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          for lote in $(seq 1 60); do
+            status=0
+            python3 auditar/originais.py || status=$?
+            git add anexos/resolucoes
+            if ! git diff --cached --quiet; then
+              git commit -m "Arquivar documentos oficiais vinculados às resoluções CVM"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            else
+              exit "$status"
+            fi
+            if [[ "$status" != 0 ]]; then exit "$status"; fi
+          done
