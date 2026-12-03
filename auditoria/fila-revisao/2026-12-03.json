@@ -1,0 +1,452 @@
+[
+  {
+    "ato": "Resolução CVM 175",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol175.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol175consolid_Atualizacao247.pdf",
+    "sha256_oficial": "e92f4f18b399a63e92d7ebcf0c322f0a5b8fb2f8331d373e86a1b9be5b387466",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "prioridade de produto",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SEP/SRE 01/18",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep-sre/oc-sep-sre-n-1.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep-sre/anexos/OficioCircularN012018CVMSEPSRE.pdf",
+    "sha256_oficial": "3b590d94a61612ca2211aabfa83a0f19ba915c10e2a6bf5df07375e6fa93cbaa",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SEP 03/21",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/OC-SEP-0321.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0321.pdf",
+    "sha256_oficial": "dcf60154efb898ed7c78c2e6324c9fec25b64b824c10e7345f346a4fa325ac5b",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SEP 02/21",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0221.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/ocsep0221.pdf",
+    "sha256_oficial": "e845dfd18f850886600d8706c41e1012e284e968d4e6298c2a19d66e742f34f8",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular CVM/SEP 04/12",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0412.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0412.pdf",
+    "sha256_oficial": "dbca37539cce6edbe14ef0eb4b2013f1c7193955d5ac10dfa0eeaf722dcf187b",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SEP 04/21",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0421.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0421.pdf",
+    "sha256_oficial": "24e1ba4ffd8fd0a64592459a16355e3f42f42ea5cd33f561ca6d33a280fb8f64",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SEP 06/21",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0621.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0621.pdf",
+    "sha256_oficial": "213ce412d447f5bdb2fa420e8f6bac3725f8dada5a5936cc3a9c7abdc8ada51c",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SEP 06/26",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0626.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0626.pdf",
+    "sha256_oficial": "bb40e1d44ba15831d1722780137371c0260e4f91f56afa6f36b7d8896f00601f",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SEP 07/21",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0721.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0721.pdf",
+    "sha256_oficial": "9706079d3779c275f5b12e471ab524c546a7daf2be718c1df9edfeea0b581b0e",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular CVM/SEP 10/18",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1018.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-1018.pdf",
+    "sha256_oficial": "32650a6c1f9e66de3c423e59ff62421cf64a2e9695174e58bc67ef458374b62f",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular CVM/SIN/SNC 01/15",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0115.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0115.pdf",
+    "sha256_oficial": "a758a43b96fee1b25b32ca81c56e04ae8603aada6f7191dc2241e93ca8661cfa",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular CVM/SIN 01/14",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0114.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0114.pdf",
+    "sha256_oficial": "d3565aef4dd5183dfe3f225f5b0be7266cd49beef0c6634330a146d8f8c492df",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular CVM/SIN 02/14",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0214.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0214.pdf",
+    "sha256_oficial": "f6c2b08f4d72089a9bcab19a7ad6a25794db0cc96f72c48593fba6db5bf61a45",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular CVM/SIN 03/13",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0313.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0313.pdf",
+    "sha256_oficial": "fb9721fa8d0f54d87423a1b344cb8677f7d0d3b57534f3e28e9395ada7c504c0",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular CVM/SMI-SIN 03/17",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi-sin/oc-smi-sin-0317.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi-sin/anexos/Oficio_03_2017.pdf",
+    "sha256_oficial": "84de4dd985767d9be685e85a9e553d643ed21bd42d17ff5f9a6a142a5fb0b923",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular Conjunto CVM/SIN/SMI 04/19",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi-sin/oc-smi-sin-0419.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi-sin/anexos/oc-sin-smi-0419.pdf",
+    "sha256_oficial": "7c2aeb958a198d08cbdb2a817fd63dee4a1c10ff982750ec19a7de2273d0cf82",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular CVM/SMI 01/09",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi/oc-smi-0109.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/oc-smi-0109.pdf",
+    "sha256_oficial": "5a3793a51a83e69db504cd03b6b7eea72d605066d8bc1b562f11453bc9ccb85b",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SMI 02/2021",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi/oc-smi-0221.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/ocsmi0221.pdf",
+    "sha256_oficial": "6f5c538ab383d54d1a33fdc844851a2d8ee1d715e566adf2d9ac084270c4e59d",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular nº 3/2024/CVM/SMI",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi/oc-smi-0324.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/oc-smi-0324.pdf",
+    "sha256_oficial": "bb146658d788ae5228d6b2fabf2d85bb66f0abefbeb178048424abdc47b67441",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-circular CVM/SMI 08/19",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi/oc-smi-0819.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/ocsmi0819.pdf",
+    "sha256_oficial": "0a5bf07b8dfb95154fcb2edcbb6b07e650b288c760589578ea7fa0ff2ed2a0e9",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular Conjunto CVM/SNC/SSE/SIN 02/25",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sse/oc-conjunto-snc-sse-sin-0225.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sse/anexos/oc-conjunto-snc-sse-sin-0225.pdf",
+    "sha256_oficial": "285b090acf5dca78a66e96747b37974ba1f6ecf471141f8e89517afe63d7b005",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SSE/SNC 02/25",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sse/oc-sse-snc-0225.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sse/anexos/oc-sse-SNC-0225.pdf",
+    "sha256_oficial": "203a3f0aef639a5f6cc5883ad6a44718ccade755025a2172700f1eaa841066a0",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício-Circular CVM/SNC/GNA 01/18",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-01-2018.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/OFICIOCIRCULAR_CVM_SNC_GNA_N_01_18.pdf",
+    "sha256_oficial": "0618270845f6722141fc182ef676166d38ef2a57c6eda3e934d7785ef45dc114",
+    "mesmo_binario": true,
+    "comparacao": "pendente",
+    "prioridade": "revisão do acervo",
+    "pendencia": "Command '['tesseract', '/tmp/tmpi63y4cv2/p-06.png', '-', '-l', 'por', '--tessdata-dir', '/home/runner/work/CVM-BR/CVM-BR/_fonte/tessdata']' timed out after 300 seconds"
+  },
+  {
+    "ato": "Ofício-Circular CVM/SRE 01/13",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0113.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0113.pdf",
+    "sha256_oficial": "6b1ee3abcbc0bd5ed2f4b93c94303a45e475c765962800199a407459911f8b8b",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SRE 01/24",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0124.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0124.pdf",
+    "sha256_oficial": "51b58f732d5801c45712173c3286e4b044a82e06ebeab4af374511748aabb2f7",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SRE 03/22",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0322.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0322.pdf",
+    "sha256_oficial": "89195cda47cfa5bedcd6664d3d66232068c31ca8d8ce9f3977ffe27cfbbfe898",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SRE 05/24",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0524.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0524.pdf",
+    "sha256_oficial": "84246e3590d70c387a1a77a3d28cc8671c60bba2faa964980de79c1c9877302b",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SRE 09/23",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0923.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0923.pdf",
+    "sha256_oficial": "fe325b94bee5ef84cd99581062526c4667f900c9af8eb916b12692ef75fc93ec",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Ofício Circular CVM/SSE 04/25",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse1/oc-sse-0425.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sse1/anexos/oc-sse-0425.pdf",
+    "sha256_oficial": "7460d0b34915d22d14d16639dceecf33e52e99c0475aa81ce5aa47dcd8501935",
+    "mesmo_binario": true,
+    "comparacao": "pendente",
+    "prioridade": "revisão do acervo",
+    "pendencia": "Command '['tesseract', '/tmp/tmphfg241x1/p-2.png', '-', '-l', 'por', '--tessdata-dir', '/home/runner/work/CVM-BR/CVM-BR/_fonte/tessdata']' timed out after 300 seconds"
+  },
+  {
+    "ato": "Ofício Circular CVM/SSE 06/25",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse1/oc-sse-0625.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sse1/anexos/oc-sse-0625.pdf",
+    "sha256_oficial": "acd4a1726497cc56e89a45b66ecf7876e7ec98ac0ce15ec0e96269f3391d9b5c",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Portaria CVM/PTE Nº 110/2013",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2013_110.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2013_110.pdf",
+    "sha256_oficial": "e511aa9c355f9f0016d7b74ebaa27f67a3a240ac152f77203a02264cc6b61839",
+    "mesmo_binario": true,
+    "comparacao": "ocr_requer_revisao_visual",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 207",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol207.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol207.htm",
+    "sha256_oficial": "488274c8419c4fbb95e767bc1ef0447d847d745c27c49e8d68f18937a2366a24",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 208",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol208.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol208.htm",
+    "sha256_oficial": "30389f101d88aa4a0c0967a89a1a515f26cbe20ae470c62a6c173a2e739efe85",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 221",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol221.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol221.htm",
+    "sha256_oficial": "2371f1f498ec2b56b09249af1ada27980fe285de703fb052661ed3efe618dc39",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 222",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol222.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol222.htm",
+    "sha256_oficial": "7c413b21ef084cda482a7f766a41ab3042daf7290a5fc761261b55cca0cc755b",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 225",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol225.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol225.htm",
+    "sha256_oficial": "3e16c7b5626991f2e1e401d850949fb6f38575629f9472c1fa77fc4a5414f5e1",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 229",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol229.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol229.htm",
+    "sha256_oficial": "6b2320c16eeebf64635d7d4a6b74c8b27fffd060e3cf937fb9f4932ae87b3a3d",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 230",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol230.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol230.htm",
+    "sha256_oficial": "15eaf7228f46ff9ad031c2960f927b933bca8b1a9185086481bcc04bdfda1ddf",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 231",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol231.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol231.htm",
+    "sha256_oficial": "ce9cf1035a7e20eee89715305743efd1066a6b488d3d5f1f70bfeee88a81d624",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 232",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol232.html",
+    "original": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol232.pdf",
+    "sha256_oficial": "41b41d58af35c14056d36959b66e45afe3f98afb74c2342bda73ff1a235aa585",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 234",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol234.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol234.htm",
+    "sha256_oficial": "a7ea35ffdf0ecdabe1f8b5f3c8406552e6476c223cb8eeaf5cf4ac927298e395",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 236",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol236.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol236.htm",
+    "sha256_oficial": "a2c8efaef31c9fac3e96a946eaf1d02c80f264bd32ef4e3283e50fb478dd28fd",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 240",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol240.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol240.htm",
+    "sha256_oficial": "7409fc7dfab0b51c8abd47e55df3f7f1a00f10b2b7fcaa3ef402f0297664cbce",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 247",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol247.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol247.htm",
+    "sha256_oficial": "70f51e671f38f8957efa4a0b396513bbfd5ac11bd6356cff77102b90781debb1",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  },
+  {
+    "ato": "Resolução CVM 250",
+    "ficha": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol250.html",
+    "original": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol250.htm",
+    "sha256_oficial": "301724a92edb149a1405d5d8950b592687e701c1d46040681f4da3c382c8b92b",
+    "mesmo_binario": true,
+    "comparacao": "texto_divergente",
+    "prioridade": "revisão do acervo",
+    "pendencia": null
+  }
+]
