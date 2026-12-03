@@ -1,0 +1,24 @@
+{
+  "consulta": "2026-12-03",
+  "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol253.html",
+  "documento": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol253.htm",
+  "sha256": "1b615f7a8609bef57a352c684971bfe5d2a14768c858e8dbf0a1ab66ece84ffc",
+  "altera": "Resolução CVM 251/2026, art. 4º, parágrafo único",
+  "vigencia_253": "na publicação; data do DOU pendente de comprovação",
+  "vigencia_251_art4_caput": "2026-12-01",
+  "prazo_adaptacao_agencias": "2027-03-31",
+  "anexos_listados": [
+    {
+      "rotulo": "[HTML]",
+      "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol253.htm"
+    },
+    {
+      "rotulo": "[DOC]",
+      "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol253.docx"
+    },
+    {
+      "rotulo": "[PDF]",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol253.pdf"
+    }
+  ]
+}
