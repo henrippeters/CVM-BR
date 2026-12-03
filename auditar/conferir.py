@@ -5,6 +5,7 @@ import json
 import re
 import time
 import urllib.parse as url
+import urllib.error
 import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -22,8 +23,14 @@ def download(address):
     if url.urlsplit(address).hostname != "conteudo.cvm.gov.br":
         raise ValueError("Endereço fora do portal oficial")
     req = urllib.request.Request(address, headers={"User-Agent":"Pesquisa documental publica CVM-BR/1.0"})
-    with urllib.request.urlopen(req, timeout=35) as response:
-        return response.read()
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=35 + 10 * attempt) as response:
+                return response.read()
+        except (TimeoutError, urllib.error.URLError) as exc:
+            if not isinstance(getattr(exc, "reason", exc), TimeoutError) or attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
 
 def write(name, obj):
     path = OUT / name
