@@ -4667,201 +4667,315 @@
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol210consolid.docx": {
+    "arquivo": "anexos/resolucoes/originais/b6/b6124515036f934c8fd367e22ca9b1036991fa9599a65a4f9435c536de984f7a.docx",
+    "bytes": 139670,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol210.html": "[DOC]"
-    }
+    },
+    "sha256": "b6124515036f934c8fd367e22ca9b1036991fa9599a65a4f9435c536de984f7a"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol210consolid.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol210.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol211.docx": {
+    "arquivo": "anexos/resolucoes/originais/19/192876d6d8cbf68a269be7493782f89606fc633b1a4f8e38ab83235cf0dede34.docx",
+    "bytes": 116449,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol211.html": "[DOC]"
-    }
+    },
+    "sha256": "192876d6d8cbf68a269be7493782f89606fc633b1a4f8e38ab83235cf0dede34"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol211.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol211.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol212.docx": {
+    "arquivo": "anexos/resolucoes/originais/d2/d2dd68acf5a1e053f3087a3f37048a6c58fa150945f862abc3489bf7c3252af5.docx",
+    "bytes": 429846,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol212.html": "[DOC]"
-    }
+    },
+    "sha256": "d2dd68acf5a1e053f3087a3f37048a6c58fa150945f862abc3489bf7c3252af5"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol212.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol212.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol213.docx": {
+    "arquivo": "anexos/resolucoes/originais/b9/b93999dc5520c834d84e2e5a816991ebdb3f824ab9bbf06c9be26eb0ac07c781.docx",
+    "bytes": 113043,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol213.html": "[DOC]"
-    }
+    },
+    "sha256": "b93999dc5520c834d84e2e5a816991ebdb3f824ab9bbf06c9be26eb0ac07c781"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol213.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol213.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol214.docx": {
+    "arquivo": "anexos/resolucoes/originais/c5/c5aad814fa07e6056cdb8c556285fb806e0abffed2d112df6252b220ad16e737.docx",
+    "bytes": 164748,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol214.html": "[DOC]"
-    }
+    },
+    "sha256": "c5aad814fa07e6056cdb8c556285fb806e0abffed2d112df6252b220ad16e737"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol214.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol214.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol215consolid.docx": {
+    "arquivo": "anexos/resolucoes/originais/de/ded6b47306306f5ef9b4dd88adce23d6f7bcab61eed90e63ae245922e0990fb3.docx",
+    "bytes": 238554,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol215.html": "[DOC]"
-    }
+    },
+    "sha256": "ded6b47306306f5ef9b4dd88adce23d6f7bcab61eed90e63ae245922e0990fb3"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol215consolid.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol215.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol216consolid.docx": {
+    "arquivo": "anexos/resolucoes/originais/91/91e899130e362b418e9f8426477a8c99ac3beb383d56dc6e5f77ae721c300945.docx",
+    "bytes": 81147,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol216.html": "[DOC]"
-    }
+    },
+    "sha256": "91e899130e362b418e9f8426477a8c99ac3beb383d56dc6e5f77ae721c300945"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol216consolid.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol216.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol217.docx": {
+    "arquivo": "anexos/resolucoes/originais/fb/fb92042759b9cca0a439ba6daa562228b14c805bfaaa277542fec9131c0f1e12.docx",
+    "bytes": 189235,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol217.html": "[DOC]"
-    }
+    },
+    "sha256": "fb92042759b9cca0a439ba6daa562228b14c805bfaaa277542fec9131c0f1e12"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol217.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol217.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol218.docx": {
+    "arquivo": "anexos/resolucoes/originais/04/04941d10aa999763d2467e6362a61e0f018476e0198f28e8974ebc8132d90c87.docx",
+    "bytes": 910587,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol218.html": "[DOC]"
-    }
+    },
+    "sha256": "04941d10aa999763d2467e6362a61e0f018476e0198f28e8974ebc8132d90c87"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol218.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol218.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol219.docx": {
+    "arquivo": "anexos/resolucoes/originais/a3/a37e50953f4d4d135abe50c01254dc2a10b89907646b045d25c2e87f3382fe0d.docx",
+    "bytes": 94942,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol219.html": "[DOC]"
-    }
+    },
+    "sha256": "a37e50953f4d4d135abe50c01254dc2a10b89907646b045d25c2e87f3382fe0d"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol219.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol219.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol220.docx": {
+    "arquivo": "anexos/resolucoes/originais/42/42265fad7e571be27bb14e3b99d9cec132bc2696b7ea187bd7b05c30dae5c2b9.docx",
+    "bytes": 87177,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol220.html": "[DOC]"
-    }
+    },
+    "sha256": "42265fad7e571be27bb14e3b99d9cec132bc2696b7ea187bd7b05c30dae5c2b9"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol220.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol220.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol221.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol221.html": "Texto do ato publicado pela CVM"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol222.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol222.html": "Texto do ato publicado pela CVM"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol223.docx": {
+    "arquivo": "anexos/resolucoes/originais/4d/4d7eea584cdeaf635b38f45e383a5e4cf16cb9b964e476bad71d408fd913cead.docx",
+    "bytes": 149355,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol223.html": "[DOC]"
-    }
+    },
+    "sha256": "4d7eea584cdeaf635b38f45e383a5e4cf16cb9b964e476bad71d408fd913cead"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol223.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol223.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol224.docx": {
+    "arquivo": "anexos/resolucoes/originais/db/dbac86450c7197ce44df0972905aa64ba779636b35f5fa084507e3e63679ffc3.docx",
+    "bytes": 94622,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol224.html": "[DOC]"
-    }
+    },
+    "sha256": "dbac86450c7197ce44df0972905aa64ba779636b35f5fa084507e3e63679ffc3"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol224.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol224.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol225.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol225.html": "Texto do ato publicado pela CVM"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol226.docx": {
+    "arquivo": "anexos/resolucoes/originais/65/6516d7d30c7453bc019d1f1f9335ef9fb8c5eadb9e78ac2545947d45ac3a796e.docx",
+    "bytes": 103219,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol226.html": "[DOC]"
-    }
+    },
+    "sha256": "6516d7d30c7453bc019d1f1f9335ef9fb8c5eadb9e78ac2545947d45ac3a796e"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol226.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol226.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol227.docx": {
+    "arquivo": "anexos/resolucoes/originais/a6/a6a7cc6676652dcb2f6cf32b8683d93df50f26de616d70d9c5ef01770c8b137f.docx",
+    "bytes": 97574,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol227.html": "[DOC]"
-    }
+    },
+    "sha256": "a6a7cc6676652dcb2f6cf32b8683d93df50f26de616d70d9c5ef01770c8b137f"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol227.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol227.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol228.docx": {
+    "arquivo": "anexos/resolucoes/originais/19/1975fb2ef1d37e397a98ddc8f1e3f74c1b80bd7f609aad13402524bad96e06e2.docx",
+    "bytes": 91209,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol228.html": "[DOC]"
-    }
+    },
+    "sha256": "1975fb2ef1d37e397a98ddc8f1e3f74c1b80bd7f609aad13402524bad96e06e2"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol228.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol228.html": "[HTML]"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol229.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol229.html": "Texto do ato publicado pela CVM"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol230.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol230.html": "Texto do ato publicado pela CVM"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol231.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol231.html": "Texto do ato publicado pela CVM"
     }
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol233.docx": {
+    "arquivo": "anexos/resolucoes/originais/c1/c159177640e2fe3b7e48856e596d83b7ab54c18a0205f1c6d63edbe1104a5994.docx",
+    "bytes": 59560,
+    "consulta": "2026-12-03",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol233.html": "[DOC]"
-    }
+    },
+    "sha256": "c159177640e2fe3b7e48856e596d83b7ab54c18a0205f1c6d63edbe1104a5994"
   },
   "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol233.htm": {
+    "consulta": "2026-12-03",
+    "erro": "Formato exige conferência individual",
     "fichas": {
       "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol233.html": "[HTML]"
     }
