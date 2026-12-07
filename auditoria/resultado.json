@@ -1,14 +1,13 @@
 {
- "consulta": "2026-12-06",
+ "consulta": "2026-12-07",
  "arquivos": 2612,
  "arquivos_para_reparo": 0,
  "fichas_indexadas": 2612,
  "faltantes": 0,
  "por_redacao": {
   "texto_coincidente": 2567,
-  "ocr_requer_revisao_visual": 22,
-  "texto_divergente": 22,
-  "pendente": 1
+  "ocr_requer_revisao_visual": 23,
+  "texto_divergente": 22
  },
  "por_vigencia": {
   "revogacao_indicada_na_ficha": 1162,
