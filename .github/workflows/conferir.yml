@@ -4,7 +4,7 @@ on:
     - cron: '43 8 * * *'
   workflow_dispatch:
   push:
-    paths: [auditar/conferir.py, .github/workflows/conferir.yml]
+    paths: [auditar/conferir.py, .github/workflows/conferir.yml, 'acervo/**/*.md']
 permissions:
   contents: write
 concurrency: conferencia-cvm
