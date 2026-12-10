@@ -21,8 +21,8 @@ baixado_em: 2026-11-10
 COMISSÃO DE VALORES MOBILIÁRIOS
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Teixeira da Silva, nº 217, 8º e 9º andares - Paraíso - São Paulo/SP - CEP: 04002-905
-SCN Q.02 — BI. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
-www.cym.gov.br
+SCN Q.02 — Bl. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
+www.cvm.gov.br
 
 Ofício Circular nº 6/2026/CVM/SEP
 Rio de Janeiro, 2 de setembro de 2026.
@@ -32,7 +32,7 @@ Referência (FRE).
 
 Sr. Diretor de Relações com Investidores/Representante Legal,
 
-l. O presente Ofício Circular tem como objetivo informar às companhias abertas e
+1. O presente Ofício Circular tem como objetivo informar às companhias abertas e
 estrangeiras que, a partir de 03.10.2026, o quadro 6.1/2 (Controle e grupo econômico - Posição acionária)
 do Formulário de Referência (FRE) terá um novo layout, que facilitará a dinâmica de seu preenchimento,
 tornando-o mais responsivo.
@@ -51,10 +51,10 @@ Atendimento:
 5. Informamos que dúvidas referentes à utilização e funcionamento do Sistema
 Empresas.NET, assim como o relato de problemas ou dificuldades no envio de documentos,
 devem ser encaminhadas para a Superintendência de Atendimento de Listados da B3 ou
-endereçadas ao Suporte CVM, pelo e-mail: suporteexterno(Devm.gov.br.
+endereçadas ao Suporte CVM, pelo e-mail: suporteexterno@cvm.gov.br.
 
 6. O contato com a Superintendência de Atendimento de Listados pode ser feito pelo
-telefone (11) 2565-5063 ou por e-mail: emissores.empresas(Db3.com.br:
+telefone (11) 2565-5063 ou por e-mail: emissores.empresas@b3.com.br:
 
 a) Atendimento Normal: nos dias úteis, das 8h às 20h, pelo e-mail ou pelo telefone.
 
@@ -65,7 +65,7 @@ exclusivamente por e-mail.
 tratadas após às 8h do dia útil seguinte, exceto as relacionadas à disponibilidade do sistema para o
 recebimento de informações, as quais serão tratadas imediatamente.
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=procedimento trabalhar&acao origem=procedimento controlar&acao retorno=procedimento co... 1/2
+https://sei.cvm.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_co... 1/2
 
 02/09/2026, 10:33 SEI/CVM - 2806559 - Ofício-Circular
 Atenciosamente,
@@ -73,13 +73,14 @@ Atenciosamente,
 FERNANDO SOARES VIEIRA
 Superintendente de Relações com Empresas
 
-Q CVM 9) Documento assinado eletronicamente por Fernando Soares Vieira, Superintendente, em
-aesinadura 02/09/2026, às 10:24, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
+Documento assinado eletronicamente por Fernando Soares Vieira, Superintendente, em
+02/09/2026, às 10:24, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-eletrônica
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 2806559 e o código CRC 460340C7.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 2806559 and the "Código CRC" 460340C7.
 
 Referência: Processo nº 19957.014369/2026-76 Documento SEI nº 2806559
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=procedimento trabalhar&acao origem=procedimento controlar&acao retorno=procedimento co...
+https://sei.cvm.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_co...
 
-212
+2/2
