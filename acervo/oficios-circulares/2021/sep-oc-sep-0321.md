@@ -19,8 +19,8 @@ baixado_em: 2026-11-10
 COMISSÃO DE VALORES MOBILIÁRIOS
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP — CEP: 01333-010 — Brasil - Tel.: (11) 2146-2000
-SCN Q.02 — BI. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
-www.cym.gov.br
+SCN Q.02 — Bl. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
+www.cvm.gov.br
 
 Ofício Circular nº 3/2021-CVM/SEP
 Rio de Janeiro, 11 de maio de 2021.
@@ -67,14 +67,7 @@ Superintendente de Relações com Empresas
 Documento assinado eletronicamente por Fernando Soares Vieira, Superintendente, em
 11/05/2021, às 13:32, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-e
-il
-sei!
-
-assinatura LL
-eletrônica
-
-This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir autenticidade, and
-typing the "Código Verificador” 1259231 and the "Código CRC" E8AFOF32.
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 1259231 e o código CRC E8AF0F32.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 1259231 and the "Código CRC" E8AF0F32.
 
 Referência: Processo nº 19957.003983/2021-06 Documento SEI nº 1259231
