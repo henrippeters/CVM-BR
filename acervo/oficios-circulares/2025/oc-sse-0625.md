@@ -18,15 +18,14 @@ baixado_em: 2026-11-10
 
 11/09/2025, 14:00 SEI/CVM - 2418983 - Ofício-Circular
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=procedimento trabalhar&acao origem=procedimento controlar&acao retorno=procedimento co...
 
 COMISSÃO DE VALORES MOBILIÁRIOS
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP — CEP: 01333-010 — Brasil - Tel.: (11) 2146-2000
-SCN Q.02 — BI. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
-www.cym.gov.br
+SCN Q.02 — Bl. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
+www.cvm.gov.br
 
-Ofiício-Circular nº 6/2025/CVM/SSE
+Ofício-Circular nº 6/2025/CVM/SSE
 
 São Paulo, 11 de setembro de 2025.
 
@@ -49,22 +48,22 @@ títulos sejam constituídos com o regime fiduciário sobre o lastro e o patrim�
 o art. 26 da Lei nº 14.430/22.
 
 3. Dentre as condições estabelecidas no referido diploma legal para a instituição do
-regime fiduciário da operação de securitização, destaca-se aquela disposta no inciso II:
+regime fiduciário da operação de securitização, destaca-se aquela disposta no inciso III:
 
 Art. 26. O regime fiduciário será instituído mediante declaração unilateral da companhia
 securitizadora ao firmar termo de securitização, que, além de observar o disposto no art. 22
 desta Lei, deverá submeter-se às seguintes condições:
 
-()
+(...)
 
-II - nomeação de agente fiduciário, quando se tratar de emissões públicas, que seja
+III - nomeação de agente fiduciário, quando se tratar de emissões públicas, que seja
 instituição financeira ou entidade autorizada para esse fim pelo Banco Central do Brasil,
 para atuar em nome e no interesse dos titulares dos Certificados de Recebíveis, acompanhada
 da indicação de seus deveres, de suas responsabilidades e de sua remuneração, das hipóteses,
 das condições e da forma de sua destituição ou substituição e das demais condições de sua
 atuação, observada a regulamentação aplicável; e
 
-1/2
+https://sei.cvm.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_co... 1/2
 
 11/09/2025, 14:00 SEI/CVM - 2418983 - Ofício-Circular
 
@@ -87,14 +86,14 @@ podendo ser emitidos por Companhias Securitizadoras de capital fechado, sem regi
 CVM, e conduzidas por meio das plataformas registradas sob o regime da Resolução CVM nº
 88/22, desde que cumpridos os mesmos requisitos previstos nas referidas Lei e Resolução.
 
-(:)
+(...)
 
 36. Contudo, caso o título seja objeto de instituição do regime fiduciário de que trata o art. 26
-da Lei nº 14.430/22, esta SSE entende que o património separado instituído pode ser
+da Lei nº 14.430/22, esta SSE entende que o patrimônio separado instituído pode ser
 considerado o emissor para fins de atendimento dos limites de receita bruta da Resolução
 CVM nº 88/22.
 
-6. Por fim, em caso de dúvidas, esta SSE pode ser contatada pelo e-mail sse(Devm.gov.br.
+6. Por fim, em caso de dúvidas, esta SSE pode ser contatada pelo e-mail sse@cvm.gov.br.
 
 Atenciosamente,
 Bruno de Freitas Gomes
@@ -105,20 +104,9 @@ Documento assinado eletronicamente por Bruno de Freitas Gomes Condeixa Rodrigues
 Superintendente, em 11/09/2025, às 13:59, com fundamento no art. 6º do Decreto nº
 8.539, de 8 de outubro de 2015.
 
-Q CVM 7)
-assinatura
-
-eletrônica
-
-A [m] A autenticidade do documento pode ser conferida no site
-
-EL E https://sei.cvm.gov.br/conferir autenticidade, informando o código verificador 2418983 e o
-Emil código CRC C1F0F2B1.
-
-Earl This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir autenticidade,
-
-ob! and typing the "Código Verificador" 2418983 and the "Código CRC" CIFOF2BI.
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 2418983 e o código CRC C1F0F2B1.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 2418983 and the "Código CRC" C1F0F2B1.
 
 Referência: Processo nº 19957.009383/2021-43 Documento SEI nº 2418983
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=procedimento trabalhar&acao origem=procedimento controlar&acao retorno=procedimento co... 212
+https://sei.cvm.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_co... 2/2
