@@ -5,15 +5,16 @@
  "fichas_indexadas": 2613,
  "faltantes": 0,
  "por_redacao": {
-  "texto_coincidente": 2580,
-  "ocr_requer_revisao_visual": 13,
-  "ocr_conferido_visualmente": 8,
-  "texto_divergente": 9,
-  "pendente": 3
+  "texto_coincidente": 2586,
+  "ocr_conferido_visualmente": 19,
+  "texto_divergente": 3,
+  "ocr_requer_revisao_visual": 3,
+  "pendente": 2
  },
  "por_vigencia": {
   "revogacao_indicada_na_ficha": 1162,
-  "sem_revogacao_expressa_identificada_na_ficha": 1451
+  "sem_revogacao_expressa_identificada_na_ficha": 1450,
+  "indeterminada": 1
  },
  "categorias": {
   "resolucoes": {
