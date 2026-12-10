@@ -1,4 +1,5 @@
 """Auditoria das fichas e dos arquivos publicados pela CVM. Executar na raiz de CVM-BR."""
+import argparse
 import datetime as dt
 import hashlib
 import json
@@ -79,7 +80,7 @@ def verify(item):
         page=download(address)
         detail=conversor.ler_detalhe(page.decode("utf8"),address)
         if not detail or not detail["titulo"]: raise ValueError("Ficha oficial sem identificação")
-        row.update(titulo=detail["titulo"],hash_ficha=hashlib.sha256(page).hexdigest(),
+        row.update(titulo=detail["titulo"],data_ato=detail["data"],ementa=detail["ementa"],temas=detail["temas"],hash_ficha=hashlib.sha256(page).hexdigest(),
                    publicacao=detail["publicacao"],notas=detail["notas"],revogada_por=detail["revogada_por"],
                    arquivos_oficiais=detail["arquivos"],revogada_acervo=local.get("revogada_acervo"))
         explicit=detail["revogada"]
@@ -127,6 +128,7 @@ def verify(item):
                 return row
         body,ocr=conversor.converter(selected["url"],file)
         if len(normalized(body))<40: raise ValueError("Arquivo sem texto comparável")
+        row["extracao_ocr"] = ocr
         row["clausulas_temporais"]=[x.strip()[:1100] for x in body.splitlines() if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad",x,re.I)][:25]
         row["redacao"]=("ausente_no_acervo" if not local else "ocr_requer_revisao_visual" if ocr or local.get("ocr")
                         else "texto_coincidente" if normalized(body)==normalized(local["texto"])
@@ -150,7 +152,7 @@ def verify(item):
         row["pendencia"]=str(ex)
     return row
 
-def main():
+def main(manter=False):
     local={}; invalid=[]
     for path in Path("acervo").glob("*/*/*.md"):
         try:
@@ -162,7 +164,7 @@ def main():
             continue
         local[r["fonte"]]=r
     write("arquivos-para-reparo.json",invalid)
-    if not local: raise ValueError("Acervo vazio")
+    if not local and not manter: raise ValueError("Acervo vazio")
     indexed={}; diagnostics={}
     for series in conversor.CATEGORIAS:
         try:
@@ -173,16 +175,24 @@ def main():
     write("sem-correspondencia-no-indice.json",sorted(local.keys()-indexed.keys()))
     keys=sorted(local.keys()|indexed.keys()); rows=[]
     # Uma falha geral de acesso exige nova consulta, sem repetir milhares de pedidos recusados.
+    if not indexed and not local: raise ValueError("Índice e acervo vazios")
     if not indexed:
         try:download(next(iter(local)))
         except Exception as ex:
             rows=[{"fonte":k,"arquivo_acervo":local[k]["path"],"redacao":"pendente","vigencia":"indeterminada","consulta":TODAY,"pendencia":"Portal indisponível na coleta: "+str(ex)} for k in keys]
     if not rows:
         with ThreadPoolExecutor(3) as pool: rows=list(pool.map(verify,((k,local.get(k,{})) for k in keys)))
+    if manter:
+        from manutencao import sincronizar
+        rows = sincronizar(rows, local, indexed, diagnostics, invalid)
+        write("faltantes.json", {r["fonte"]: indexed.get(r["fonte"]) for r in rows if not r.get("arquivo_acervo")})
     with (OUT/"conferencia-individual.jsonl").open("w",encoding="utf8") as f:
         for row in rows:f.write(json.dumps(row,ensure_ascii=False)+"\n")
-    report=dict(consulta=TODAY,arquivos=len(local)+len(invalid),arquivos_para_reparo=len(invalid),fichas_indexadas=len(indexed),faltantes=len(indexed.keys()-local.keys()),
+    report=dict(consulta=TODAY,arquivos=sum(bool(r.get("arquivo_acervo")) for r in rows)+len(invalid),arquivos_para_reparo=len(invalid),fichas_indexadas=len(indexed),faltantes=sum(r["fonte"] in indexed and not r.get("arquivo_acervo") for r in rows),
                 por_redacao=dict(Counter(r["redacao"] for r in rows)),por_vigencia=dict(Counter(r["vigencia"] for r in rows)),categorias=diagnostics)
     write("resultado.json",report)
     print(json.dumps(report,ensure_ascii=False))
-if __name__=="__main__":main()
+if __name__=="__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--manter", action="store_true")
+    main(parser.parse_args().manter)

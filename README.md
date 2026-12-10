@@ -29,3 +29,9 @@ As [portarias institucionais](auditoria/portarias-institucionais/) e as [portari
 A [conferência individual](auditoria/conferencia-individual.jsonl) registra a fonte por ficha. Para as diferenças de extração e seleção de documentos, consulte a [reconciliação](auditoria/reconciliacao/), inclusive as 14 resoluções cuja ficha oferece uma justificativa regulatória separada. Os [23 originais digitalizados](auditoria/ocr/originais.json) permitem verificar as transcrições por OCR. A [Resolução 175 e seus anexos](anexos/resolucao-175/) incluem o PDF consolidado com a atualização 247 e os documentos avulsos.
 
 Os [nove ofícios conferidos com os documentos principais](auditoria/reconciliacao/oficios-e-anexos.json) também têm os PDFs oficiais arquivados.
+
+## Manutenção diária das nove séries oficiais
+
+Às 05h43 de Brasília, o [fluxo diário](.github/workflows/conferir.yml) percorre o catálogo da CVM. Uma nova ficha ou mudança no arquivo oficial atualiza o texto pesquisável em `acervo/` e preserva o original por SHA-256 em `anexos/manutencao/`. A conferência registra a publicação, o indicador de revogação, o ato revogador informado e as cláusulas temporais encontradas. Para aplicar uma regra em uma data específica, verifique o dispositivo, eventuais regras transitórias e os atos modificadores.
+
+Cada atualização é relida na fonte antes do commit. Uma falha de coleta, colisão de identidade ou nova digitalização que exija revisão interrompe a publicação do lote. O GitHub Actions registra a falha e a próxima execução retoma da última edição publicada. O teste de integração usa uma fonte controlada e um remoto Git temporário. O [relatório geral](auditoria/resultado.json) e a [conferência por ficha](auditoria/conferencia-individual.jsonl) identificam a edição conferida.
