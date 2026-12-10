@@ -21,8 +21,8 @@ baixado_em: 2026-11-10
 COMISSÃO DE VALORES MOBILIÁRIOS
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP — CEP: 01333-010 — Brasil - Tel.: (11) 2146-2000
-SCN Q.02- BI. A— Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 - Brasil -Tel.: (61) 3327-2030/2031
-www cym.gov.br
+SCN Q.02- Bl. A— Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 - Brasil -Tel.: (61) 3327-2030/2031
+www.cvm.gov.br
 
 Ofício-Circular-Conjunto nº 2/2025/CVM/SSE/SNC
 São Paulo e Rio de Janeiro, 21 de maio de 2025.
@@ -34,7 +34,7 @@ Assunto: Complemento ao Ofício-Circular-Conjunto nº 1/2025/CVM/SSE/SNC - distr
 Prezados(as),
 
 1. O presente Ofício-Circular-Conjunto tem como objetivo complementar as manifestações da Superintendência de Supervisão de
-Securitização (SSE) ec da Superintendência de Normas Contábeis c Auditoria (SNC), contidas no Ofício-Circular-Conjunto nº
+Securitização (SSE) e da Superintendência de Normas Contábeis e Auditoria (SNC), contidas no Ofício-Circular-Conjunto nº
 1/2025/CVM/SSE/SNC (“OCC 1/25”), acerca da adequada política de distribuição de rendimentos dos Fundos de Investimento nas Cadeias
 Produtivas do Agronegócio - FIAGRO, considerando as disposições da Lei nº 8.668, da Resolução CVM nº 39 e do Anexo Normativo VI à
 Resolução CVM nº 175.
@@ -63,36 +63,35 @@ utilizando os mesmos critérios que seriam utilizados caso o resultado fosse pro
 exemplo, pode-se citar que o administrador do FIAGRO não deverá distribuir resultados sobre as variações de cotas de fundos investidos que sejam
 provenientes de alteração do valor justo dos ativos desses fundos.
 
-5. Em caso de dúvidas, a SSE pode ser contatada pelo e-mail sse(Devm.gov.br.
+5. Em caso de dúvidas, a SSE pode ser contatada pelo e-mail sse@cvm.gov.br.
 Atenciosamente,
-Cynthia Barião da Fonseca Braga Osvaldo Zanetti Favero Junior
-Gerente de Securitização e Agronegócio - GSEC-1 Gerente de Normas Contábeis - GNC
-Bruno de Freitas Gomes Paulo Roberto Gonçalves Ferreira
-Superintendente de Securitização e Agronegócio - SSE Superintendente de Normas Contábeis e de Auditoria - SNC
+Cynthia Barião da Fonseca Braga
+Gerente de Securitização e Agronegócio - GSEC-1
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=2441852&infra siste... 1/2
+Osvaldo Zanetti Favero Junior
+Gerente de Normas Contábeis - GNC
+
+Bruno de Freitas Gomes
+Superintendente de Securitização e Agronegócio - SSE
+
+Paulo Roberto Gonçalves Ferreira
+Superintendente de Normas Contábeis e de Auditoria - SNC
+
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=2441852&infra_siste... 1/2
 
 21/05/2025, 15:10 SEI/CVM - 2308230 - Ofício-Conjunto
 
-Q CVM 9) Documento assinado eletronicamente por Bruno de Freitas Gomes Condeixa Rodrigues, Superintendente, em 21/05/2025, às 09:32, com
+Documento assinado eletronicamente por Bruno de Freitas Gomes Condeixa Rodrigues, Superintendente, em 21/05/2025, às 09:32, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-free edlbs fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
+Documento assinado eletronicamente por Cynthia Bariao da Fonseca Braga, Gerente, em 21/05/2025, às 09:36, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-Q CVM 2) Documento assinado eletronicamente por Cynthia Bariao da Fonseca Braga, Gerente, em 21/05/2025, às 09:36, com fundamento no art. 6º
+Documento assinado eletronicamente por Osvaldo Zanetti Favero Junior, Gerente, em 21/05/2025, às 09:42, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-Er li do Decreto nº 8.539, de 8 de outubro de 2015.
+Documento assinado eletronicamente por Paulo Roberto Gonçalves Ferreira, Superintendente, em 21/05/2025, às 14:56, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-Q CvM 2) Documento assinado eletronicamente por Osvaldo Zanetti Favero Junior, Gerente, em 21/05/2025, às 09:42, com fundamento no art. 6º do
-
-Er gs Decreto nº 8.539, de 8 de outubro de 2015.
-
-Q CVM 9) Documento assinado eletronicamente por Paulo Roberto Gonçalves Ferreira, Superintendente, em 21/05/2025, às 14:56, com fundamento
-
-free edlbs no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
-
-& This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir. autenticidade, and typing the "Código Verificador" 2308230 and the
-"Código CRC" A383FF7D.
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 2308230 e o código CRC A383FF7D.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 2308230 and the "Código CRC" A383FF7D.
 
 Referência: Processo nº 19957.009383/2021-43 Documento SEI nº 2308230
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=2441852&infra siste... 2/2
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=2441852&infra_siste... 2/2
