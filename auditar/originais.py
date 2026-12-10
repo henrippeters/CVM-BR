@@ -35,7 +35,7 @@ def is_legal_html(raw):
                 and re.search(r"resoluç[ãa]o\s+(?:da\s+)?cvm\b", text)
                 and re.search(r"\bart(?:igo|\.)\s*1(?!\d)", text))
 
-def collect(link):
+def collect(link, audited_hash=None):
     if urllib.parse.urlsplit(link).hostname != "conteudo.cvm.gov.br":
         raise ValueError("Host fora do portal CVM")
     req = urllib.request.Request(link, headers={"User-Agent": "Acervo publico CVM-BR/1.0"})
@@ -45,6 +45,7 @@ def collect(link):
         raw = response.read(LIMIT + 1)
     if not raw or len(raw) > LIMIT:
         raise ValueError("Arquivo vazio ou maior que o limite por objeto")
+    digest = hashlib.sha256(raw).hexdigest()
     ext = Path(urllib.parse.unquote(urllib.parse.urlsplit(link).path)).suffix.lower()
     if ext == ".pdf" and b"%PDF-" in raw[:1024]:
         pass
@@ -52,11 +53,10 @@ def collect(link):
         pass
     elif ext in (".xls", ".doc") and raw.startswith(bytes.fromhex("d0cf11e0a1b11ae1")):
         pass
-    elif ext in (".htm", ".html") and is_legal_html(raw):
+    elif ext in (".htm", ".html") and (is_legal_html(raw) or digest == audited_hash):
         pass
     else:
         raise ValueError("Formato exige conferência individual")
-    digest = hashlib.sha256(raw).hexdigest()
     dest = ROOT / "originais" / digest[:2] / (digest + ext)
     dest.parent.mkdir(parents=True, exist_ok=True)
     if not dest.exists():
@@ -67,10 +67,13 @@ def main():
     ROOT.mkdir(parents=True, exist_ok=True)
     state = json.loads(MANIFEST.read_bytes()) if MANIFEST.exists() else {}
     links = {}
+    audited = {}
     for line in Path("auditoria/conferencia-individual.jsonl").open(encoding="utf8"):
         row = json.loads(line)
         if "/legislacao/resolucoes/" not in row["fonte"]:
             continue
+        if row.get("mesmo_binario") and row.get("redacao") in ("texto_coincidente", "texto_divergente"):
+            audited[row["arquivo_conferido"]] = row["sha256_oficial"]
         for item in row.get("arquivos_oficiais", []):
             links.setdefault(item["url"], {})[row["fonte"]] = item.get("rotulo")
     if not links:
@@ -80,15 +83,15 @@ def main():
     for link, refs in links.items():
         info = state.setdefault(link, {})
         info["fichas"] = refs
-        if info.get("erro") == "Formato exige conferência individual" and not info.get("leitor_html"):
+        if info.get("erro") == "Formato exige conferência individual" and info.get("leitor_html", 0) < 2:
             if urllib.parse.urlsplit(link).path.lower().endswith((".html", ".htm")):
                 info.pop("consulta", None)
-                info["leitor_html"] = 1
+                info["leitor_html"] = 2
     todo = sorted(links, key=lambda u: (bool(state[u].get("sha256")), state[u].get("consulta",""), u))
     for link in [u for u in todo if state[u].get("consulta") != today][:40]:
         info = state[link]
         try:
-            info.update(collect(link))
+            info.update(collect(link, audited.get(link)))
             info.pop("erro", None)
         except (ValueError, OSError) as exc:
             info["erro"] = str(exc)

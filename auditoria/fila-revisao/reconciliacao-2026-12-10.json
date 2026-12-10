@@ -1,0 +1,20 @@
+[
+  {
+    "ato": "Resolução CVM 208",
+    "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol208.htm",
+    "sha256": "30389f101d88aa4a0c0967a89a1a515f26cbe20ae470c62a6c173a2e739efe85",
+    "resultado": "Binário oficial idêntico. Transcrições equivalentes na sequência de palavras, números e sinais após remoção de marcadores Markdown de ênfase e separadores horizontais. Transcrição ajustada à extração oficial."
+  },
+  {
+    "ato": "Resolução CVM 229",
+    "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol229.htm",
+    "sha256": "6b2320c16eeebf64635d7d4a6b74c8b27fffd060e3cf937fb9f4932ae87b3a3d",
+    "resultado": "Binário oficial idêntico. Transcrições equivalentes na sequência de palavras, números e sinais após remoção de marcadores Markdown de ênfase e separadores horizontais. Transcrição ajustada à extração oficial."
+  },
+  {
+    "ato": "Resolução CVM 250",
+    "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol250.htm",
+    "sha256": "301724a92edb149a1405d5d8950b592687e701c1d46040681f4da3c382c8b92b",
+    "resultado": "Binário oficial idêntico. Transcrições equivalentes na sequência de palavras, números e sinais após remoção de marcadores Markdown de ênfase e separadores horizontais. Transcrição ajustada à extração oficial."
+  }
+]
