@@ -24,9 +24,9 @@ COMISSÃO DE VALORES MOBILIÁRIOS
 
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP — CEP: 01333-010 — Brasil - Tel.: (11) 2146-2000
-SCN Q.02 — BI. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
+SCN Q.02 — Bl. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
 
-www.cym.gov.br
+www.cvm.gov.br
 
 Ofício Circular nº 7/2021-CVM/SEP
 
@@ -34,21 +34,15 @@ Rio de Janeiro, 31 de dezembro 2021.
 
 Assunto: Atualizações do Sistema Central de Inteligência Corporativa - CICORP — dezembro/2021.
 
-1.
-
 Senhor Diretor de Relações com Investidores/Representante Legal,
 
-O presente Ofício-Circular tem como objetivo informar às companhias abertas que foi
+1. O presente Ofício-Circular tem como objetivo informar às companhias abertas que foi
 
 disponibilizada em 20/12/2021 uma nova versão do Sistema Central de Inteligência Corporativa —
 CICORP (“CICORP”), cujos detalhes dos ajustes poderão ser consultados através do manual do sistema
 para emissores de ações disponível ao usuário no endereço https://cicorp.bmfbovespa.com.br/.
 
-2.
-
-3.
-
-A nova versão do CICORP contempla as seguintes entregas:
+2. A nova versão do CICORP contempla as seguintes entregas:
 
 a) Criação das perguntas de eleição de presidente e eleição de vice-presidente do
 conselho de administração, ambas com texto fixo em português.
@@ -66,21 +60,21 @@ d) Disponibilização de um mecanismo que não permitirá ao Emissor combinar as
 perguntas do tipo 12-A, 12-B ou 12-C do Anexo 21-F da ICVM 481 entre si num mesmo
 boletim.
 
-Antes da nova versão do CICORP de que trata este Ofício Circular, o CICORP já contava
+3. Antes da nova versão do CICORP de que trata este Ofício Circular, o CICORP já contava
 
 com uma série de melhorias implementadas desde 2016, quando foi disponibilizado o voto a distância. São
 
 elas:
 
-e Em 2017, foi liberada a criação de boletins de voto a distância em inglês e foi
+• Em 2017, foi liberada a criação de boletins de voto a distância em inglês e foi
 erradicado o cadastro de “AGOE”, passando o sistema a receber cadastros
 distintos de AGE e AGO.
 
-e Em 2018, foi disponibilizada a integração com o sistema Empresas.NET para
+• Em 2018, foi disponibilizada a integração com o sistema Empresas.NET para
 upload automático do boletim de voto a partir de cadastros e alterações no
 CICORP. Também houve uma adaptação do sistema à Instrução CVM 594/2017,
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=1493094&infra siste...
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=1493094&infra_siste...
 
 1/2
 
@@ -89,19 +83,19 @@ https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao orig
 o qual passou a permitir a distribuição igualitária e automática de percentual de
 voto.
 
-e Em 2019, foi liberada uma funcionalidade opcional no CICORP que permite ao
+• Em 2019, foi liberada uma funcionalidade opcional no CICORP que permite ao
 Emissor trazer informações a respeito dos votos aceitos e considerados para a
 assembleia. Também foi disponibilizada uma consulta por arquivo aos Agentes
 de Custódia com o status do voto a qualquer momento.
 
-* Em 2020, o sistema CICORP passou a permitir o cadastro de assembleias de FII.
+• Em 2020, o sistema CICORP passou a permitir o cadastro de assembleias de FII.
 
-e No primeiro semestre de 2021, foram disponibilizadas 4 (quatro) novas
+• No primeiro semestre de 2021, foram disponibilizadas 4 (quatro) novas
 deliberações com texto fixo a partir das deliberações 11, 13, 14 e 15 do Anexo
 21-F da Instrução 481. Além disso, a data de início de voto passou a ser calculada
 automaticamente pelo sistema, sendo sempre igual à data de aprovação do
 boletim e o campo de informações adicionais passou a ter seu preenchimento
-obrigatório e foi adaptado conforme o $2º do artigo 21-F da Instrução 481.
+obrigatório e foi adaptado conforme o §2º do artigo 21-F da Instrução 481.
 
 4. Para a próxima versão do CICORP, está em estudo a disponibilização, aos Agentes de
 Custódia, de mais um mecanismo de resposta para perguntas de voto múltiplo. A proposta é que o sistema
@@ -113,7 +107,7 @@ ele contratado.
 encaminhadas para a equipe de atendimento da Central Depositária.
 
 6. O contato da equipe de atendimento da Central Depositária pode ser feito pelo telefone (11)
-2565-5042 (ou por e-mail: depositaria.listados(mb3.com.br).
+2565-5042 (ou por e-mail: depositaria.listados@b3.com.br).
 Atenciosamente,
 
 FERNANDO SOARES VIEIRA
@@ -122,13 +116,11 @@ Superintendente de Relações com Empresas
 Documento assinado eletronicamente por Fernando Soares Vieira, Superintendente, em
 31/12/2021, às 10:17, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-seil a
-
-assinatura
-eletrônica
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 1419105 e o código CRC 1935231B.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 1419105 and the "Código CRC" 1935231B.
 
 Referência: Processo nº 19957.010676/2021-73 Documento SEI nº 1419105
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=1493094&infra siste...
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=1493094&infra_siste...
 
-212
+2/2
