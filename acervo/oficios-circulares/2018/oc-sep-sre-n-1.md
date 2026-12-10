@@ -45,16 +45,16 @@ de Valores Mobiliários em uma das duas formas previstas no item 1 do OFÍCIO-
 CIRCULAR Nº 01/2017/CVM/SRE.
 
 A funcionalidade, desenvolvida em parceria com a B3 S.A — Brasil, Bolsa, Balcão
-(“B3?), objetiva facilitar o cumprimento das exigências decorrentes dos processos dos
+(“B3”), objetiva facilitar o cumprimento das exigências decorrentes dos processos dos
 registros acima mencionados.
 
 Nos casos em que se esteja solicitando o registro inicial de companhia aberta o
 download do Sistema Empresas.NET, para preenchimento e envio dos documentos,
 pode ser feito pela página da CVM na rede mundial de computadores
-(http://www.cym.gov.br, seção INFORMAÇÕES DE REGULADOS, Companhias,
+(http://www.cvm.gov.br, seção INFORMAÇÕES DE REGULADOS, Companhias,
 Empresas.NET ou por meio da Central de Sistemas, Informações sobre Companhias,
 Programas de envio de documentos - Downloads), bem como pela página da B3
-(http://www. bmfbovespa.com.br, seção SERVIÇOS, Serviços para empresas, Sistema
+(http://www.bmfbovespa.com.br, seção SERVIÇOS, Serviços para empresas, Sistema
 Empresas.NET).
 
 Após a instalação do Sistema Empresas.NET será necessária a utilização de login e
@@ -75,7 +75,7 @@ A solicitação de login, senha e código para o envio, por meio do Sistema
 Empresas.NET, dos documentos relativos aos requerimentos de registro de companhia
 aberta e/ou de distribuição pública de valores mobiliários deverá ser feita pelo Diretor
 de Relações com Investidores (“DRI”) ou procurador por ele designado, através do
-envio das informações abaixo para o e-mail suporteexterno(Devm.gov.br:
+envio das informações abaixo para o e-mail suporteexterno@cvm.gov.br:
 
 Referência: Solicitação de autorização para o envio de documentos por meio do Sistema
 Empresas.NET (companhia solicitando registro de companhia aberta)
@@ -94,7 +94,7 @@ login, a senha e o código (todos provisórios) da companhia perante a CVM.
 2. Criando a companhia no Sistema Empresas.NET
 
 A companhia deverá acessar no menu a função “Novo emissor” e selecionar, no campo
-“Empresa” da aba “Novo Formulário”, a opção “Incluir Nova Empresa”.
+‘Empresa’ da aba ‘Novo Formulário’, a opção “Incluir Nova Empresa”.
 
 Será disponibilizada a tela “Novo Emissor” onde devem ser preenchidos os dados da
 companhia, bem como o código provisório disponibilizado pela CVM.
@@ -117,10 +117,10 @@ utilização do login fornecido pela CVM.
 Durante o processo de análise do pedido de registro de companhia aberta e/ou de
 distribuição pública de valores mobiliários, os documentos poderão ser reapresentados
 
-por meio do Sistema Empresas.NET para eventual cumprimento de exigências ou |
+por meio do Sistema Empresas.NET para eventual cumprimento de exigências ou
 aprimoramentos.
 
-Sede: Rua Sete de Setembro, 111 / 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http: //www.cvm.gov.br
+Sede: Rua Sete de Setembro, 111 / 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www.cvm.gov.br
 Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
 Superintendência Regional de Brasília: SCN Q. 02 - Bl. A - Ed. Corporate Financial Center - S-404 - 4º Andar - CEP: 70712-900 - Brasília - DF - Brasil - Tel.: (61) 33272030/33272031
 
@@ -142,9 +142,11 @@ Superintendência de Acompanhamento de Empresas e Ofertas de Valores Mobiliário
 de Renda Variável da B3 pelos telefones: (11) 2565-7258/7084.
 
 Atenciosamente,
-FERNANDO SOARES VIEIRA DOV RAWE
-Superintendente de Relações com Superintendente de Registro de Valores
-Empresas Mobiliários
+FERNANDO SOARES VIEIRA
+Superintendente de Relações com Empresas
+
+DOV RAWET
+Superintendente de Registro de Valores Mobiliários
 
 Sede: Rua Sete de Setembro, 111 / 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www.cvm.gov.br
 Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
