@@ -18,7 +18,7 @@ baixado_em: 2026-11-10
 COMISSÃO DE VALORES MOBILIÁRIOS
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP - CEP: 01333-010 — Brasil - Tel.: (11) 2146-2000
-SCN Q.02 — BI. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 - Brasil -Tel.: (61) 3327-
+SCN Q.02 — Bl. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 - Brasil -Tel.: (61) 3327-
 2030/2031
 www.cvm.gov.br
 
@@ -48,21 +48,13 @@ equipes responsáveis pelo envio de informações por meio do sistema.
 
 Atenciosamente,
 
-eil Documento assinado eletronicamente por Fernando Soares Vieira,
-«Dus Ro | Superintendente, em 17/12/2018, às 18:10, com fundamento no art. 6º,S 1º, do
-Decreto nº 8.539, de 8 de outubro de 2015.
+Ofício-Circular 10 (0655318)    SEI 19957.011132/2018-23 / pg. 1
 
-assinatura
-eletrônica
+Documento assinado eletronicamente por Fernando Soares Vieira, Superintendente, em 17/12/2018, às 18:10, com fundamento no art. 6º, § 1º, do Decreto nº 8.539, de 8 de outubro de 2015.
 
-3] A autenticidade do documento pode ser conferida no site
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 0655318 e o código CRC F0D3C50C.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 0655318 and the "Código CRC" F0D3C50C.
 
-+ https://sei.cvm.gov.br/conferir autenticidade, informando o código verificador
-ir 0655318 e o código CRC FOD3C50C.
+Referência: Processo nº 19957.011132/2018-23    Documento SEI nº 0655318
 
-+4 This document's authenticity can be verified by accessing
-
-https://sei.cum.gov.briconferir autenticidade, and typing the "Código Verificador" 0655318 and the
-"Código CRC" FOD3C50C.
-
-Referência: Processo nº 19957.011132/2018-23 Documento SEI nº 0655318
+Ofício-Circular 10 (0655318)    SEI 19957.011132/2018-23 / pg. 2
