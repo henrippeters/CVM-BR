@@ -17,7 +17,7 @@ baixado_em: 2026-11-10
 
 COMISSÃO DE VALORES MOBILIÁRIOS
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares — Centro — Rio de Janeiro - RJ— CEP: 20050-901 -- Brasil
-Tel.: (21) 3554-8686 - www.cym.gov.br
+Tel.: (21) 3554-8686 - www.cvm.gov.br
 
 OFÍCIO-CIRCULAR/CVM/SNC/GNA/n.º 01/2018
 
@@ -60,9 +60,7 @@ conforme previsão constante do art. 18 da Instrução CVM n.º 308/99.
 Alertamos, ainda, que o Anexo VI à Instrução CVM nº 308/99 foi alterado pela
 Instrução CVM nº 591/17, com a eliminação do item 8 (Educação Continuada). Assim, seja
 no envio via formulário ou no upload de documentos, não há mais a necessidade de informar
-Os cursos e treinamentos realizados no ano de competência do informeé j
-
-CVM Comissão de Valores Mobiliários
+os cursos e treinamentos realizados no ano de competência do informe.
 
 2. Atualização Cadastral (Instrução CVM n.º 510/11)
 
@@ -107,16 +105,14 @@ declaração negativa (se for o caso) deve ser feita no ambiente CFC do SISCOAF.
 impede que o auditor com registro na CVM possa espontaneamente, e em caráter
 suplementar, tambéni enviar comunicações suspeitas ou declaração negativa para o segmento
 
-CVM do SISCOAF. /
-
-CVM Comissão de Valores Mobiliários
+CVM do SISCOAF.
 
 4. Programa de Revisão Externa de Qualidade (Art. 33 — Instrução CVM n.º 308/99)
 
 Lembramos que os auditores independentes devem se submeter à revisão extema de
 qualidade a ser realizada por outro auditor registrado na CVM, com vistas a avaliar também a
 observância às normas técnicas e profissionais, em conformidade com norma específica
-emitida pelo CFC, Atualmente, a NBC PA 11 regulamenta a matéria, devendo ser observada
+emitida pelo CFC. Atualmente, a NBC PA 11 regulamenta a matéria, devendo ser observada
 pelos auditores independentes.
 
 Especificamente em relação à atuação do auditor-revisor, temos observado diversos
@@ -131,10 +127,10 @@ complementares, por parte desta Autarquia, inclusive, com a instauração de pro
 administrativos sancionadores (Termo de Acusação).
 
 O descumprimento ao Programa instituído pelo CFC por parte do auditor revisado
-também enseja a aplicação de sanções administrativas. Nesse sentido, lembramos que o 85º
+também enseja a aplicação de sanções administrativas. Nesse sentido, lembramos que o §5º
 do art. 33 da ICVM 308/99, incluído pela ICVM 591/17, estabelece:
 
-“85º O descumprimento do disposto no caput em pelo menos 2 (dois) dos 5
+“§5º O descumprimento do disposto no caput em pelo menos 2 (dois) dos 5
 (cinco) últimos anos ensejará a imediata suspensão do registro do Auditor
 Independente — Pessoa Física, ou do Auditor Independente — Pessoa Jurídica,
 até que seja apresentada nova revisão de seu controle de qualidade, segundo
@@ -154,15 +150,13 @@ revisão realizada pelo auditor-revisor, aprovando-a ou não.
 É importante lembrar que, em qualquer hipótese, a reativação do registro do auditor
 independente (revisado) junto à CVM somente se dará se o processo de revisão for aprovado
 pelo CRE e desde que o relatório de revisão externa de qualidade não contenha qualquer
-ressalva (relatório de revisão de sistema de qualidade adequado"). Relatório de revisão
+ressalva (relatório de revisão de sistema de qualidade adequado¹). Relatório de revisão
 emitido com ressalva (relatório de revisão de sistema de qualidade com deficiências), com
-abstenção de opinião (relatório de revisão do sistema de qualidade com limitação de escopo P;
+abstenção de opinião (relatório de revisão do sistema de qualidade com limitação de escopo
 ao trabalho do revisor) ou adverso (relatório de revisão de sistema de qualidade inadequado),
 
-!- Os relatórios de revisão citados entre parênteses refletem os tipos de relatórios constantes na revisão da NBC PALO
+¹ - Os relatórios de revisão citados entre parênteses refletem os tipos de relatórios constantes na revisão da NBC PA 11,
 aprovada em 08 de dezembro de 2017, com efeitos a partir de 01.01.2019.
-
-CVM Comissão de Valores Mobiliários
 
 mesmo que atendam aos requisitos previstos na norma e que sejam aprovados pelo CRE, não
 serão considerados válidos para a reativação do registro de auditor independente.
@@ -179,15 +173,15 @@ aprovadas pelo CFC, constantes da NBC PG 12 (R1).
 Nesse aspecto, lembramos que o descumprimento ao Programa de Educação
 Profissional Continuada por parte dos auditores independentes — pessoa física e dos auditores
 independentes — pessoa jurídica, bem como de seus sócios e/ou responsáveis técnicos, enseja
-a aplicação de sanções administrativas. Sobre o tema, trazemos os $$ 1º é 2º do art. 34 da
+a aplicação de sanções administrativas. Sobre o tema, trazemos os §§ 1º e 2º do art. 34 da
 ICVM 308/99, incluídos pela ICVM 591/17, que estabelecem:
 
-“$ 1º O disposto no caput se aplica aos Auditores Independentes — Pessoa
+“§ 1º O disposto no caput se aplica aos Auditores Independentes — Pessoa
 Física e aos sócios, que exerçam, ou não, a atividade de auditoria,
 responsáveis técnicos, diretores, supervisores e gerentes de Auditores
 Independentes - Pessoa Jurídica.
 
-8 2º O descumprimento do disposto no caput em pelo menos 2 (dois) dos 5
+§ 2º O descumprimento do disposto no caput em pelo menos 2 (dois) dos 5
 (cinco) últimos anos ensejará a imediata suspensão do registro do Auditor
 Independente — Pessoa Física, ou do cadastro como responsável técnico de
 Auditor Independente — Pessoa Jurídica, até que seja apresentado novo
@@ -208,9 +202,7 @@ os auditores independentes devem possuir mecanismos de acompanhamento tempestivo
 alterações das normas profissionais de auditoria independente emanadas do CFC e, quando
 aplicável, do Instituto dos Auditores Independentes do Brasil - IBRACON, e das normas qu
 regulamentam a atividade de auditoria independente no âmbito do mercado de valóre
-mobiliários. q :
-
-CVM Comissão de Valores Mobiliários
+mobiliários.
 
 6. Rotatividade de Auditores (Art. 31 — Instrução CVM n.º 308/99)
 
@@ -266,16 +258,9 @@ auditoria decorridos 03 (três) anos de sua substituição, em qualquer hipótes
 
 O art. 25, inciso II, da ICVM 308/99, com redação dada pela ICVM 591/17 prevê que o
 
-auditor independente deve “elaborar e encaminhar à administração e ao Conselho Fiscal
+auditor independente deve “elaborar e encaminhar à administração e ao Conselho Fiscal,
 
-/
-
-relatório circunstanciado que contenha suas observações em relação aos controlgs internos e É
-/
-
-í
-
-CVM Comissão de Valores Mobiliários
+relatório circunstanciado que contenha suas observações em relação aos controles internos e
 
 aos procedimentos contábeis da entidade auditada, descrevendo, ainda, as eventuais
 deficiências ou ineficácias identificadas no transcorrer dos trabalhos”.
@@ -325,11 +310,8 @@ recomendada para comunicação.
 Nesse contexto, reforçamos que o auditor deve, ainda, no decorrer dos trabalhos de
 auditoria de anos subsequentes, estabelecer acompanhamento específico daquelas deficiências
 
-apontadas no relatório anterior, bem como de seu desfecho frente às ações da administração;
-para determinar se tais deficiências devem continuar a ser comunicadas no relatório /
-;
-
-CVM Comissão de Valores Mobiliários
+apontadas no relatório anterior, bem como de seu desfecho frente às ações da administração,
+para determinar se tais deficiências devem continuar a ser comunicadas no relatório
 
 circunstanciado ou, ainda, se aquelas consideradas inicialmente como “não significativas”
 alteraram seu status em função da sua recorrência, sem ações da administração da entidade
@@ -356,7 +338,7 @@ NBC TA 230, que requer do auditor a montagem tempestiva do arquivo de
 auditoria final. A NBC TA 230 estabelece que o limite de tempo adequado
 para a conclusão da montagem do arquivo de auditoria final é normalmente
 de no máximo 60 dias após a data do relatório do auditor independente
-(NBC TA 230, item AZ1)”. (grifos nossos)
+(NBC TA 230, item A21)”. (grifos nossos)
 
 Portanto, o auditor independente deve desenvolver esforços no sentido de receber os
 comentários da administração no prazo de até 60 (sessenta) dias após a data do respectivo
@@ -378,13 +360,9 @@ entendimento de que, no âmbito do mercado regulado pela CVM e para os
 fins da NBC TA 701, o conceito de entidades listadas abrange as entidades
 autorizadas por administradora de mercado à negociação de seus valores
 
-mobiliários em mercado organizado. Nada obstante, em linha como A
+mobiliários em mercado organizado. Nada obstante, em linha com o
 
-entendimento da SNC, o Colegiado reconheceu a importância e aí
-
-um
-
-CVM Comissão de Valores Mobiliários
+entendimento da SNC, o Colegiado reconheceu a importância e a
 
 conveniência de que as inovações trazidas por aquela norma de auditoria
 sejam observadas por todas as entidades registradas na CVM, Assim, o
@@ -397,10 +375,10 @@ Seguindo a recomendação da diretoria colegiada, a ICVM 308/99 foi revisitada e
 processo de audiência pública, alterada pela emissão da Instrução CVM 591 que prevê, a
 partir de 2017, a inclusão dos Principais Assuntos de Auditoria (PAAs) para todas as
 entidades reguladas ou supervisionadas pela CVM, inclusive fundos de investimento (para
-exercícios encerrados em ou após 31.12.2017), conforme determina o item VIH, do Art. 25 da
+exercícios encerrados em ou após 31.12.2017), conforme determina o item VIII, do Art. 25 da
 Instrução CVM 308:
 
-“VII — comunicar os principais assuntos de auditoria nos relatórios de
+“VIII — comunicar os principais assuntos de auditoria nos relatórios de
 auditoria de demonstrações financeiras de todas as entidades reguladas ou
 supervisionadas pela CVM, nos termos das normas profissionais de
 auditoria independente aprovadas pelo Conselho Federal de Contabilidade
@@ -432,17 +410,8 @@ documentações que suportam referidas transações”.
 Do exemplo negativo acima transcrito, temos que tal descrição caberia a qualquer risco,
 de qualquer empresa, de qualquer setor, não trazendo conteúdo informacional relevante para o
 leitor do relatório, fugindo completamente ao objetivo do novo relatório dos auditores.
-TT
-Adicionalmente, com relação à descrição dos resultados, temos observado que o relato /
-apresentado é bastante similar à descrição dos procedimentos efetuados o; tratado Tal
-
-N
-
-tm
-
-Ed
-
-CVM Comissão de Valores Mobiliários
+Adicionalmente, com relação à descrição dos resultados, temos observado que o relato
+apresentado é bastante similar à descrição dos procedimentos efetuados acima tratado. Tal
 
 como no caso dos procedimentos, os resultados (descritos apenas em uma pequena parcela
 dos relatórios de auditoria emitidos para o exercício findo em 31/12/2016) também não
@@ -456,7 +425,7 @@ Nesse sentido, considerando que um assunto de auditoria só deve ser descrito co
 PAA caso ele não seja passível de modificação no relatório do auditor, é óbvio que o assunto
 foi considerado pelo auditor como apropriado ao final dos trabalhos. Portanto, não há
 qualquer informação relevante naquela afirmação. Neste sentido, é importante lembrar o item
-12 daNBC TA 701:
+12 da NBC TA 701:
 
 “O auditor não deve comunicar um assunto na seção “Principais assuntos
 de auditoria” do relatório quando, em conformidade com a NBC TA 705,
@@ -495,15 +464,9 @@ Adicionalmente, considerando a dinâmica do ambiente econômico e de negócios, 
 como da diversidade das atividades, dos processos e dos sistemas das entidades auditadas,
 espera-se que os relatórios de auditoria sejam efetivamente individualizados, não sendo
 meras repetições dos principais assuntos de auditoria do exercício anterior, tampouco,
-composto de assuntos (PAAs) padronizados, estabelecidos internamente pela sociedade de.
-auditoria, para a firma como um todo ou por setor de atuação das entidades auditadas. Desse |
-modo, entendemos que será garantido o efetivo alcance dos objetivos das novas normãs de;
-
-o!
-
-CVM Comissão de Valores Mobiliários
-
-10
+composto de assuntos (PAAs) padronizados, estabelecidos internamente pela sociedade de
+auditoria, para a firma como um todo ou por setor de atuação das entidades auditadas. Desse
+modo, entendemos que será garantido o efetivo alcance dos objetivos das novas normas de
 
 auditoria, proporcionando maior transparência sobre o trabalho de auditoria executado e
 maior utilidade aos diversos usuários para a sua tomada de decisão.
@@ -522,7 +485,7 @@ integrantes do mercado de valores mobiliários.
 A NBCPA 13 (R2), em seu item 3, letra “b”, instituiu a prova específica para
 atuação em entidades reguladas pela Comissão de Valores Mobiliários (CVM). Ou seja, a
 partir da entrada em vigor da NBCPA 13 (R2), o Exame de Qualificação Técnica —
-“CVMº” passou a ser o exame de qualificação técnica necessário para registro junto a esta
+“CVM” passou a ser o exame de qualificação técnica necessário para registro junto a esta
 Autarquia.
 
 Adicionalmente, convém esclarecer que a aprovação em exame de qualificação
@@ -548,22 +511,18 @@ ICVM 308/99 determina que o auditor deve:
 
 “VII — garantir que a participação na equipe destinada ao exercício da
 atividade de auditoria em entidades reguladas pela CVM seja exclusiva de
-sócios, diretores, gerentes, supervisores ou quaisquer outros integrantes, ,
+sócios, diretores, gerentes, supervisores ou quaisquer outros integrantes,
 
-com função de gerência, que tenham sido aprovados em Exame de”
-Qualificação Técnica específico para a CVM.” q
-
-CVM Comissão de Valores Mobiliários
-
-H
+com função de gerência, que tenham sido aprovados em Exame de
+Qualificação Técnica específico para a CVM.”
 
 Assim, ao planejar as equipes de auditoria, os auditores devem atentar para o fato de
 que todos aqueles componentes que exerçam função de gerência, tais como, sócios, diretores,
 gerentes ou supervisores, dentre outros cargos possíveis, tenham sido aprovados em Exame de
 Qualificação Técnica específico para a CVM.
 
-Importante ressaltar que o inciso VI do art. 25 combinado com o disposto no caput e no
-$1º do art. 34, todos da citada ICVM 308/99, ratifica a obrigação de que tais profissionais
+Importante ressaltar que o inciso VII do art. 25 combinado com o disposto no caput e no
+§1º do art. 34, todos da citada ICVM 308/99, ratifica a obrigação de que tais profissionais
 atentem ao cumprimento anual do Programa de Educação Profissional Continuada, após sua
 aprovação no referido exame. O não atendimento às diretrizes impostas pelo Conselho
 Federal de Contabilidade em relação ao Programa de Educação Profissional por parte dos
@@ -601,16 +560,8 @@ dentro de um mesmo grupo econômico. Entretanto, a participação em auditor ind
 pessoa jurídica registrado na CVM, seja como sócio ou responsável técnico, estará limitada
 a apenas 01 (uma) sociedade de auditoria.
 
-Entretanto, reconhecendo que a efetivação deste novo requerimento demandará tempó )
-para sua efetivação e adequação por parte das sociedades de auditoria que apresentam tal”
-
-[4
-
-CAP = mam
-
-CVM Comissão de Valores Mobiliários
-
-12
+Entretanto, reconhecendo que a efetivação deste novo requerimento demandará tempo
+para sua efetivação e adequação por parte das sociedades de auditoria que apresentam tal
 
 situação, foi estabelecido o início da vigência desta limitação para 01.01.2019, conforme
 disposto no art. 4º da ICVM 591/17, instrução alteradora da ICVM 308/99.
@@ -626,11 +577,12 @@ de auditoria cancelada terá que cumprir todos os requerimentos previstos na ICV
 Finalizando, informamos que dúvidas relacionadas ao registro e à atuação no âmbito do
 mercado de valores mobiliários poderão ser dirimidas através dos telefones (21) 3554-8397
 
-ou 3554-8615, ou pelo e-mail: gna(Devm.gov.br.
+ou 3554-8615, ou pelo e-mail: gna@cvm.gov.br.
 
 Atenciosamente,
-4 , Ló A) Les Ea TE a “e
-É ADSÓNi DE GUSMÃO S VASCÔNCELO ALVES FERREIRA
-É Gerente de Notmas de Auditoria......- Superintendente'de Normas Contábeis
 
-ff e de Auditoria — em exercício
+MADSON DE GUSMÃO VASCONCELOS
+Gerente de Normas de Auditoria
+
+PAULO ROBERTO GONÇALVES FERREIRA
+Superintendente de Normas Contábeis e de Auditoria – em exercício
