@@ -21,8 +21,8 @@ baixado_em: 2026-11-10
 COMISSÃO DE VALORES MOBILIÁRIOS
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP — CEP: 01333-010 — Brasil - Tel.: (11) 2146-2000
-SCN Q.02 — BI. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
-www.cym.gov.br
+SCN Q.02 — Bl. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
+www.cvm.gov.br
 
 Ofício Circular nº 6/2021-CVM/SEP
 Rio de Janeiro, 21 de dezembro de 2021.
@@ -51,22 +51,22 @@ ocorrerá a desativação do DFP no client, inclusive para eventuais reapresenta
 
 preenchidos tanto por meio do client quanto por meio do DFP Online.
 6. Para os usuários da funcionalidade Download Múltiplos, alertamos que:
-e no período de (03.02.2022 a 31.03.2022, os formulários DFP entregues ou
+• no período de 03.02.2022 a 31.03.2022, os formulários DFP entregues ou
 
 reapresentados poderão apresentar estrutura diferenciada, uma vez que será possível o
 uso do DFP Online e do client para preenchimento e envio desse documento;
 
-e a partir de 01.04.2022, todos os formulários DFP entregues ou reapresentados terão
+• a partir de 01.04.2022, todos os formulários DFP entregues ou reapresentados terão
 exclusivamente a estrutura decorrente do uso do DFP Online.
 
 7. O material técnico da estrutura decorrente do uso do DFP Online estará disponível, a partir
 de 03/01/2022, na página CVM em
-http://conteudo.cvm.gov.br/menu/regulados/companhias/download multiplo/manual tecnico.html.
+http://conteudo.cvm.gov.br/menu/regulados/companhias/download_multiplo/manual_tecnico.html.
 
 8. Requeremos que as informações contidas neste ofício sejam levadas ao conhecimento das
 equipes responsáveis pelo envio de informações por meio do Sistema Empresas.Net.
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=1487105&infra siste...
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=1487105&infra_siste...
 
 1/2
 
@@ -78,7 +78,7 @@ Empresas.NET, assim como o relato de problemas ou dificuldades no envio de docum
 encaminhados para a Superintendência de Emissores da B3.
 
 10. O contato com a Superintendência de Emissores pode ser feito pelo telefone (11) 2565-
-5063 ou por e-mail: emissores.empresas(ob3.com.br:
+5063 ou por e-mail: emissores.empresas@b3.com.br:
 
 a) Atendimento Normal: nos dias úteis, das 8h às 20h, pelo e-mail ou pelo telefone.
 b) Plantão de Atendimento: nos dias úteis, após as 20h ou em fins de semana e feriados,
@@ -97,16 +97,9 @@ Superintendente de Relações com Empresas
 Documento assinado eletronicamente por Gustavo dos Santos Mulé, Superintendente Substituto,
 em 21/12/2021, às 09:20, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-e
-L?
-assinatura +
-eletrônica
-
-Ei [E] A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir autenticidade,
-E! E di * informando o código verificador 1413400 e o código CRC 55A5632F.
-E ERES This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir autenticidade, and
-o br typing the "Código Verificador" 1413400 and the "Código CRC" 5545632F.
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 1413400 e o código CRC 55A5632F.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 1413400 and the "Código CRC" 55A5632F.
 
 Referência: Processo nº 19957.010401/2021-30 Documento SEI nº 1413400
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=1487105&infra siste... 2/2
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=1487105&infra_siste... 2/2
