@@ -57,6 +57,18 @@ def read_item(path):
 def normalized(s):
     return " ".join(s.split())
 
+def clausulas_temporais(texto):
+    # PDFs e HTML convertido podem quebrar linhas no meio de "entra em vigor".
+    padrao = re.compile(r"\b(?:entra(?:rá|m|rão)? em vigor|produz(?:em|irá|irão)? efeitos|fica(?:m)? revogad)", re.I)
+    resultado = []
+    for bloco in re.split(r"\n\s*\n|\n(?=\s*Art\.\s*\d)", texto):
+        paragrafo = normalized(bloco)
+        for match in padrao.finditer(paragrafo):
+            trecho = paragrafo[max(0, match.start() - 200):match.end() + 850]
+            if trecho not in resultado:
+                resultado.append(trecho)
+    return resultado
+
 def list_series(series):
     page = 1
     result = {}
@@ -123,13 +135,12 @@ def verify(item):
                 body = local["texto"]
                 row["redacao"] = "ocr_conferido_visualmente"
                 row["evidencia_revisao"] = review_file.as_posix()
-                row["clausulas_temporais"] = [line.strip()[:1100] for line in body.splitlines()
-                                              if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad", line, re.I)][:25]
+                row["clausulas_temporais"] = clausulas_temporais(body)
                 return row
         body,ocr=conversor.converter(selected["url"],file)
         if len(normalized(body))<40: raise ValueError("Arquivo sem texto comparável")
         row["extracao_ocr"] = ocr
-        row["clausulas_temporais"]=[x.strip()[:1100] for x in body.splitlines() if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad",x,re.I)][:25]
+        row["clausulas_temporais"] = clausulas_temporais(body)
         row["redacao"]=("ausente_no_acervo" if not local else "ocr_requer_revisao_visual" if ocr or local.get("ocr")
                         else "texto_coincidente" if normalized(body)==normalized(local["texto"])
                         else "texto_divergente")
@@ -142,8 +153,7 @@ def verify(item):
             if normalized(layout) == normalized(local["texto"]):
                 row["redacao"] = "texto_coincidente"
                 row["extracao_conferida"] = "pdftotext -layout"
-                row["clausulas_temporais"] = [line.strip()[:1100] for line in local["texto"].splitlines()
-                                              if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad", line, re.I)][:25]
+                row["clausulas_temporais"] = clausulas_temporais(local["texto"])
         if not local or row["redacao"]=="texto_divergente":
             name=hashlib.sha256(address.encode()).hexdigest()[:20]
             p=OUT/"redacoes"/(name+".md");p.parent.mkdir(exist_ok=True)

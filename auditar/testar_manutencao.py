@@ -22,7 +22,7 @@ def ficha(revogada):
 
 
 def documento(texto):
-    return ("<html><body><p>Art. 1º " + texto + "</p><p>Art. 2º Esta resolução entra em vigor na data de sua publicação.</p></body></html>").encode("utf8")
+    return ("<html><body><p>Art. 1º " + texto + "</p><p>Art. 2º Esta resolução entra\nem vigor na data de sua publicação.</p></body></html>").encode("utf8")
 
 
 def git(*args):
@@ -30,6 +30,7 @@ def git(*args):
 
 
 def executar():
+    assert conferir.clausulas_temporais("Art. 2º Esta Resolução entra\nem vigor na data de sua publicação.")
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         subprocess.run(["git", "init", "--bare", "-q", str(root / "remoto")], check=True)
