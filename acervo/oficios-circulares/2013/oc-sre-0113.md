@@ -15,10 +15,6 @@ baixado_em: 2026-11-10
 ---
 # Ofício-Circular CVM/SRE 01/13
 
-CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-
 OFÍCIO-CIRCULAR/CVM/SRE/Nº 1/2013
 
 Rio de Janeiro, 22 de julho de 2013.
@@ -55,18 +51,8 @@ advertência: “LEIA O PROSPECTO E O FORMULÁRIO DE REFERÊNCIA
 ANTES DE ACEITAR A OFERTA, EM ESPECIAL A SEÇÃO FATORES DE
 RISCO” ou “LEIA O PROSPECTO E O REGULAMENTO DO FUNDO
 
-1 IN
-Sede: Rua Sete de Setembro, 111 / 2* Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www.cvm.gov.br “+
-Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000 A
-
-Superintendência Regional de Brasília: SCN Q. 02 - BL. A - Ed. Corporate Financial Center - S-404 - 4º Andar - CEP: 70712-900 - Brasília - DF - Brasil - Tel.: (61) 33272030/33272031
-
-CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-
 ANTES DE ACEITAR A OFERTA, EM ESPECIAL A SEÇÃO FATORES DE
-RISCO”, conforme o caso, de modo a atender plenamente ao disposto no 8 3º do
+RISCO”, conforme o caso, de modo a atender plenamente ao disposto no § 3º do
 art. 50 da Instrução CVM 400. Que o referido texto se situe preferencialmente
 na parte inferior da página do material publicitário e, que tal informação, ocupe
 cerca de 20% do comprimento ou largura de cada página, conforme estiver
@@ -75,7 +61,7 @@ disposto o texto, com destaque e, ainda preferencialmente, em fundo branco e
 letras negras.
 
 1.1.2 Que todo material publicitário contenha, em todas as suas páginas, a tarja
-“MATERIAL PUBLICITÁRIO”, em atenção ao disposto no $ 3º do art. 50 da
+“MATERIAL PUBLICITÁRIO”, em atenção ao disposto no § 3º do art. 50 da
 Instrução CVM 400. Que essa tarja se situe, sempre, na parte superior e acima
 de qualquer outro conteúdo do material publicitário, com letras de cor
 contrastante com o fundo, de forma destacada, e em letra de tamanho
@@ -94,7 +80,7 @@ formulário de referência, ou explique, passo a passo, a forma de realizar tal
 
 acesso.
 
-1.1.4 Conforme o disposto no $ 2º do art. 50 da Instrução CVM 400, que o material
+1.1.4 Conforme o disposto no § 2º do art. 50 da Instrução CVM 400, que o material
 publicitário seja elaborado em linguagem serena e moderada. Neste sentido, que
 o material publicitário apresente, por exemplo, os fatores de risco da Oferta em
 letra de tamanho equivalente ao da utilizada nas informações favoráveis à Oferta
@@ -103,16 +89,6 @@ ocupam sete páginas do material publicitário e a seção de fatores de risco o
 sete páginas do prospecto, essa seção pode ser integralmente transcrita no
 
 material publicitário. No entanto, se o material publicitário tem apenas duas
-
-2 Ed
-Sede: Rua Sete de Setembro, 111 / 2* Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www.cym.gov.br W
-
-Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
-Superintendência Regional de Brasília: SCN Q. 02 - BL. A - Ed. Corporate Financial Center - S-404 - 4º Andar - CEP: 70712-900 - Brasília - DF - Brasil - Tel.: (61) 33272030/33272031
-
-CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
 
 páginas, pode ser suficiente a inclusão dos títulos dos fatores de risco, se
 autoexplicativos, ou de um resumo dos fatores de risco. Busca-se, assim, um
@@ -152,15 +128,6 @@ advertência também seja exibida por escrito no filme, em tamanho, cor e tempo
 
 suficiente para sua fácil leitura pelos espectadores.
 
-3 Va
-Sede: Rua Sete de Setembro, mm 42º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www.cym.gov.br
-Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
-Superintendência Regional de Brasília: SCN Q. 02 - Bl. A - Ed. Corporate Financial Center - S-404 - 4º Andar - CEP: 70712-900 - Brasília - DF - Brasil - Tel.: (61) 33272030/33272031
-
-CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-
 1.3 Quando fizer referência à rentabilidade alvo, que o material publicitário
 contemple, de forma destacada, que esta não representa e nem deve ser
 considerada, sob qualquer hipótese, como promessa, garantia ou sugestão de
@@ -173,7 +140,7 @@ diretamente à rentabilidade alvo, guarde conformidade com o disposto nesta
 recomendação.
 
 1.4 Que o material publicitário não contenha informações que não estejam no
-prospecto ou no formulário de referência, considerado o disposto no $ 2º do art.
+prospecto ou no formulário de referência, considerado o disposto no § 2º do art.
 
 50 da Instrução CVM 400.
 
@@ -197,22 +164,13 @@ tamanho de letra, disposição das informações etc., quando comparado ao
 
 aprovado pela CVM.
 
-1.9 Conforme estabelecido pelo caput e $ 2º do art. 50 da Instrução 400, e também em
+1.9 Conforme estabelecido pelo caput e § 2º do art. 50 da Instrução 400, e também em
 decisão do Colegiado da CVM proferida em 27.09.2011, no âmbito do Processo
 CVM RJ 2011/9865, não é possível utilizar material publicitário se a oferta não
 
 possuir prospecto, ou se o prospecto ainda não estiver disponível nos locais
 
 obrigatórios.
-q
-Sede: Rua Sete de Setembro, 111 / 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www.cvm.gov.br
-Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
-
-Superintendência Regional de Brasília: SCN Q. 02 - Bl. A - Ed. Corporate Financial Center - 5-404 - 4º Andar - CEP: 70712-900 - Brasília - DF - Brasil - Tel.: (61) 33272030/33272031
-
-CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
 
 1.10 A inserção de informações sobre a oferta em jornal interno ou dirigido a
 funcionários de qualquer instituição relacionada, direta ou indiretamente, à
@@ -223,7 +181,7 @@ funcionários a maneira diferenciada de aderir à oferta ou o material utilizado
 
 para treinamento da equipe de vendas, desde que não distribuído.
 
-1.11 Lembramos que o disposto no $ 3º do art. 9º da Instrução CVM 400, para dar
+1.11 Lembramos que o disposto no § 3º do art. 9º da Instrução CVM 400, para dar
 agilidade à aprovação do material publicitário pela CVM, estabelece que no
 atendimento às exigências formuladas pela CVM os documentos deverão ser
 apresentados em duas versões: a primeira com a marcação das alterações
@@ -248,14 +206,6 @@ materiais da emissora a serem utilizados durante a realização da oferta, para
 verificar se estes podem ser classificados como material publicitário institucional, e
 
 avaliar a implementação das inclusões descritas no item 2.1 abaixo.
-
-5 rá
-Sede: Rua Sete de Setembro, 111/ 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www.cvm.gov.br
-Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
-Superintendência Regional de Brasília: SCN Q. 02 - Bl. A - Ed. Corporate Financial Center - S-404 - 4º Andar - CEP: 70712-900 - Brasília - DF - Brasil - Tel.: (61) 33272030/33272031
-
-CVM Comissão de Valores Mobiliários
-Protegendo quem investe no futuro do Brasil
 
 2.1 Inclusão de Advertências
 
@@ -288,7 +238,7 @@ encaminhadas à CVM de uma só vez, tanto no protocolo inicial quanto no
 atendimento de exigências, a fim de dar celeridade à sua análise.
 
 A utilização de material publicitário durante a oferta dependerá de prévia aprovação
-da CVM, nos termos e prazos constantes do artigo 50, $1º, da Instrução CVM 400,
+da CVM, nos termos e prazos constantes do artigo 50, §1º, da Instrução CVM 400,
 
 quais sejam:
 
@@ -296,14 +246,6 @@ quais sejam:
 para as ofertas públicas de distribuição de cotas de fundos de
 
 investimento; e
-
-Sede: Rua Sete de Setembro, 111/ 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http: //www.cvm.gov.br
-Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
-Superintendência Regional de Brasília: SCN Q. 02 - BL. A - Ed. Corporate Financial Center - S-404 - 4º Andar - CEP: 70712-900 - Brasília - DF - Brasil - Tel.: (61) 33272030/33272031
-
-CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
 
 * 5 (cinco) dias úteis, contados da data do protocolo do material publicitário,
 
@@ -340,12 +282,5 @@ OFÍCIO/CVM/SRE/Nº 001/2009 em LEGISLAÇÃO E REGULAMENTAÇÃO
 
 Atenciosamente,
 
-REGIN.
-
-Superintendente/dg Reg! alotes Mobiliários
-
-7
-
-Sede: Rua Sete de Setembro, 1m / 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www.cym.gov.br
-Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
-Superintendência Regional de Brasília: SCN Q, 02 - BL. A - Ed. Corporate Financial Center - $-404 - 4º Andar - CEP: 70712-900 - Brasília - DF - Brasil - Tel.: (61) 33272030/33272031
+REGINALDO PEREIRA DE OLIVEIRA
+Superintendente de Registro de Valores Mobiliários

@@ -15,10 +15,6 @@ baixado_em: 2026-11-10
 ---
 # Portaria CVM/PTE Nº 110/2013
 
-] C VM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-
 PORTARIA/CVM/PTE/Nº 110, DE 31 DE JULHO DE 2013
 
 Dispõe sobre as regras e os
@@ -36,22 +32,22 @@ Art. 1º Ficam estabelecidos, na forma desta Portaria, as regras e os
 procedimentos específicos a serem observados na concessão de férias dos servidores
 da Comissão de Valores Mobiliários - CVM.
 
-CAPÍTULO 1 - DO DIREITO
+CAPÍTULO I - DO DIREITO
 Art. 2º A cada exercício correspondente ao ano civil, o servidor fará jus a 30
 (trinta) dias de férias, que podem ser acumuladas, até o máximo de 2 (dois) períodos,
 
 no caso de necessidade de serviço.
 
 Parágrafo único. Para o primeiro período aquisitivo de férias serão exigidos 12
-(doze) meses de exercício, ressalvado o disposto nos arts. 6º, 7º e 8º,
+(doze) meses de exercício, ressalvado o disposto nos arts. 6º, 7º e 8º.
 
 Art. 3º As férias correspondentes a cada exercício, integrais ou a última etapa
 de parcelamento, devem ter início até o dia 31 de dezembro.
 
-8 1º O disposto no caput aplica-se, também, nas hipóteses de férias acumuladas
+§ 1º O disposto no caput aplica-se, também, nas hipóteses de férias acumuladas
 ou do restante do período de férias interrompidas.
 
-82º As férias relativas ao primeiro período aquisitivo corresponderão ao ano
+§ 2º As férias relativas ao primeiro período aquisitivo corresponderão ao ano
 civil em que o servidor completar 12 (doze) meses de efetivo exercício.
 
 Art. 4º É vedado levar à conta das férias qualquer falta ao serviço.
@@ -59,37 +55,28 @@ Art. 4º É vedado levar à conta das férias qualquer falta ao serviço.
 Art. 5º O servidor licenciado ou afastado fará jus às férias relativas ao exercício
 em que se der o seu retorno.
 
-Sede: Rua Sete de Setembro, 111 4 2” Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http: //wrnw.cum.gov.br /
-Superintendência Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Beta Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
-Sunerintendência Regional de Brasília: SCN Q. 02 - Bl. A - Ed. Corporate Financial Center - $-404 - 4º Andar - CEP: 70712-900 - Brasilia - DF - Brasil - Tel.: (61) 33272030/332
-
-CVM Comissão de Valores Mobiliários
-
-Projegendo quem investe no futuro do Brasil
-PORTARIA/CVM/PTE/Nº 110, DE 31 DE JULHO DE 2013
-
-$ 1º Na hipótese em que o período das férias programadas coincidir, parcial ou
+§ 1º Na hipótese em que o período das férias programadas coincidir, parcial ou
 totalmente, com o período da licença ou afastamento, as férias do exercício
 correspondente serão reprogramadas, vedada a acumulação para o exercício seguinte.
 
-82º A vedação constante no parágrafo anterior não se aplica nos casos de
+§ 2º A vedação constante no parágrafo anterior não se aplica nos casos de
 licença à gestante, licença paternidade e licença ao adotante.
 
-8 3º Acumular-se-ão as férias do servidor que já tiverem sido prorrogadas pelo
+§ 3º Acumular-se-ão as férias do servidor que já tiverem sido prorrogadas pelo
 Titular do Componente Organizacional - TCO, em virtude de necessidade de serviço,
 antes da ocorrência de licença ou afastamento que perdure até o final do exercício.
 
-84º O servidor que não tenha completado 12 (doze) meses de efetivo exercício
+§ 4º O servidor que não tenha completado 12 (doze) meses de efetivo exercício
 e que entrar em licença por um dos motivos abaixo terá que completar o referido
 período quando de seu retorno:
 
 I- tratamento de saúde de pessoa da família, ressalvados os primeiros 30 (trinta)
 dias, considerados como de efetivo exercício;
 
-X - atividade política, a partir do registro da candidatura e até o décimo dia
+II - atividade política, a partir do registro da candidatura e até o décimo dia
 seguinte ao da eleição, somente pelo período de 3 (três) meses;
 
-II - tratamento da própria saúde que exceder o prazo de 24 (vinte e quatro)
+III - tratamento da própria saúde que exceder o prazo de 24 (vinte e quatro)
 meses; ou
 
 IV - por motivo de afastamento do cônjuge.
@@ -99,35 +86,20 @@ exercício referente ao primeiro período aquisitivo de férias, no caso de serv
 Administração Pública Federal direta, autárquica e fundacional que, em razão da sua
 posse na CVM, sem quebra de vínculo, teve o cargo anterior declarado vago.
 
-$ 1º O servidor fará jus às férias não fruídas no órgão ou entidade de origem,
+§ 1º O servidor fará jus às férias não fruídas no órgão ou entidade de origem,
 devendo comprovar, mediante certidão ou declaração expedida por aquele órgão, a
 existência de saldo de férias não indenizadas.
 
-82º O servidor que não tenha cumprido o interstício de 12 (doze) meses de
+§ 2º O servidor que não tenha cumprido o interstício de 12 (doze) meses de
 efetivo exercício no cargo anteriormente ocupado deverá completar esse período
 exigido para a concessão de férias na CVM.
 
-2
-sede: Rua Sete de Setembro, 111 / 2” Andar - Centro - Rio de Janeiro - RJ. CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www. cum.gov.br
-Superinten a Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Pauto - SP - Brasil - Tel.: (11) 21462000
-
-Somorintanddora Raoinnal de Brasilia: SCN Q. 02 - Bl. A - Ed. Corporate Financial Center - $-404 - 4º andar - CEP; 70742-900 - Brasília - DF - Brasil - Tel.: [61) 33272030/332
-
-E g
-
-Sede: Rua Sete
-
-CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-PORTARIA/CVM/PTE/Nº 110, DE 31 DE JULHO DE 2013
-
-83º Para que não haja quebra de vínculo com a Administração Pública Federal,
-a posse e O exercício na CVM devem ocorrer na mesma data em que o servidor tiver
+§ 3º Para que não haja quebra de vínculo com a Administração Pública Federal,
+a posse e o exercício na CVM devem ocorrer na mesma data em que o servidor tiver
 seu cargo anteriormente ocupado declarado vago.
 
 Art. 7º Aplica-se o disposto no artigo anterior ao servidor que na mesma data
-do ato de exoneração de um cargo anteriormente ocupado tomar posse c entrar em
+do ato de exoneração de um cargo anteriormente ocupado tomar posse e entrar em
 exercício na CVM.
 
 Art. 8º Não será exigido novo período aquisitivo de 12 (doze) meses para efeito
@@ -136,19 +108,19 @@ de férias no caso de servidor:
 I - que se aposentar e, sem interrupção, permanecer ou for nomeado para cargo
 em comissão; ou
 
-1 - que reverter a sua aposentadoria, for reintegrado ou reconduzido ao cargo
+II - que reverter a sua aposentadoria, for reintegrado ou reconduzido ao cargo
 efetivo.
-CAPÍTULO 1 - DO PARCELAMENTO
+CAPÍTULO II - DO PARCELAMENTO
 
 Art. 9º As férias poderão, a critério do TCO, ser parceladas em até 3 (três)
 etapas, desde que assim requeridas pelo servidor.
 
-8 1º Caberá ao TCO estabelecer, em comum acordo, o número de etapas e
+§ 1º Caberá ao TCO estabelecer, em comum acordo, o número de etapas e
 respectiva duração, observado o interesse da administração.
 
-8 2º As etapas de férias poderão ter qualquer duração, desde que seu somatório
+§ 2º As etapas de férias poderão ter qualquer duração, desde que seu somatório
 não ultrapasse os 30 (trinta) dias fixados no art. 2º.
-CAPÍTULO WI - DA PROGRAMAÇÃO E DA CONCESSÃO
+CAPÍTULO III - DA PROGRAMAÇÃO E DA CONCESSÃO
 
 Art. 10. A programação das férias será realizada pelo próprio servidor, por
 meio do sistema de programação de férias.
@@ -159,21 +131,11 @@ sistema de programação de férias, observando-se as seguintes condições:
 I- as férias deverão ser formalizadas até o fechamento da folha de pagamento
 correspondente ao mês de início de sua fruição;
 
-de Setembro, 111 / 2” Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www cym.gov.br
-
-Superintendencia Regionat de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP; 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tet.: (11) 21462000
-Sunorintantânria Regianal de Brasilia: SCN Q. 02 - Bl. A - Ed. Corporate Financial Center - S+404 - 4º andar - CEP: 70712-900 - Brasilia - DF - Brasil - Tel.: (61) 33272030/332
-
-CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-PORTARIA/CVM/PTE/Nº 110, DE 31 DE JULHO DE 2013
-
-HW - a remuneração das férias será processada na folha de pagamento
+II - a remuneração das férias será processada na folha de pagamento
 correspondente ao mês de início de sua fruição, podendo ser adiantada e incluída na
 folha de pagamento anterior, desde que formalizado até a data de seu fechamento;
 
-WI - o servidor deverá informar, nos campos específicos do sistema de
+III - o servidor deverá informar, nos campos específicos do sistema de
 programação de férias, sua opção ou não pelo adiantamento da remuneração das férias,
 bem como da gratificação natalina, podendo esta última ser requerida somente em
 etapa de gozo de férias anterior ao mês de junho de cada ano; e
@@ -184,7 +146,7 @@ relativas ao exercício anterior.
 Art. 12. Na escala de férias do componente organizacional deverão ser
 observados:
 
-Il - as necessidades de serviço, bem como as disposições legais e
+I - as necessidades de serviço, bem como as disposições legais e
 regulamentares; e
 
 II - evitar, sempre que possível, que o TCO e seu respectivo substituto gozem
@@ -207,22 +169,6 @@ Parágrafo único. É facultado ao Presidente de Comissão de Sindicância, quan
 julgar necessário, e desde que devidamente fundamentado por escrito, solicitar à chefia
 imediata do servidor envolvido em processo de sindicância ou processo administrativo
 disciplinar, a reprogramação de suas férias.
-
-A
-4
-Setembro, 141 / 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http: //www.cum.gov.br
-
-Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Bela Vista - São Paulo - SP - Brasil - Tet.: (11) 21462000
-ia Regional de Brasilia: SCN Q, 02 » Bl. A - Ed. Corporate Financial Center - $-404 - 4” Andar - CEP: 70712-900 - Brasília - DF - Brasil - Tel.: (61) 33272030/3327
-
-Sunerintendi
-
-FZ
-
-É CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-PORTARIA/CVM/PTE/Nº 110, DE 31 DE JULHO DE 2013
 
 CAPÍTULO IV - DA INTERRUPÇÃO
 
@@ -248,28 +194,19 @@ I — correspondente à remuneração do período de gozo das férias, tomando-s
 por base a sua situação funcional no respectivo período, inclusive na condição de
 interino;
 
-H — acrescida do valor integral do adicional de férias, correspondente a um terço
+II — acrescida do valor integral do adicional de férias, correspondente a um terço
 da remuneração.
 
-$ 1º No caso de parcelamento de férias, a remuneração de que trata o inciso 1
+§ 1º No caso de parcelamento de férias, a remuneração de que trata o inciso I
 será paga proporcionalmente aos dias usufruídos, e o adicional de férias será pago
 integralmente quando da utilização da primeira etapa.
 
-$ 2º No caso de adiantamento da remuneração das férias, este será descontado
+§ 2º No caso de adiantamento da remuneração das férias, este será descontado
 na folha de pagamento correspondente ao mês seguinte ao do início das férias.
 
-$ 3º Ocorrendo alteração da situação funcional ou remuneratória do servidor
+§ 3º Ocorrendo alteração da situação funcional ou remuneratória do servidor
 em qualquer das etapas de gozo das férias, o acerto será efetuado proporcionalmente
 aos dias do mês em que ocorreu o reajuste ou alteração.
-
-ig Setembro, 111 / 2º Andar « Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http: //wmnsv.cum.gov.br
-» Regional de São Pauto: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Beta Vista - São Paulo - 5P - Brasil - Tet.: (11) 21462000
-Swnerintendencia Regional de Brasilia: SCN Q. 02 - Bl. A - Ed. Corporate Financial Center - S-404 - 4º Andar - CEP: 70712-900 - Brasilia - DF - Brasil - Tel.: (61) 33272030/332
-
-Ç VM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-PORTARIA/CVM/PTE/Nº 110, DE 31 DE JULHO DE 2013
 
 CAPÍTULO VI - DA INDENIZAÇÃO
 
@@ -284,7 +221,7 @@ Art. 21. A indenização de férias será paga:
 I - integralmente, acrescida do respectivo adicional de férias, no caso de férias
 acumuladas;
 
-H - na proporção de 1/12 (um doze avos) por mês trabalhado ou fração superior
+II - na proporção de 1/12 (um doze avos) por mês trabalhado ou fração superior
 a 14 (quatorze) dias, acrescida do respectivo adicional de férias calculado na mesma
 proporção, no caso de:
 
@@ -293,16 +230,14 @@ a) férias relativas ao exercício em que ocorreu a vacância; ou
 b) não terem sido completados os primeiros 12 (doze) meses de efetivo
 exercício;
 
-NJ - na proporção de 1/12 (um doze avos) por mês trabalhado ou fração superior
+III - na proporção de 1/12 (um doze avos) por mês trabalhado ou fração superior
 a 14 (quatorze) dias, deduzido o valor correspondente à etapa ou etapas de férias
 gozadas, no caso de parcelamento.
 
-Art 22. Observar-se-á a seguinte fórmula, cujas variáveis são os
+Art. 22. Observar-se-á a seguinte fórmula, cujas variáveis são os
 denominadores, para fins de cálculo da indenização:
 
-12 (doze) meses de exercício x 30 (trinta) dias de férias
-nº de meses trabalhados (quantidade de dias de férias
-a que o servidor faz jus)
+(12 (doze) meses de exercício / nº de meses trabalhados) x (30 (trinta) dias de férias / (quantidade de dias de férias a que o servidor faz jus))
 
 Art. 23. Haverá acerto de férias na ocorrência de exoneração, aposentadoria,
 demissão de cargo efetivo ou destituição de cargo em comissão durante o período de
@@ -311,20 +246,6 @@ usufruto das férias, parciais ou integrais.
 Art. 24. Não haverá desconto referente ao adicional de férias recebido por
 servidor que tenha fruído integral ou parcialmente, no caso de parcelamento, as férias
 do exercício em que ocorrer a vacância.
-
-AN,
-
-NA y
-
-Sede: Rua Seta de Setembro, 111 / 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http: //wenw.cum.gov.br
-Supennten: + Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01332-010 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) 21462000
-“omecintaariênria Reoional de Brasilia: SCN Q, 02 - BI. A - Ed. Corporate Financial Center - S-404 - 4” andar - CEP: 70712-900 - Brasilia - DF - Brasil - Tel.: (61) 33272030/3327
-
-8 Na
-s É CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-PORTARIA/CVM/PTE/Nº 110, DE 31 DE JULHO DE 2013
 
 Art. 25. Aplicam-se as disposições deste capítulo no caso de falecimento de
 servidor.
@@ -344,7 +265,7 @@ servidor desempenha suas funções na CVM, observado o período aquisitivo daque
 
 CAPÍTULO VIII - DISPOSIÇÕES FINAIS
 
-Art. 28. Compete ao TOO autorizar as férias de seus servidores, atendidas as
+Art. 28. Compete ao TCO autorizar as férias de seus servidores, atendidas as
 disposições desta norma.
 
 Art. 29. Compete à Superintendência Geral - SGE solucionar os casos omissos
@@ -353,36 +274,19 @@ nesta norma.
 Art. 30. Compete à GAH:
 I — executar as medidas necessárias à aplicação desta norma;
 
-NM - solicitar providências e informar quaisquer irregularidades havidas na
+II - solicitar providências e informar quaisquer irregularidades havidas na
 programação de férias; e
 
-HI - registrar para todos os efeitos legais, as irregularidades informadas.
+III - registrar para todos os efeitos legais, as irregularidades informadas.
 
 Art. 31. Compete à Superintendência de Informática - SSI prover os recursos
 tecnológicos necessários à operacionalização da sistemática de concessão de férias da
 
 CVM.
 
-Superintende: Regional de São Paulo: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP; 01333-030 - Bela Vista - São Paulo - SP - Brasil - Tel.: (11) Z1462000
-Sunerintenniência Regional de Brasília: SCN Q. 02 - BL. A - Ed. Corporate Financial Center - S-404 - 4º Andar - CEP: 70712-900 - Brasilia - DF - Brasil - Tet.: (61) 33272030/3327
-
-CVM Comissão de Valores Mobiliários
-
-Protegendo quem investe no futuro do Brasil
-PORTARIA/CVM/PTE/Nº 110, DE 31 DE JULHO DE 2013
-
 Art. 32. Esta Portaria entra em vigor na data de sua publicação e revoga a
 PORTARIA/CVM/PTE nº 063, de 05 de agosto de 2009, publicada no Boletim de
 Pessoal nº 676, de 17 de agosto de 2009.
 
-Desk
-Gu bircio PS cet
-
 LEONARDO P. GOMES PEREIRA
 Presidente
-
-*
-
-Sede: Rua Sete de Setembro, 111 / 2º Andar - Centro - Rio de Janeiro - RJ - CEP: 20050-901 - Brasil Tel.: (21) 32338686 - http://www cum.gov.br
-Regional de São Pauto: Rua Cincinato Braga, 340 - 2º, 3º e 4º andares - CEP: 01333-010 - Beta Vista - São Paulo - SP - Brasil - Tel,: (11) 21462000
-Simerintendiência Resional de Brasitia: SCN Q. 02 - BL. A - Ed. Corporate Financial Center - S-404 - 4* Andar - CEP: 70712-900 - Brasilia - DF - Brasil - Tel.: (61) 33272030/33277
