@@ -13,10 +13,9 @@ arquivo: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circul
 sha256_arquivo: 7460d0b34915d22d14d16639dceecf33e52e99c0475aa81ce5aa47dcd8501935
 ocr: true
 baixado_em: 2026-11-10
+notas_conferencia: "auditoria/ocr/oficio-sse-4-2025.md"
 ---
 # Ofício Circular CVM/SSE 04/25
-
-[PDF oficial e observações da conferência visual](../../../auditoria/ocr/oficio-sse-4-2025.md). A transcrição OCR serve à busca.
 
 02/07/2025, 17:30 SEI/CVM - 2355170 - Ofício-Circular
 
@@ -31,7 +30,7 @@ Ofício-Circular nº 4/2025/CVM/SSE
 São Paulo, na data da assinatura eletrônica.
 
 Aos Administradores responsáveis pelas Plataformas Eletrônicas de Investimento Participativo ("Plataformas de
-Crowdfunding".
+Crowdfunding").
 
 Assunto: Orientações gerais às plataformas sobre o cumprimento de dispositivos da Resolução CVM nº 88
 ("RCVM 88")
@@ -66,23 +65,23 @@ encerramento de oferta.
 representante da plataforma previamente autorizado, mediante autenticação via login no Sistema Gov.BR, sendo
 possível a delegação desse acesso a terceiros. Nesse sentido, caso os participantes enfrentem dificuldades
 técnicas para acessar os sistemas ou transmitir a documentação, recomenda-se que entrem em contato com o
-suporte de tecnologia da informação da CVM, por meio do e-mail: suporteexterno(Devm.gov.br.
+suporte de tecnologia da informação da CVM, por meio do e-mail: suporteexterno@cvm.gov.br.
 
 3. Sobre as dúvidas de natureza conceitual, relacionadas ao correto preenchimento dos anexos ou
 documentos de registro, deverão ser encaminhadas à Divisão de Securitização e Agronegócio (“DSEC”) da SSE,
-pelo e-mail: dsec(Devm.gov.br.
+pelo e-mail: dsec@cvm.gov.br.
 
-D Novo sistema de cadastro de Plataformas
+I) Novo sistema de cadastro de Plataformas
 
 4. O novo Sistema de Cadastro de Plataformas de Crowdfunding tem como objetivo permitir a
 solicitação de autorização de que trata a RCVM 88, bem como a atualização cadastral e a solicitação de
 cancelamento do registro.
 
 5. O ingresso no novo sistema deve ser feito por meio do seguinte link:
-https://cvmweb.cvm.gov.br/swb/default.asp?sg sistema=sic. O uso do sistema é restrito ao administrador
-responsável pelas atividades perante a CVM, nos termos do art. 19, $ 2º, da RCVM 88. Ao clicar no link
+https://cvmweb.cvm.gov.br/swb/default.asp?sg_sistema=sic. O uso do sistema é restrito ao administrador
+responsável pelas atividades perante a CVM, nos termos do art. 19, § 2º, da RCVM 88. Ao clicar no link
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=2492234&infra siste... 1/4
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=2492234&infra_siste... 1/4
 
 02/07/2025, 17:30 SEI/CVM - 2355170 - Ofício-Circular
 
@@ -114,7 +113,7 @@ Campo “atualização cadastral”
 atualização das suas informações cadastrais sempre que houver alterações, tais como mudanças de endereço, de
 administradores responsáveis ou do quadro societário.
 
-mM. Para isso, o responsável deverá acessar o sistema e selecionar a opção “Atualização Cadastral”,
+11. Para isso, o responsável deverá acessar o sistema e selecionar a opção “Atualização Cadastral”,
 promovendo os ajustes necessários diretamente na plataforma.
 
 Campo “cancelar registro”
@@ -123,9 +122,9 @@ Campo “cancelar registro”
 Registro”, disponível no sistema.
 
 13. Nesta hipótese, além da solicitação via sistema, a plataforma deverá encaminhar à DSEC, por
-correspondência eletrônica (dsec(Devm.gov.br), o comprovante de comunicação às sociedades empresárias de
+correspondência eletrônica (dsec@cvm.gov.br), o comprovante de comunicação às sociedades empresárias de
 pequeno porte que tenham realizado ofertas bem-sucedidas por seu intermédio, bem como aos respectivos
-investidores, conforme exigido pelo 8 1º do art. 23 da Resolução CVM nº 88/22.
+investidores, conforme exigido pelo § 1º do art. 23 da Resolução CVM nº 88/22.
 
 II) Documentos exigidos para instrução do pedido de registro
 (a) Demonstrações Financeiras
@@ -137,7 +136,7 @@ Contabilidade (CRC), e conter o respectivo reconhecimento formal dessa assinatur
 (b) Capital Social Mínimo
 
 15. A informação sobre o capital social integralizado mínimo de R$ 200.000,00 (duzentos mil reais),
-conforme exigido pelo art. 19, 8 1º, inciso I, da RCVM 88, deve constar expressamente nos atos constitutivos da
+conforme exigido pelo art. 19, § 1º, inciso I, da RCVM 88, deve constar expressamente nos atos constitutivos da
 plataforma, bem como nas demonstrações financeiras assinadas por contador habilitado.
 
 16. Adicionalmente, deverá ser encaminhada a cópia do comprovante da transferência bancária
@@ -154,9 +153,9 @@ respectivos atos constitutivos, bem como os documentos de identificação de tod
 19. Caso a estrutura societária da plataforma envolva múltiplos níveis ou sociedades interpostas,
 recomenda-se o envio de um organograma que ilustre de forma clara e detalhada a cadeia de participação
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=2492234&infra siste...
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=2492234&infra_siste...
 
-214
+2/4
 
 02/07/2025, 17:30 SEI/CVM - 2355170 - Ofício-Circular
 
@@ -174,12 +173,12 @@ estar identificado com o nome da plataforma, conforme exigido no processo de reg
 
 (e) Do parecer do auditor em auditoria de tecnologia da informação
 
-22. Os procedimentos previstos no art. 19, 8 1º, inciso II, da RCVM 88 devem ser verificados pelo
+22. Os procedimentos previstos no art. 19, § 1º, inciso II, da RCVM 88 devem ser verificados pelo
 auditor independente de tecnologia da informação, e o relatório emitido deverá estar acompanhado de imagens
 (telas impressas) do sistema da plataforma como evidências, em atendimento às exigências previstas em cada
 uma de suas alíneas.
 
-(P Da certificação reconhecida em auditoria de tecnologia da informação
+(f) Da certificação reconhecida em auditoria de tecnologia da informação
 
 23. O parecer exigido na documentação de registro da plataforma deve estar assinado por auditor com
 certificação reconhecida em auditoria de tecnologia da informação, conforme previsto no art. 1º, parágrafo
@@ -189,19 +188,18 @@ do auditor que subscreveu o relatório.
 24. Para fins de comprovação da qualificação do profissional, considera-se como exemplos de
 certificações de nível equivalente à auditoria em TI, reconhecidas por entidades do mercado:
 
-e Certificação CISA, emitida pela ISACA
-(https:/Awww.isaca.org/credentialing/cisa) (https://www.isaca.org/)
+• Certificação CISA, emitida pela ISACA
+(https://www.isaca.org/credentialing/cisa) (https://www.isaca.org/)
 
-e Certificação CISCO Black Belt (https://www.cisco.com/site/us/en/partners/training/black-belt-
-academy/index.html)
+• Certificação CISCO Black Belt (https://www.cisco.com/site/us/en/partners/training/black-belt-academy/index.html)
 
-e Certificação ISO/IEC 27001:2022 — Sistemas de gestão da segurança da informação
+• Certificação ISO/IEC 27001:2022 — Sistemas de gestão da segurança da informação
 (https://www.iso.org/standard/27001)
 
 25. Outras certificações que apresentem qualidade técnica e reconhecimento de mercado compatíveis
 também poderão ser analisadas pela área técnica da CVM para fins de atendimento ao requisito normativo.
 
-HJ) Envio do relatório anual contendo as ofertas realizadas e a identificação do diretor responsável
+III) Envio do relatório anual contendo as ofertas realizadas e a identificação do diretor responsável
 
 26. As plataformas devem entregar de forma tempestiva o informe previsto no Anexo H à RCVM 88,
 em conformidade com o disposto no art. 35, inciso II, da RCVM 88.
@@ -228,7 +226,7 @@ diretamente à SSE, sendo suficiente a manutenção da informação atualizada e
 
 V) Anexo G — informações sobre início e encerramento de oferta
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=2492234&infra siste...
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=2492234&infra_siste...
 
 3/4
 
@@ -245,11 +243,11 @@ desconsiderados os documentos enviados por correspondência eletrônica ou proto
 recomenda-se atenção redobrada no momento do preenchimento.
 
 34. Caso sejam identificadas divergências nos dados de ofertas já cadastradas, estas deverão ser
-imediatamente comunicadas à DSEC, pelo e-mail: dsec(Devm.gov.br. Adicionalmente, a SSE informa que, para
+imediatamente comunicadas à DSEC, pelo e-mail: dsec@cvm.gov.br. Adicionalmente, a SSE informa que, para
 
 fins de registro no sistema, deverá ser considerado o preço unitário do valor mobiliário no momento da emissão.
 
-35. Link de acesso ao SER: https://cvymweb.cvm.gov.br/SWB/default.asp?sg. sistema=sew
+35. Link de acesso ao SER: https://cvmweb.cvm.gov.br/SWB/default.asp?sg_sistema=scw
 
 Atenciosamente,
 
@@ -261,22 +259,13 @@ Cynthia Barião da Fonseca Braga
 
 Superintendente de Securitização e Agronegócio - SSE (em exercício)
 
-Q Documento assinado eletronicamente por Cynthia Bariao da Fonseca Braga, Superintendente
+Documento assinado eletronicamente por Cynthia Bariao da Fonseca Braga, Superintendente Substituto, em 02/07/2025, às 17:26, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-Rá CVM Substituto, em 02/07/2025, às 17:26, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro
-eletrônica de 2015.
+Documento assinado eletronicamente por Marcelo Firmino dos Santos, Chefe de Divisão, em 02/07/2025, às 17:27, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-Q CVM Documento assinado eletronicamente por Marcelo Firmino dos Santos, Chefe de Divisão, em
-ironia 02/07/2025, às 17:27, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
-
-+ À autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade,
-Pá * informando o código verificador 2355170 e o código CRC 44071CD0.
-
-Fte E ar This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the
-eira "Código Verificador" 2355170 and the "Código CRC" 44071CD0.
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 2355170 e o código CRC 44071CD0.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 2355170 and the "Código CRC" 44071CD0.
 
 Referência: Processo nº 19957.009383/2021-43 Documento SEI nº 2355170
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=2492234&infra siste...
-
-4/4
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=2492234&infra_siste... 4/4
