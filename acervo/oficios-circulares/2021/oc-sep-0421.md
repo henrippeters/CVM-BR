@@ -19,7 +19,7 @@ baixado_em: 2026-11-10
 COMISSÃO DE VALORES MOBILIÁRIOS
 Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP — CEP: 01333-010 — Brasil - Tel.: (11) 2146-2000
-SCN Q.02 — BI. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
+SCN Q.02 — Bl. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
 www.cvm.gov.br
 
 Ofício Circular nº 4/2021-CVM/SEP
@@ -50,26 +50,26 @@ ITR Online.
 exclusivamente, por meio do ITR Online.
 
 7. Para os usuários da funcionalidade Download Múltiplos, alertamos que:
-e no período de 26.07 a 30.09.2021, os formulários ITR entregues ou reapresentados poderão apresentar estrutura diferenciada, uma vez que
+• no período de 26.07 a 30.09.2021, os formulários ITR entregues ou reapresentados poderão apresentar estrutura diferenciada, uma vez que
 será possível o uso do ITR Online e do client para preenchimento e envio desse documento;
 
-e a partir de 01.10.2021, todos os formulários ITR entregues ou reapresentados terão exclusivamente a estrutura decorrente do uso do ITR
+• a partir de 01.10.2021, todos os formulários ITR entregues ou reapresentados terão exclusivamente a estrutura decorrente do uso do ITR
 
 Online.
 
 8. O material técnico da estrutura decorrente do uso do ITR Online está disponível na página CVM em
-http://conteudo.cvm.gov.br/menu/regulados/companhias/download multiplo/manual tecnico.html.
+http://conteudo.cvm.gov.br/menu/regulados/companhias/download_multiplo/manual_tecnico.html.
 9. Adicionalmente, estará disponível a partir de 26.07.2021, no Sistema Empresas.Net, em “Acessar Vídeos Tutoriais”, a apresentação sobre o
 uso do ITR Online.
 10. Requeremos que as informações contidas neste ofício sejam levadas ao conhecimento das equipes responsáveis pelo envio de informações por
 meio do Sistema Empresas.Net.
 
 Atendimento:
-1. Informamos que dúvidas referentes à instalação, utilização e funcionamento do Sistema Empresas.NET, assim como o relato de problemas ou
+11. Informamos que dúvidas referentes à instalação, utilização e funcionamento do Sistema Empresas.NET, assim como o relato de problemas ou
 
 dificuldades no envio de documentos, devem ser encaminhados para a Superintendência de Emissores da B3.
 
-12. O contato com a Superintendência de Emissores pode ser feito pelo telefone (11) 2565-5063 ou por e-mail: emissores.empresas(ab3.com.br:
+12. O contato com a Superintendência de Emissores pode ser feito pelo telefone (11) 2565-5063 ou por e-mail: emissores.empresas@b3.com.br:
 
 a) Atendimento Normal: nos dias úteis, das 8h às 20h, pelo e-mail ou pelo telefone.
 b) Plantão de Atendimento: nos dias úteis, após às 20h ou em finais de semana e feriados, exclusivamente por meio do e-mail.
@@ -81,13 +81,10 @@ Atenciosamente,
 FERNANDO SOARES VIEIRA
 Superintendente de Relações com Empresas
 
-e
-seil a] Documento assinado eletronicamente por Fernando Soares Vieira, Superintendente, em 08/07/2021, às 09:33, com fundamento no art. 6º do Decreto nº
-assinatura LJ | 8 539, de 8 de outubro de 2015.
 
-eletrônica
+Documento assinado eletronicamente por Fernando Soares Vieira, Superintendente, em 08/07/2021, às 09:33, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-El: Pu dEi E] A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir autenticidade, informando o código verificador 1299494 e o código
-ro CRC 600C0248.
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 1299494 e o código CRC 600C0248.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 1299494 and the "Código CRC" 600C0248.
 
 Referência: Processo nº 19957.005492/2021-91 Documento SEI nº 1299494
