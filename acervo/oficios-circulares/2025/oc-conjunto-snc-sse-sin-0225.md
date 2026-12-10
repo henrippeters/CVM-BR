@@ -18,13 +18,12 @@ baixado_em: 2026-11-10
 
 04/06/2025, 17:19 SEI/CVM - 2341420 - Ofício-Conjunto
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=2477466&infra siste...
 
 COMISSÃO DE VALORES MOBILIÁRIOS
-Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - TeL.: (21) 3554-8686
+Rua Sete de Setembro, 111/2-5º e 23-34º Andares, Centro, Rio de Janeiro/RJ — CEP: 20050-901 — Brasil - Tel.: (21) 3554-8686
 Rua Cincinato Braga, 340/2º, 3º e 4º Andares, Bela Vista, São Paulo/ SP — CEP: 01333-010 — Brasil - Tel.: (11) 2146-2000
-SCN Q.02 — BI. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
-www. cum. gov. br
+SCN Q.02 — Bl. A — Ed. Corporate Financial Center, S.404/4º Andar, Brasília/DF — CEP: 70712-900 — Brasil -Tel.: (61) 3327-2030/2031
+www.cvm.gov.br
 
 Ofício-Circular-Conjunto nº 2/2025/CVM/SNC/SSE/SIN
 São Paulo e Rio de Janeiro, 4 de junho de 2025.
@@ -35,7 +34,7 @@ Assunto: Ressalvas e Abstenções de Opinião em Relatórios de Auditoria de Fun
 
 Prezados(as),
 
-1. Este Oficio-Circular-Conjunto tem como objetivo divulgar o entendimento da Superintendência de Securitização e
+1. Este Ofício-Circular-Conjunto tem como objetivo divulgar o entendimento da Superintendência de Securitização e
 Agronegócio — SSE, da Superintendência de Supervisão de Investidores Institucionais — SIN, e da Superintendência de Normas
 Contábeis e de Auditoria — SNC acerca das responsabilidades relacionadas às ressalvas e abstenções na opinião dos auditores
 independentes, observadas em relatórios de auditoria sobre demonstrações financeiras de fundos de investimento.
@@ -84,11 +83,11 @@ ou gestor deve ser considerada pelo auditor já na etapa de aceitação do clien
 modificada, principalmente com abstenções ou limitações de escopo, não cumprem sua função essencial de prestar uma informação
 adequada e transparente aos investidores.
 
-1/2
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=2477466&infra_siste... 1/2
 
 04/06/2025, 17:19 SEI/CVM - 2341420 - Ofício-Conjunto
 
-1. Assim, a emissão de demonstrações financeiras, acompanhadas de tais relatórios de auditoria, pode indicar:
+11. Assim, a emissão de demonstrações financeiras, acompanhadas de tais relatórios de auditoria, pode indicar:
 
 a) que o administrador e o gestor não estão agindo com diligência e lealdade em relação aos interesses dos
 investidores, incorrendo em infração ao disposto no art. 106, I, da Res. CVM 175;
@@ -105,43 +104,34 @@ normas aplicáveis estarão sujeitos às sanções cabíveis.
 
 Atenciosamente,
 
-Cynthia Barião da Fonseca Braga Madson de Gusmão Vasconcelos
+Cynthia Barião da Fonseca Braga
+Gerente de Securitização e Agronegócio - GSEC-1
 
-Gerente de Securitização e Agronegócio - GSEC-1 Gerente de Normas de Auditoria - GNA
+Madson de Gusmão Vasconcelos
+Gerente de Normas de Auditoria - GNA
 
-Bruno de Freitas Gomes Paulo Roberto Gonçalves Ferreira
+Bruno de Freitas Gomes
+Superintendente de Securitização e Agronegócio - SSE
 
-Superintendente de Securitização e Agronegócio - SSE Superintendente de Normas Contábeis e de Auditoria -
+Paulo Roberto Gonçalves Ferreira
+Superintendente de Normas Contábeis e de Auditoria -
 
 Marco Antonio Velloso de Sousa
 Superintendente de Investidores Institucionais - SIN
 
-Q CvM Documento assinado eletronicamente por Cynthia Bariao da Fonseca Braga, Gerente, em 04/06/2025, às 11:01, com
-fred rurnh fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
+Documento assinado eletronicamente por Cynthia Bariao da Fonseca Braga, Gerente, em 04/06/2025, às 11:01, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-etrônica
-Q CvM Documento assinado eletronicamente por Paulo Roberto Gonçalves Ferreira, Superintendente, em 04/06/2025, às 11:23,
-fred rurnh com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
+Documento assinado eletronicamente por Paulo Roberto Gonçalves Ferreira, Superintendente, em 04/06/2025, às 11:23, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-2 Cv 2) Documento assinado eletronicamente por Bruno de Freitas Gomes Condeixa Rodrigues, Superintendente, em 04/06/2025,
+Documento assinado eletronicamente por Bruno de Freitas Gomes Condeixa Rodrigues, Superintendente, em 04/06/2025, às 12:03, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-seenatara às 12:03, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
+Documento assinado eletronicamente por Madson Vasconcelos, Gerente, em 04/06/2025, às 15:51, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-Q CVM 2) Documento assinado eletronicamente por Madson Vasconcelos, Gerente, em 04/06/2025, às 15:51, com fundamento no art. 6º
+Documento assinado eletronicamente por Marco Antonio Velloso de Sousa, Superintendente, em 04/06/2025, às 17:07, com fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
 
-seenatara do Decreto nº 8.539, de 8 de outubro de 2015.
-
-Q CvM Documento assinado eletronicamente por Marco Antonio Velloso de Sousa, Superintendente, em 04/06/2025, às 17:07, com
-fred rurnh fundamento no art. 6º do Decreto nº 8.539, de 8 de outubro de 2015.
-
-O!
-
-+ À autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir autenticidade, informando o código
-verificador 2341420 e o código CRC EBA9EOSA.
-
-& This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir autenticidade, and typing the "Código Verificador"
-2341420 and the "Código CRC" EBA9E0S5A.
+A autenticidade do documento pode ser conferida no site https://sei.cvm.gov.br/conferir_autenticidade, informando o código verificador 2341420 e o código CRC EBA9E05A.
+This document's authenticity can be verified by accessing https://sei.cvm.gov.br/conferir_autenticidade, and typing the "Código Verificador" 2341420 and the "Código CRC" EBA9E05A.
 
 Referência: Processo nº 19957.009383/2021-43 Documento SEI nº 2341420
 
-https://sei.cvm.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=2477466&infra siste... 212
+https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=2477466&infra_siste... 2/2
