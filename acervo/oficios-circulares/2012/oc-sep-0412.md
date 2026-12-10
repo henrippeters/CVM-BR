@@ -15,16 +15,16 @@ baixado_em: 2026-11-10
 ---
 # Ofício-Circular CVM/SEP 04/12
 
-OFÍCIO-CIRCULAR/CVM/SEP/Nº004/2012
+OFÍCIO-CIRCULAR/CVM/SEP/N°004/2012
 
 Rio de Janeiro, 26 de julho de 2012.
 
-ASSUNTO: Nova versão do programa Empresas.net - Versão 5.1
+ASSUNTO: Nova versão do programa Empresas.net – Versão 5.1
 Senhor Diretor de Relações com Investidores/Representante Legal,
 
 O presente Ofício-Circular tem como objetivo informar às companhias abertas e
 estrangeiras que, a partir desta data, estará disponível uma nova versão do
-Sistema Empresas.Net (versão 5.1), que traz as seguintes melhorias: (a) ajuste na
+Sistema Empresas.Net (versão 5.1), que traz as seguintes melhorias:(a) ajuste na
 rotina de aproveitamento dos dados constantes dos formulários ITR e DFP
 anteriormente apresentados; e (b) ajustes na configuração da base de dados do
 formulário FRE.
@@ -34,10 +34,10 @@ pela versão 5.1. Após essa data, somente serão aceitos documentos enviados pe
 versão 5.1.
 
 O download da nova versão do Sistema poderá ser feito pela página eletrônica da
-CvM na rede mundial de computadores (http://www.cvm.gov.br, seção
+CVM na rede mundial de computadores (http://www.cvm.gov.br, seção
 PARTICIPANTES DO MERCADO, item ENVIO DE DOCUMENTOS, subitem
 EMPRESAS.NET), bem como na da BM&FBOVESPA
-(http://www .bmfbovespa.com.br, seção MERCADO - AÇÕES, item EMPRESAS,
+(http://www.bmfbovespa.com.br, seção MERCADO – AÇÕES, item EMPRESAS,
 subitem PARA EMPRESAS, subitem Para Cias Listadas, subitem Sistema
 EMPRESAS.NET).
 
@@ -65,6 +65,6 @@ Formulário Cadastral, a qual pode ser obtida por meio de download da última
 versão enviada, do site da CVM ou da BM&FBOVESPA, ou gerada pela empresa.
 
 Atenciosamente,
-JORGE LUIS DA ROCHA ANDRADE
+JORGE LUÍS DA ROCHA ANDRADE
 Superintendente de Relações com Empresas
 Em exercício

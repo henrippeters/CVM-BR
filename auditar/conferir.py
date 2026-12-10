@@ -110,6 +110,20 @@ def verify(item):
         digest=hashlib.sha256(file).hexdigest()
         row.update(arquivo_conferido=selected["url"],rotulo=selected["rotulo"],sha256_oficial=digest,
                    mesmo_binario=digest==local.get("hash_acervo"),mesmo_link=selected["url"]==local.get("arquivo"))
+        review_file = OUT / "ocr" / "revisoes" / (digest + ".json")
+        if local.get("ocr") and review_file.is_file():
+            review = json.loads(review_file.read_text(encoding="utf8"))
+            if (review.get("sha256_pdf") == digest and review.get("fonte") == address
+                    and review.get("arquivo_oficial") == selected["url"]
+                    and review.get("transcricao_conferida") == local.get("texto")
+                    and review.get("total_paginas", 0) > 0
+                    and review.get("paginas_conferidas") == list(range(1, review["total_paginas"] + 1))):
+                body = local["texto"]
+                row["redacao"] = "ocr_conferido_visualmente"
+                row["evidencia_revisao"] = review_file.as_posix()
+                row["clausulas_temporais"] = [line.strip()[:1100] for line in body.splitlines()
+                                              if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad", line, re.I)][:25]
+                return row
         body,ocr=conversor.converter(selected["url"],file)
         if len(normalized(body))<40: raise ValueError("Arquivo sem texto comparável")
         row["clausulas_temporais"]=[x.strip()[:1100] for x in body.splitlines() if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad",x,re.I)][:25]
