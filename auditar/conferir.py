@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import time
+import subprocess
 import urllib.parse as url
 import urllib.error
 import urllib.request
@@ -130,6 +131,17 @@ def verify(item):
         row["redacao"]=("ausente_no_acervo" if not local else "ocr_requer_revisao_visual" if ocr or local.get("ocr")
                         else "texto_coincidente" if normalized(body)==normalized(local["texto"])
                         else "texto_divergente")
+        if (row["redacao"] == "texto_divergente" and row["mesmo_binario"] and row["mesmo_link"]
+                and url.urlsplit(selected["url"]).path.lower().endswith(".pdf")):
+            # A leitura por posição preserva tabelas e hifens suprimidos pela leitura contínua.
+            result = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", "-", "-"],
+                                    input=file, capture_output=True, timeout=300, check=True)
+            layout = conversor.limpar_md(result.stdout.decode("utf8"))
+            if normalized(layout) == normalized(local["texto"]):
+                row["redacao"] = "texto_coincidente"
+                row["extracao_conferida"] = "pdftotext -layout"
+                row["clausulas_temporais"] = [line.strip()[:1100] for line in local["texto"].splitlines()
+                                              if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad", line, re.I)][:25]
         if not local or row["redacao"]=="texto_divergente":
             name=hashlib.sha256(address.encode()).hexdigest()[:20]
             p=OUT/"redacoes"/(name+".md");p.parent.mkdir(exist_ok=True)

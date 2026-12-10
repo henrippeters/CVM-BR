@@ -1,0 +1,62 @@
+[
+  {
+    "titulo": "Ofício Circular CVM/SRE 01/24",
+    "consulta": "2026-12-10",
+    "fonte": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0124.html",
+    "arquivo_acervo": "acervo/oficios-circulares/2024/oc-sre-0124.md",
+    "arquivo_conferido": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0124.pdf",
+    "sha256_oficial": "51b58f732d5801c45712173c3286e4b044a82e06ebeab4af374511748aabb2f7",
+    "redacao": "texto_coincidente",
+    "extracao_conferida": "pdftotext -layout",
+    "mesmo_binario": true,
+    "mesmo_link": true
+  },
+  {
+    "titulo": "Ofício Circular CVM/SRE 03/22",
+    "consulta": "2026-12-10",
+    "fonte": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0322.html",
+    "arquivo_acervo": "acervo/oficios-circulares/2022/oc-sre-0322.md",
+    "arquivo_conferido": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0322.pdf",
+    "sha256_oficial": "89195cda47cfa5bedcd6664d3d66232068c31ca8d8ce9f3977ffe27cfbbfe898",
+    "redacao": "texto_coincidente",
+    "extracao_conferida": "pdftotext -layout",
+    "mesmo_binario": true,
+    "mesmo_link": true
+  },
+  {
+    "titulo": "Ofício Circular CVM/SRE 05/24",
+    "consulta": "2026-12-10",
+    "fonte": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0524.html",
+    "arquivo_acervo": "acervo/oficios-circulares/2024/oc-sre-0524.md",
+    "arquivo_conferido": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0524.pdf",
+    "sha256_oficial": "84246e3590d70c387a1a77a3d28cc8671c60bba2faa964980de79c1c9877302b",
+    "redacao": "texto_coincidente",
+    "extracao_conferida": "pdftotext -layout",
+    "mesmo_binario": true,
+    "mesmo_link": true
+  },
+  {
+    "titulo": "Ofício Circular CVM/SRE 09/23",
+    "consulta": "2026-12-10",
+    "fonte": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0923.html",
+    "arquivo_acervo": "acervo/oficios-circulares/2023/oc-sre-0923.md",
+    "arquivo_conferido": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0923.pdf",
+    "sha256_oficial": "fe325b94bee5ef84cd99581062526c4667f900c9af8eb916b12692ef75fc93ec",
+    "redacao": "texto_coincidente",
+    "extracao_conferida": "pdftotext -layout",
+    "mesmo_binario": true,
+    "mesmo_link": true
+  },
+  {
+    "titulo": "Resolução CVM 232",
+    "consulta": "2026-12-10",
+    "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol232.html",
+    "arquivo_acervo": "acervo/resolucoes/2025/resol232.md",
+    "arquivo_conferido": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol232.pdf",
+    "sha256_oficial": "41b41d58af35c14056d36959b66e45afe3f98afb74c2342bda73ff1a235aa585",
+    "redacao": "texto_coincidente",
+    "extracao_conferida": "pdftotext -layout",
+    "mesmo_binario": true,
+    "mesmo_link": true
+  }
+]
