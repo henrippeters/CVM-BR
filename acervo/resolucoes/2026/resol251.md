@@ -1,21 +1,25 @@
 ---
-titulo: "Resolução CVM 251"
 orgao: "Comissão de Valores Mobiliários"
 tipo: "Resolução CVM"
 numero: "251"
-data: 2026-11-05
-ementa: "Altera a Resolução CVM nº 9, de 27 de outubro de 2020."
-revogada: false
-versao_texto: "publicação no portal da CVM"
-publicacao: "Publicada no DOU de 09.11.2026"
 fonte: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol251.html"
-arquivo: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol251.htm"
-sha256_arquivo: 0af0344d9c3aef8a04372929fe647d4299585b209b25b461d2b0f2188bd1fe30
-baixado_em: 2026-11-10
+titulo: "Resolução CVM 251"
+revogada: false
+publicacao: "Publicada no DOU de 09.11.2026"
+conferido_em: "2026-12-12"
+data: "2026-11-05"
+ementa: "Altera a Resolução CVM nº 9 , de 27 de outubro de 2020."
+arquivo: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol251consolid.htm"
+sha256_arquivo: "4763bd8f5cf08aea19db904601d00138d81a483d9280bd2a688faeed1aeb433f"
+baixado_em: "2026-12-12"
+versao_texto: "[HTML]"
+rotulo_arquivo_conferido: "[HTML]"
+arquivo_local: "anexos/manutencao/4763bd8f5cf08aea19db904601d00138d81a483d9280bd2a688faeed1aeb433f.htm"
 ---
 # Resolução CVM 251
 
-Resolução CVM nº 251, DE 5 DE NOVEMBRO DE 2026
+Resolução CVM nº 251, DE 5 DE NOVEMBRO DE 2026, COM ALTERAÇÕES INTRODUZIDAS PELA RESOLUÇÃO CVM Nº
+253/26.
 
 Altera a Resolução CVM nº 9, de 27 de outubro de 2020.
 
@@ -449,6 +453,14 @@ inciso III.
 
 Art. 4º  Esta Resolução entra
 em vigor em 1º de dezembro de 2026.
+
+Parágrafo único.  As agências de classificação de risco de
+crédito devem adaptar-se às disposições desta Resolução até 31 de março de
+2027.
+
+· ***Parágrafo
+único com*** ***redação dada pela Resolução CVM nº 253, de 30 de novembro
+de 2026.***
 
 *Assinado eletronicamente por*
 
