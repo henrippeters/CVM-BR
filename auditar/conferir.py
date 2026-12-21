@@ -194,7 +194,23 @@ def main(manter=False):
         with ThreadPoolExecutor(3) as pool: rows=list(pool.map(verify,((k,local.get(k,{})) for k in keys)))
     if manter:
         from manutencao import sincronizar
+        anterior=OUT/"conferencia-individual.jsonl"
+        base={r["fonte"]:r for r in map(json.loads, anterior.read_text(encoding="utf8").splitlines())} if anterior.exists() else {}
         rows = sincronizar(rows, local, indexed, diagnostics, invalid)
+        campos=("sha256_oficial","hash_ficha","arquivo_conferido","vigencia","redacao")
+        mudancas=[]
+        for r in rows:
+            antes=base.get(r["fonte"],{})
+            dif=[k for k in campos if antes.get(k)!=r.get(k)]
+            if not antes or dif:
+                mudancas.append(dict(fonte=r["fonte"],consulta=TODAY,campos=dif,
+                                      anterior={k:antes.get(k) for k in campos},
+                                      atual={k:r.get(k) for k in campos},
+                                      revisao_efeitos="pendente"))
+        if mudancas:
+            (OUT/"mudancas").mkdir(exist_ok=True)
+            chave=hashlib.sha256(json.dumps(mudancas,sort_keys=True).encode()).hexdigest()[:16]
+            write("mudancas/"+TODAY+"-"+chave+".json",mudancas)
         write("faltantes.json", {r["fonte"]: indexed.get(r["fonte"]) for r in rows if not r.get("arquivo_acervo")})
     with (OUT/"conferencia-individual.jsonl").open("w",encoding="utf8") as f:
         for row in rows:f.write(json.dumps(row,ensure_ascii=False)+"\n")
