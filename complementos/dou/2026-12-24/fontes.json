@@ -1,0 +1,49 @@
+{
+  "publicacao": "2026-12-24",
+  "edicao": 242,
+  "secao": 1,
+  "consulta": "2026-12-24",
+  "metodo": "Extração textual do DOU. Conferência com anexos do portal CVM pendente (HTTP 403).",
+  "paginas": [
+    {
+      "pagina": 53,
+      "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=53&data=24/12/2026&captchafield=firstAccess",
+      "sha256_pdf": "53661ab6819d84a27c366e0e64e1a8213bc1394f4a5142711e2a76d594ca4214"
+    },
+    {
+      "pagina": 54,
+      "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=54&data=24/12/2026&captchafield=firstAccess",
+      "sha256_pdf": "baff949bc89b0825e84f951cafa27fd875d36415e2548302755556aa812ce3bf"
+    }
+  ],
+  "atos": [
+    {
+      "arquivo": "resol254.txt",
+      "pagina": 53,
+      "alvo": "Resolução CVM 19, Anexo A, art. 1º, IX a XI",
+      "comparacao": "O texto local de resol019.md contém CNCI e EFP. ECC da ANCORD incluído no inciso XI pela Resolução 254.",
+      "vigencia": "2027-01-01",
+      "fundamento": "Art. 2º",
+      "anterior": "acervo/resolucoes/2021/resol019.md"
+    },
+    {
+      "arquivo": "deli910.txt",
+      "paginas": [
+        53,
+        54
+      ],
+      "alcance": "Fundos de Inovação Eco Invest do Leilão 5/2026. Incisos I a III relativos à Resolução CVM 175. Inciso IV exige divulgação anual em até 30 dias após o encerramento do exercício social do fundo.",
+      "vigencia": "2026-12-24",
+      "fundamento": "Inciso V"
+    },
+    {
+      "atos": [
+        26335,
+        26336,
+        26337
+      ],
+      "pagina": 54,
+      "alcance": "Cancelamentos individuais a pedido"
+    }
+  ]
+}
