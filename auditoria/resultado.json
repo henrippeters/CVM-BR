@@ -1,26 +1,26 @@
 {
- "consulta": "2026-12-23",
- "arquivos": 2613,
+ "consulta": "2026-12-24",
+ "arquivos": 2615,
  "arquivos_para_reparo": 0,
- "fichas_indexadas": 2613,
+ "fichas_indexadas": 2615,
  "faltantes": 0,
  "por_redacao": {
-  "texto_coincidente": 2588,
+  "texto_coincidente": 2590,
   "ocr_conferido_visualmente": 25
  },
  "por_vigencia": {
   "revogacao_indicada_na_ficha": 1162,
-  "sem_revogacao_expressa_identificada_na_ficha": 1451
+  "sem_revogacao_expressa_identificada_na_ficha": 1453
  },
  "categorias": {
   "resolucoes": {
-   "quantidade": 253
+   "quantidade": 254
   },
   "instrucoes": {
    "quantidade": 627
   },
   "deliberacoes": {
-   "quantidade": 909
+   "quantidade": 910
   },
   "pareceres-orientacao": {
    "quantidade": 41

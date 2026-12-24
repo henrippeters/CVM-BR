@@ -1,0 +1,54 @@
+[
+ {
+  "fonte": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli910.html",
+  "consulta": "2026-12-24",
+  "campos": [
+   "sha256_oficial",
+   "hash_ficha",
+   "arquivo_conferido",
+   "vigencia",
+   "redacao"
+  ],
+  "anterior": {
+   "sha256_oficial": null,
+   "hash_ficha": null,
+   "arquivo_conferido": null,
+   "vigencia": null,
+   "redacao": null
+  },
+  "atual": {
+   "sha256_oficial": "d6e49ab665cbe40fbb347f4503b19db5bea9373fe12b131025ff0f0f49b429e6",
+   "hash_ficha": "ff78231d7b396ad15750cf9da4c8a64f6a88bc1dac206f0c525fcfd3bc15baa0",
+   "arquivo_conferido": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli910.docx",
+   "vigencia": "sem_revogacao_expressa_identificada_na_ficha",
+   "redacao": "texto_coincidente"
+  },
+  "revisao_efeitos": "pendente"
+ },
+ {
+  "fonte": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol254.html",
+  "consulta": "2026-12-24",
+  "campos": [
+   "sha256_oficial",
+   "hash_ficha",
+   "arquivo_conferido",
+   "vigencia",
+   "redacao"
+  ],
+  "anterior": {
+   "sha256_oficial": null,
+   "hash_ficha": null,
+   "arquivo_conferido": null,
+   "vigencia": null,
+   "redacao": null
+  },
+  "atual": {
+   "sha256_oficial": "dbeb3cc58252c9df1574bb51f5b8148b801e551f9f7ab509f71fcea076ad4b4e",
+   "hash_ficha": "55d328d42b4dafb2f6eaddde78f8ad57cb0d53c4d0f4455211da377bf9c19fa2",
+   "arquivo_conferido": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol254.docx",
+   "vigencia": "sem_revogacao_expressa_identificada_na_ficha",
+   "redacao": "texto_coincidente"
+  },
+  "revisao_efeitos": "pendente"
+ }
+]
