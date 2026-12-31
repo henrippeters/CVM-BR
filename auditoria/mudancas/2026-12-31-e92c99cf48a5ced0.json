@@ -23,6 +23,7 @@
    "vigencia": "sem_revogacao_expressa_identificada_na_ficha",
    "redacao": "texto_coincidente"
   },
-  "revisao_efeitos": "pendente"
+  "revisao_efeitos": "documentada_com_ressalvas",
+  "referencia": "auditoria/efeitos/2026-12-31/deli911.json"
  }
 ]

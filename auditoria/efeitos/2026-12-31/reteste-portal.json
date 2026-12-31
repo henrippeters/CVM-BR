@@ -1,0 +1,22 @@
+{
+  "consulta": "2026-12-31",
+  "resultado": "HTTP 403 anterior não reproduzido. Também houve interrupção local WinError 10053. Nova coleta direta sem alteração do agente de pesquisa retornou 200 nas três URLs. Não há prova da causa original ou de bloqueio permanente.",
+  "respostas": [
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli911.html",
+      "sha256": "6e275b1ea880d8c2c6351c2710b8fb64c7bb8a5a70d6e92fd6104ab5a5cf7e7a",
+      "http": 200
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli911.htm",
+      "sha256": "b530a1459ef64d69fdce695cc4c3f1e09a24e221d30136c584bad9edc10506a6",
+      "http": 200
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol254.html",
+      "sha256": "55d328d42b4dafb2f6eaddde78f8ad57cb0d53c4d0f4455211da377bf9c19fa2",
+      "http": 200
+    }
+  ],
+  "limite": "Não confirma consolidação do Anexo A da CVM 19 nem ciência da parte na Deliberação 911."
+}
