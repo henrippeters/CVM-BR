@@ -25,14 +25,8 @@ def download(address):
     if url.urlsplit(address).hostname != "conteudo.cvm.gov.br":
         raise ValueError("Endereço fora do portal oficial")
     req = urllib.request.Request(address, headers={"User-Agent":"Pesquisa documental publica CVM-BR/1.0"})
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=35 + 10 * attempt) as response:
-                return response.read()
-        except (TimeoutError, urllib.error.URLError) as exc:
-            if not isinstance(getattr(exc, "reason", exc), TimeoutError) or attempt == 2:
-                raise
-            time.sleep(2 ** attempt)
+    from portal_cvm import baixar
+    return baixar(req)
 
 def write(name, obj):
     path = OUT / name
@@ -180,6 +174,8 @@ def main(manter=False):
         try:
             found=list_series(series);indexed.update(found);diagnostics[series]={"quantidade":len(found)}
         except Exception as ex:diagnostics[series]={"erro":str(ex)}
+    if any("erro" in value for value in diagnostics.values()):
+        raise ValueError("Categorias incompletas, mantido o último índice: "+str(diagnostics))
     write("cobertura-categorias.json",diagnostics)
     write("faltantes.json",{k:v for k,v in indexed.items() if k not in local})
     write("sem-correspondencia-no-indice.json",sorted(local.keys()-indexed.keys()))
@@ -192,6 +188,9 @@ def main(manter=False):
             rows=[{"fonte":k,"arquivo_acervo":local[k]["path"],"redacao":"pendente","vigencia":"indeterminada","consulta":TODAY,"pendencia":"Portal indisponível na coleta: "+str(ex)} for k in keys]
     if not rows:
         with ThreadPoolExecutor(3) as pool: rows=list(pool.map(verify,((k,local.get(k,{})) for k in keys)))
+    from portal_cvm import bloqueio
+    if bloqueio.is_set():
+        raise ValueError("Portal CVM recusou acesso. Preservada a conferência anterior.")
     if manter:
         from manutencao import sincronizar
         anterior=OUT/"conferencia-individual.jsonl"

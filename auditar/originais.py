@@ -39,10 +39,8 @@ def collect(link, audited_hash=None):
     if urllib.parse.urlsplit(link).hostname != "conteudo.cvm.gov.br":
         raise ValueError("Host fora do portal CVM")
     req = urllib.request.Request(link, headers={"User-Agent": "Acervo publico CVM-BR/1.0"})
-    with urllib.request.urlopen(req, timeout=50) as response:
-        if urllib.parse.urlsplit(response.geturl()).hostname != "conteudo.cvm.gov.br":
-            raise ValueError("Redirecionamento fora da fonte")
-        raw = response.read(LIMIT + 1)
+    from portal_cvm import baixar
+    raw = baixar(req, timeout=50, limite=LIMIT+1)
     if not raw or len(raw) > LIMIT:
         raise ValueError("Arquivo vazio ou maior que o limite por objeto")
     digest = hashlib.sha256(raw).hexdigest()

@@ -85,4 +85,17 @@ def executar():
 
 
 if __name__ == "__main__":
+    import portal_cvm as portal
+    req = portal.urllib.request.Request(FICHA)
+    denied = portal.urllib.error.HTTPError(FICHA,403,"Forbidden",{},None)
+    with patch.object(portal.urllib.request,"urlopen",side_effect=denied) as op:
+        for expected in (portal.urllib.error.HTTPError,PermissionError):
+            try:
+                portal.baixar(req)
+            except expected:
+                pass
+            else:
+                raise AssertionError("Recusa ignorada")
+        assert op.call_count == 1
+    portal.bloqueio.clear()
     executar()
