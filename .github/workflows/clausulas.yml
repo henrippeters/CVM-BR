@@ -1,0 +1,35 @@
+name: Validar índice histórico de cláusulas CVM
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Conferência documental CVM"]
+    types: [completed]
+    branches: [main]
+  push:
+    paths: [gerar_clausulas.py, .github/workflows/clausulas.yml]
+permissions:
+  contents: write
+concurrency:
+  group: clausulas-cvm
+  cancel-in-progress: false
+jobs:
+  indexar:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Gerar e reler o índice da branch principal
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          python3 gerar_clausulas.py
+          git add auditoria/clausulas-por-ato.jsonl.gz auditoria/clausulas-por-ato.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualizar índice temporal validado da CVM"
+            git push origin HEAD:main
+          fi
